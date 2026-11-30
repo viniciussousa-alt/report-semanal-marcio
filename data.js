@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-11-30T07:35";
+const SNAPSHOT = "2026-11-30T15:40";
 const TODAY = "2026-11-30";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,100 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "PROD-298",
+   "board": "PROD",
+   "frente": "jelou",
+   "titulo": "Jelou · Webcontinental: link de rastreio automático no WhatsApp quando o entregador sai para entrega",
+   "status": "todo",
+   "prio": "High",
+   "created": "2026-11-30",
+   "since": "2026-11-30",
+   "updated": "2026-11-30",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
+   "next": "montar e testar a automação; alinhamento marcado para 01/12",
+   "updates": [],
+   "info": "O cliente final passa a receber o link de rastreio sozinho, o que reduz contatos perguntando onde está o pedido."
+  },
+  {
+   "key": "PROD-299",
+   "board": "PROD",
+   "frente": "jelou",
+   "titulo": "Jelou · erro ao baixar relatórios da plataforma (Ticket #23136)",
+   "status": "blocked",
+   "prio": "High",
+   "created": "2026-11-30",
+   "since": "2026-11-30",
+   "updated": "2026-11-30",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "Nenhum relatório baixa pela plataforma, em todos os canais. O erro foi reportado à Jelou com gravação de tela; o time técnico deles está validando e, enquanto isso, enviou manualmente o relatório de novembro do canal Food.",
+   "next": "responder à Jelou se o erro continua após recarregar a página e listar quais relatórios precisam ser extraídos manualmente até a correção",
+   "updates": [
+    {
+     "d": "2026-11-30",
+     "h": "11:38",
+     "t": "Erro reportado e reproduzido em vídeo; a Jelou está corrigindo e mandou o relatório do Food de novembro como alternativa."
+    }
+   ],
+   "info": "Sem os relatórios, as conferências de custo e de atendimento dependem de pedidos manuais à Jelou até a correção."
+  },
+  {
+   "key": "PROD-300",
+   "board": "PROD",
+   "frente": "jelou",
+   "titulo": "Jelou · perfil só para alterar horários das filas (Ticket #23137)",
+   "status": "todo",
+   "prio": "Medium",
+   "created": "2026-11-30",
+   "since": "2026-11-30",
+   "updated": "2026-11-30",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento, mas hoje o Jelou não tem um perfil que libere só isso. Desativar ou excluir filas não pode ser permitido, porque as filas estão ligadas ao Brain (o robô de atendimento) e uma desativação recente o desconfigurou. A Jelou disse que seria preciso um desenvolvimento novo.",
+   "next": "aguardar da Jelou a viabilidade e o prazo do perfil personalizado; depois atribuir aos usuários e testar",
+   "updates": [
+    {
+     "d": "2026-11-30",
+     "h": "11:55",
+     "t": "Pedido aberto com a Jelou; ela confirmou que não existe perfil tão específico e que exigiria desenvolvimento. Enviado o escopo: pode editar horários, não pode desativar nem excluir filas."
+    }
+   ],
+   "info": "Dá autonomia à operação para mudar horários de atendimento sem correr o risco de quebrar o robô de atendimento."
+  },
+  {
+   "key": "BI-75",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · restringir envio de campanhas a analistas e gestão (Operações SFS)",
+   "status": "blocked",
+   "prio": "High",
+   "created": "2026-11-30",
+   "since": "2026-11-30",
+   "updated": "2026-11-30",
+   "horas": 0.25,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "Operações SFS pediu para concentrar o disparo de campanhas em analistas e gestão, para reduzir envios que falham e mensagens repetidas para os mesmos contatos. Dois analistas seguem liberados e seis assistentes foram bloqueados; com o bloqueio eles perdem todo o acesso à plataforma, inclusive relatórios, o que foi alinhado com a área.",
+   "next": "receber a confirmação de Operações SFS de que o bloqueio ficou como pedido e concluir o card",
+   "updates": [
+    {
+     "d": "2026-11-30",
+     "h": "15:26",
+     "t": "Bloqueio aplicado: 2 analistas mantidos e 6 assistentes de Operações SFS sem acesso; pedida a validação da área no #tech-support."
+    }
+   ],
+   "info": "Menos gente disparando campanhas significa menos envios falhos e repetidos, o que ajuda a segurar o custo do Jelou."
+  },
   {
    "key": "BI-73",
    "board": "BI",
@@ -1148,14 +1242,19 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-12",
    "since": "2026-11-12",
-   "updated": "2026-11-16",
+   "updated": "2026-11-30",
    "horas": 0,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Primeiro card do levantamento de ferramentas usadas pelos times: um assistente de IA ligado à conta compartilhada de e-mail da Cobrança, usado para acompanhar pendências e guardar o histórico. Tesouraria e Fiscal usam o mesmo esquema.",
-   "next": "avaliar com Segurança se o uso é autorizado e que ferramenta oficial pode substituir, inclusive para Tesouraria e Fiscal",
+   "next": "acompanhar o chamado que Segurança vai abrir no SRG e definir com o Financeiro como fica o uso da conta da Cobrança",
    "updates": [
+    {
+     "d": "2026-11-30",
+     "h": "14:13",
+     "t": "Segurança informou que vai abrir um chamado no SRG para tratar o caso dentro das regras do Midpoint (controle de acessos)."
+    },
     {
      "d": "2026-11-16",
      "h": "15:14",
@@ -2329,6 +2428,18 @@ const DATA = {
   },
   {
    "d": "2026-12-01",
+   "s": "10:00",
+   "e": "10:30",
+   "t": "WhatsApp da Loja do entregador",
+   "fr": "jelou",
+   "com": "Marketing, Márcio",
+   "marcio": true,
+   "destaque": false,
+   "info": "Definir como será o atendimento por WhatsApp da loja voltada aos entregadores.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-01",
    "s": "11:00",
    "e": "12:00",
    "t": "Canais de contato ativo dos galpões",
@@ -2352,6 +2463,34 @@ const DATA = {
    "rel": []
   },
   {
+   "d": "2026-12-01",
+   "s": "14:45",
+   "e": "15:45",
+   "t": "Triagem de Dados",
+   "fr": "seg",
+   "com": "Time SRG",
+   "marcio": false,
+   "destaque": false,
+   "info": "Sessão com Segurança para revisar e classificar os dados e ferramentas usados pelos times.",
+   "rel": [
+    "SRGDT-1"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "s": "16:00",
+   "e": "16:45",
+   "t": "Automação Webcontinental",
+   "fr": "jelou",
+   "com": "Operações / conta Webcontinental",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhar o envio automático do link de rastreio por WhatsApp para os clientes da Webcontinental.",
+   "rel": [
+    "PROD-298"
+   ]
+  },
+  {
    "d": "2026-12-02",
    "s": "16:00",
    "e": "17:00",
@@ -2364,18 +2503,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-03",
-   "s": "17:00",
-   "e": "17:45",
-   "t": "Planejamento Estratégico Ops",
-   "fr": "ops",
-   "com": "Líderes de cada área",
-   "marcio": false,
-   "destaque": false,
-   "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
-   "rel": []
-  },
-  {
    "d": "2026-12-04",
    "s": "16:00",
    "e": "18:00",
@@ -2385,6 +2512,44 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-07",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-08",
+   "s": "09:10",
+   "e": "09:50",
+   "t": "Jelou · fluxo de atendimento de T&D com o RH",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhar com o RH o fluxo de atendimento de Treinamento e Desenvolvimento no Jelou.",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "s": "14:00",
+   "e": "14:45",
+   "t": "Weekly BI Meeting",
+   "fr": "dash",
+   "com": "Márcio",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal com o Márcio para revisar entregas, prioridades e bloqueios de BI.",
    "rel": []
   },
   {
@@ -5484,6 +5649,102 @@ const DATA = {
    "marcio": true,
    "link": null,
    "info": "A proposta de teto mensal para conter o custo do Jelou ganhou o apoio de Operações; falta só fechar a divisão do limite entre os times."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "email",
+   "h": "09:28",
+   "t": "Erro para baixar relatórios do Jelou reportado à Jelou",
+   "det": "Nenhum relatório baixa pela plataforma, em todos os canais. A Jelou está corrigindo e enviou manualmente o relatório de novembro do Food enquanto isso.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22c6c183d7c44f",
+   "info": "Até a correção, os relatórios de custo e atendimento precisam ser pedidos manualmente à Jelou."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "email",
+   "h": "09:32",
+   "t": "Pedido à Jelou: perfil só para alterar horários das filas",
+   "det": "A Jelou confirmou que não há perfil tão específico e que seria um desenvolvimento novo. Escopo enviado: editar horários sim, desativar ou excluir filas não.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22c5a845a80766",
+   "info": "Busca dar autonomia à operação nos horários de atendimento sem risco de desconfigurar o robô de atendimento."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "10:56",
+   "t": "Marketing aceita teto mensal de 75 mil, mas quer teto semanal próprio",
+   "det": "Marketing concorda com o teto mensal da empresa, mas quer também um teto semanal para Marketing e Marketplace, acompanhado pelo próprio time. Perguntou se os 75 mil são de envios ou de valor de fatura e quem define a divisão entre os times.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "Falta responder se o limite é em envios ou em reais e fechar quanto cabe a cada time."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "email",
+   "h": "11:07",
+   "t": "Chamado de eventos de tabulação do Jelou segue parado em escalado",
+   "det": "Aviso automático de que o chamado sobre os eventos de tabulação (registro do resultado dos atendimentos) continua escalado há muito tempo e precisa de andamento.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22cc7e049a49a9",
+   "info": "Chamado de suporte parado que precisa de retorno para não ficar esquecido."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "11:19",
+   "t": "Proposta de fechar as cotas de envio por time ainda esta semana",
+   "det": "Proposto fechar com os líderes, nesta semana, a divisão do teto mensal de 75 mil envios entre Marketing, Operação e Comunidade, com distribuição flexível e negociação entre os times dentro do mesmo teto.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "Sem a divisão fechada, algum time pode ficar sem volume de envios no meio de dezembro."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "11:27",
+   "t": "Erro na tela de campanhas do Jelou resolvido",
+   "det": "A tela de detalhes das campanhas ficava carregando sem mostrar nada. O problema foi identificado, a usuária entrou de novo na conta e confirmou que voltou a funcionar.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "O time voltou a consultar os resultados das campanhas normalmente."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "14:36",
+   "t": "Financeiro aponta divergência no painel de faturamento",
+   "det": "O Financeiro encontrou valores diferentes entre o valor faturado e o valor em aberto no painel de faturamento e pediu revisão.",
+   "tag": "Pendência",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "Os números do painel precisam ser conferidos antes de o Financeiro confiar neles para cobrança."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "15:25",
+   "t": "Envio de campanhas restrito a analistas e gestão em Operações SFS",
+   "det": "A pedido de Operações SFS, seis assistentes foram bloqueados no Jelou e dois analistas seguem liberados para disparar campanhas. Aguardando a confirmação da área.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Menos pessoas disparando reduz envios falhos e repetidos, e com isso o custo do Jelou."
   }
  ],
  "riscos": [
