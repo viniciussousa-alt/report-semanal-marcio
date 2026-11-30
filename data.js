@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-11-27T15:35";
-const TODAY = "2026-11-27";
+const SNAPSHOT = "2026-11-30T07:35";
+const TODAY = "2026-11-30";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-10",
@@ -5472,6 +5472,18 @@ const DATA = {
    "marcio": false,
    "info": "Ajuda a controlar quem abre chamados com a Jelou em nome da Shippify e o que está sendo pedido.",
    "link": "https://mail.google.com/mail/u/0/#all/1a21d8ebcc60a17c"
+  },
+  {
+   "d": "2026-11-27",
+   "src": "slack",
+   "h": "15:49",
+   "t": "Operações apoia o limite mensal de 75 mil envios no Jelou",
+   "det": "A liderança de Operações concordou com a troca do limite diário por um teto mensal de 75 mil envios para dezembro, com a ressalva de que os times podem passar a disparar até o limite em vez de seguir econômicos como agora.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "A proposta de teto mensal para conter o custo do Jelou ganhou o apoio de Operações; falta só fechar a divisão do limite entre os times."
   }
  ],
  "riscos": [
