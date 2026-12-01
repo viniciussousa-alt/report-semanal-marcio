@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-11-30T15:40";
-const TODAY = "2026-11-30";
+const SNAPSHOT = "2026-12-01T07:32";
+const TODAY = "2026-12-01";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-10",
@@ -33,25 +33,30 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · erro ao baixar relatórios da plataforma (Ticket #23136)",
-   "status": "blocked",
+   "status": "done",
    "prio": "High",
    "created": "2026-11-30",
    "since": "2026-11-30",
    "updated": "2026-11-30",
-   "horas": 0,
-   "done": null,
-   "proxy": false,
+   "horas": 1,
+   "done": "2026-11-30",
+   "proxy": true,
    "due": null,
-   "ctx": "Nenhum relatório baixa pela plataforma, em todos os canais. O erro foi reportado à Jelou com gravação de tela; o time técnico deles está validando e, enquanto isso, enviou manualmente o relatório de novembro do canal Food.",
-   "next": "responder à Jelou se o erro continua após recarregar a página e listar quais relatórios precisam ser extraídos manualmente até a correção",
+   "ctx": "Nenhum relatório baixava pela plataforma, em todos os canais. O erro foi reportado à Jelou com gravação de tela; a Jelou publicou uma correção no mesmo dia e o download foi validado.",
+   "next": "nenhum: card concluído",
    "updates": [
     {
      "d": "2026-11-30",
      "h": "11:38",
      "t": "Erro reportado e reproduzido em vídeo; a Jelou está corrigindo e mandou o relatório do Food de novembro como alternativa."
+    },
+    {
+     "d": "2026-11-30",
+     "h": "16:09",
+     "t": "A Jelou publicou a correção; o download de relatórios foi testado e voltou a funcionar. Card concluído."
     }
    ],
-   "info": "Sem os relatórios, as conferências de custo e de atendimento dependem de pedidos manuais à Jelou até a correção."
+   "info": "Os relatórios do Jelou voltaram a ser baixados direto pela plataforma, sem depender de pedidos manuais."
   },
   {
    "key": "PROD-300",
@@ -63,17 +68,22 @@ const DATA = {
    "created": "2026-11-30",
    "since": "2026-11-30",
    "updated": "2026-11-30",
-   "horas": 0,
+   "horas": 2,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento, mas hoje o Jelou não tem um perfil que libere só isso. Desativar ou excluir filas não pode ser permitido, porque as filas estão ligadas ao Brain (o robô de atendimento) e uma desativação recente o desconfigurou. A Jelou disse que seria preciso um desenvolvimento novo.",
-   "next": "aguardar da Jelou a viabilidade e o prazo do perfil personalizado; depois atribuir aos usuários e testar",
+   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). A Jelou montou perfis de teste: o mais recente já bloqueia criar e editar usuários e filas, mas ainda não deixa alterar o horário das filas.",
+   "next": "definir internamente qual tempo precisa ser editável (horário da fila, semáforo de resposta ou mensagens automáticas) e responder à Jelou em 01/12 com exemplo em vídeo",
    "updates": [
     {
      "d": "2026-11-30",
      "h": "11:55",
      "t": "Pedido aberto com a Jelou; ela confirmou que não existe perfil tão específico e que exigiria desenvolvimento. Enviado o escopo: pode editar horários, não pode desativar nem excluir filas."
+    },
+    {
+     "d": "2026-11-30",
+     "h": "16:52",
+     "t": "Dois perfis de teste avaliados com a Jelou: os bloqueios funcionaram, mas falta liberar a alteração do horário das filas. A Jelou pediu para indicarmos exatamente qual tempo precisa ser editável; o retorno ficou para 01/12."
     }
    ],
    "info": "Dá autonomia à operação para mudar horários de atendimento sem correr o risco de quebrar o robô de atendimento."
@@ -5745,6 +5755,30 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Menos pessoas disparando reduz envios falhos e repetidos, e com isso o custo do Jelou."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "email",
+   "h": "16:06",
+   "t": "Download de relatórios do Jelou voltou a funcionar",
+   "det": "A Jelou publicou a correção do erro de download e o teste confirmou que os relatórios voltaram a ser gerados e baixados pela plataforma.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22c6c183d7c44f",
+   "info": "As conferências de custo e de atendimento voltam a usar os relatórios da própria plataforma."
+  },
+  {
+   "d": "2026-11-30",
+   "src": "slack",
+   "h": "16:23",
+   "t": "Prévia da fatura do Jelou de novembro enviada",
+   "det": "Resumo da prévia de fatura da última semana com o consolidado do mês enviado ao grupo; o arquivo atualizado segue por e-mail após o fechamento mensal.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "Dá uma ideia antecipada de quanto o Jelou vai custar em novembro antes da fatura oficial."
   }
  ],
  "riscos": [
