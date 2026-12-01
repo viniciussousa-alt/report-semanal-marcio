@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-01T11:54";
+const SNAPSHOT = "2026-12-01T15:35";
 const TODAY = "2026-12-01";
 const DATA = {
  "inicio": "2026-09-28",
@@ -24,7 +24,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "montar e testar a automação; alinhamento marcado para 01/12",
+   "next": "montar e testar a automação; alinhamento remarcado para 02/12 às 15h",
    "updates": [],
    "info": "O cliente final passa a receber o link de rastreio sozinho, o que reduz contatos perguntando onde está o pedido."
   },
@@ -657,18 +657,23 @@ const DATA = {
    "board": "BI",
    "frente": "dash",
    "titulo": "Dashboard Faturamento Consolidado (SFS + EDSP) no Claude",
-   "status": "blocked",
+   "status": "doing",
    "prio": "Medium",
    "created": "2026-10-27",
-   "since": "2026-11-19",
-   "updated": "2026-11-19",
+   "since": "2026-12-01",
+   "updated": "2026-12-01",
    "horas": 1.25,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Painel único de faturamento (SFS, EDSP e Consolidado) pronto e publicado, lendo as planilhas do Financeiro em tempo real, com filtros, indicadores de faturado, recebido, em aberto e vencido e lista de notas em atraso. Regras de negócio confirmadas com a Yara. Faturado de dez/25 a out/26 para conferência: R$ 158,6 milhões no consolidado.",
-   "next": "receber a validação da Yara (números e layout), ajustar o filtro para permitir escolher mais de uma opção e corrigir na origem as semanas de dez/25 lançadas como 2026",
+   "next": "receber a validação do Financeiro no link publicado, ajustar o filtro para permitir várias opções e corrigir na origem as semanas de dez/25 lançadas como 2026",
    "updates": [
+    {
+     "d": "2026-12-01",
+     "h": "11:55",
+     "t": "Card voltou para Em andamento: a versão ajustada do painel foi enviada ao Financeiro para validar as mudanças no link publicado."
+    },
     {
      "d": "2026-11-19",
      "h": "10:44",
@@ -2509,15 +2514,15 @@ const DATA = {
    ]
   },
   {
-   "d": "2026-12-01",
-   "s": "16:00",
-   "e": "16:45",
+   "d": "2026-12-02",
+   "s": "15:00",
+   "e": "15:45",
    "t": "Automação Webcontinental",
    "fr": "jelou",
    "com": "Operações / conta Webcontinental",
    "marcio": false,
    "destaque": false,
-   "info": "Alinhar o envio automático do link de rastreio por WhatsApp para os clientes da Webcontinental.",
+   "info": "Alinhar o envio automático do link de rastreio por WhatsApp para os clientes da Webcontinental (remarcada de 01/12 para 02/12).",
    "rel": [
     "PROD-298"
    ]
@@ -5873,6 +5878,30 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "As consultas e painéis que dependem do Metabase voltaram a ser atualizados."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "email",
+   "h": "14:12",
+   "t": "Assistentes de SFS sem conseguir envio individual no Jelou após bloqueio de campanhas",
+   "det": "Depois de retirar o envio em massa dos assistentes de Operações SFS, eles também deixaram de conseguir mandar mensagens individuais pela caixa de entrada. A Jelou respondeu que a causa é outra: os 4 modelos de mensagem do canal Operações Ship From Store não estão liberados para uso na caixa de entrada; basta um administrador ativar essa opção em cada modelo.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23293ac9b6488c",
+   "info": "Ativando os 4 modelos na caixa de entrada, o time de SFS volta a falar com os entregadores um a um sem reabrir o envio em massa."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "slack",
+   "h": "15:07",
+   "t": "Limite diário de envios do Jelou estourado; Food fica com 250 amanhã",
+   "det": "Um time de operações passou do limite diário de mensagens; o Financeiro pediu para suspender os envios do resto do dia e reduzir o limite de amanhã. Para o Food, o limite definido para 02/12 é de 250 envios, sem aumento por justificativa, já que o mês está só começando.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Segurar o volume diário desde o início do mês evita repetir em dezembro o estouro de custo do Jelou de novembro."
   }
  ],
  "riscos": [
