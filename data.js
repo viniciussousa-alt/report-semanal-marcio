@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-01T07:32";
+const SNAPSHOT = "2026-12-01T11:54";
 const TODAY = "2026-12-01";
 const DATA = {
  "inicio": "2026-09-28",
@@ -63,17 +63,17 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · perfil só para alterar horários das filas (Ticket #23137)",
-   "status": "todo",
+   "status": "blocked",
    "prio": "Medium",
    "created": "2026-11-30",
-   "since": "2026-11-30",
-   "updated": "2026-11-30",
+   "since": "2026-12-01",
+   "updated": "2026-12-01",
    "horas": 2,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). A Jelou montou perfis de teste: o mais recente já bloqueia criar e editar usuários e filas, mas ainda não deixa alterar o horário das filas.",
-   "next": "definir internamente qual tempo precisa ser editável (horário da fila, semáforo de resposta ou mensagens automáticas) e responder à Jelou em 01/12 com exemplo em vídeo",
+   "next": "reenviar o vídeo e a definição para o endereço correto do suporte da Jelou e aguardar o ajuste do perfil de teste",
    "updates": [
     {
      "d": "2026-11-30",
@@ -84,6 +84,11 @@ const DATA = {
      "d": "2026-11-30",
      "h": "16:52",
      "t": "Dois perfis de teste avaliados com a Jelou: os bloqueios funcionaram, mas falta liberar a alteração do horário das filas. A Jelou pediu para indicarmos exatamente qual tempo precisa ser editável; o retorno ficou para 01/12."
+    },
+    {
+     "d": "2026-12-01",
+     "h": "09:05",
+     "t": "Enviado à Jelou um vídeo mostrando o ajuste de horário que o usuário precisa fazer; o tempo de espera da fila pode ficar no padrão de 1 hora. Card bloqueado à espera da Jelou. Atenção: os últimos e-mails foram para um endereço que devolve erro e precisam ser reenviados."
     }
    ],
    "info": "Dá autonomia à operação para mudar horários de atendimento sem correr o risco de quebrar o robô de atendimento."
@@ -93,22 +98,27 @@ const DATA = {
    "board": "BI",
    "frente": "jelou",
    "titulo": "Jelou · restringir envio de campanhas a analistas e gestão (Operações SFS)",
-   "status": "blocked",
+   "status": "done",
    "prio": "High",
    "created": "2026-11-30",
-   "since": "2026-11-30",
-   "updated": "2026-11-30",
+   "since": "2026-12-01",
+   "updated": "2026-12-01",
    "horas": 0.25,
-   "done": null,
-   "proxy": false,
+   "done": "2026-12-01",
+   "proxy": true,
    "due": null,
    "ctx": "Operações SFS pediu para concentrar o disparo de campanhas em analistas e gestão, para reduzir envios que falham e mensagens repetidas para os mesmos contatos. Dois analistas seguem liberados e seis assistentes foram bloqueados; com o bloqueio eles perdem todo o acesso à plataforma, inclusive relatórios, o que foi alinhado com a área.",
-   "next": "receber a confirmação de Operações SFS de que o bloqueio ficou como pedido e concluir o card",
+   "next": "nenhum: card concluído",
    "updates": [
     {
      "d": "2026-11-30",
      "h": "15:26",
      "t": "Bloqueio aplicado: 2 analistas mantidos e 6 assistentes de Operações SFS sem acesso; pedida a validação da área no #tech-support."
+    },
+    {
+     "d": "2026-12-01",
+     "h": "10:48",
+     "t": "Card concluído: o envio de campanhas ficou restrito a analistas e gestão de Operações SFS."
     }
    ],
    "info": "Menos gente disparando campanhas significa menos envios falhos e repetidos, o que ajuda a segurar o custo do Jelou."
@@ -1155,13 +1165,13 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-22",
    "since": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-12-01",
    "horas": 1.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Integração com a API Venddor ainda falha (a API devolve sempre o mesmo pedido). A Venddor pode lançar um atendimento com IA dentro da própria plataforma, então o projeto está parado até o Marketplace decidir se segue no Jelou ou aguarda a Venddor.",
-   "next": "aguardar a decisão do Marketplace após a reunião com a Venddor; se seguir no Jelou, retomar os testes da API",
+   "ctx": "A IA no Jelou depende da API da Venddor, que segue sem funcionar, e de uma migração do Jelou para o novo modelo de fluxos (cerca de US$ 7 mil). A proposta da Venddor para o WhatsApp da loja soma R$ 34.850 em 3 fases. Decidido em 01/12 começar com o fluxo básico do Jelou, com atendimento humano, que já existe e pode entrar no ar em um dia.",
+   "next": "refazer o menu principal e ativar o fluxo do Jelou assim que o Marketplace enviar as opções; pedir a correção da conexão com a API da Venddor; levar o custo da IA no Jelou ao Márcio",
    "updates": [
     {
      "d": "2026-11-17",
@@ -1182,6 +1192,11 @@ const DATA = {
      "d": "2026-10-30",
      "h": "10:18",
      "t": "Sessão com Denny e Patrick será agendada para rodar os testes e fechar a integração com a API Venddor."
+    },
+    {
+     "d": "2026-12-01",
+     "h": "10:37",
+     "t": "Reunião do WhatsApp da Loja do entregador: decidido lançar com o fluxo básico do Jelou e atendimento humano (duas filas, B2B prioritária e B2C). A IA fica para depois, porque exige migração paga do Jelou e a API da Venddor ainda não funciona. O lançamento do site está previsto para 03/12."
     }
    ],
    "info": "Atendimento automático com IA para o Marketplace, consultando dados de pedidos pela API da Venddor."
@@ -1252,13 +1267,13 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-12",
    "since": "2026-11-12",
-   "updated": "2026-11-30",
-   "horas": 0,
+   "updated": "2026-12-01",
+   "horas": 0.5,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Primeiro card do levantamento de ferramentas usadas pelos times: um assistente de IA ligado à conta compartilhada de e-mail da Cobrança, usado para acompanhar pendências e guardar o histórico. Tesouraria e Fiscal usam o mesmo esquema.",
-   "next": "acompanhar o chamado que Segurança vai abrir no SRG e definir com o Financeiro como fica o uso da conta da Cobrança",
+   "next": "levar a sugestão de automação no Slack para a Triagem de Dados com Segurança e acompanhar o chamado no SRG",
    "updates": [
     {
      "d": "2026-11-30",
@@ -1279,6 +1294,11 @@ const DATA = {
      "d": "2026-11-12",
      "h": "11:55",
      "t": "Card aberto: descobrir quais times usam a conta de e-mail da Cobrança ligada ao aplicativo."
+    },
+    {
+     "d": "2026-12-01",
+     "h": "09:08",
+     "t": "A Cobrança explicou que a ferramenta serve para acompanhar os principais e-mails que entram e saem da conta. Sugerido trocar por uma automação no Slack, mais organizada e dentro das regras de Segurança."
     }
    ],
    "info": "Verifica se uma ferramenta usada pela Cobrança é segura e autorizada, para decidir se continua, troca ou é desligada."
@@ -2444,9 +2464,11 @@ const DATA = {
    "fr": "jelou",
    "com": "Marketing, Márcio",
    "marcio": true,
-   "destaque": false,
-   "info": "Definir como será o atendimento por WhatsApp da loja voltada aos entregadores.",
-   "rel": []
+   "destaque": true,
+   "info": "Decidido lançar o WhatsApp da loja com atendimento humano no Jelou; a IA fica para depois por causa do custo.",
+   "rel": [
+    "PROD-268"
+   ]
   },
   {
    "d": "2026-12-01",
@@ -2499,6 +2521,18 @@ const DATA = {
    "rel": [
     "PROD-298"
    ]
+  },
+  {
+   "d": "2026-12-01",
+   "s": "17:00",
+   "e": "17:30",
+   "t": "Alinhamento - Jelou",
+   "fr": "jelou",
+   "com": "Time interno",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhamento com uma área usuária sobre o uso do Jelou no dia a dia.",
+   "rel": []
   },
   {
    "d": "2026-12-02",
@@ -5779,6 +5813,66 @@ const DATA = {
    "marcio": true,
    "link": null,
    "info": "Dá uma ideia antecipada de quanto o Jelou vai custar em novembro antes da fatura oficial."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "slack",
+   "h": "09:11",
+   "t": "Pedido à Jelou: onde achar os dados da fatura nos relatórios",
+   "det": "Perguntado à Jelou em quais relatórios ficam as informações de operadores e sessões que aparecem na fatura.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Com isso, a conferência da fatura do Jelou passa a ser feita com os relatórios da própria plataforma."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "email",
+   "h": "09:46",
+   "t": "Fechamento de novembro dos custos do Jelou enviado para revisão",
+   "det": "Prévia da fatura de novembro: US$ 9.871,56 (cerca de R$ 58,7 mil), 33,8% abaixo de outubro. Marketing e Marketplace concentram 77% do custo de disparos; a conversão dos times operacionais ficou em 17%.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a231a071e99625c",
+   "info": "O custo do Jelou caiu um terço em novembro, e o relatório mostra quais times pesam mais na conta antes da fatura oficial."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "slack",
+   "h": "10:48",
+   "t": "Times organizaram os modelos de mensagem no Jelou",
+   "det": "Os modelos mais usados de cada time foram cadastrados no Jelou e os usados só uma ou duas vezes foram excluídos, com um padrão de nome para facilitar a busca.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Menos modelos soltos facilitam achar a mensagem certa e reduzem disparos com textos repetidos."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "slack",
+   "h": "10:54",
+   "t": "Marketplace aguarda decisão sobre manter o Jelou ou trocar de plataforma",
+   "det": "O site será lançado com o fluxo básico do Jelou e atendimento humano. Antes de negociar com a Venddor, o Marketplace quer saber se a empresa mantém o Jelou ou traz outra plataforma, porque isso muda a proposta.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "A decisão do Márcio sobre o Jelou destrava a negociação do Marketplace com a Venddor."
+  },
+  {
+   "d": "2026-12-01",
+   "src": "slack",
+   "h": "11:10",
+   "t": "Metabase voltou a funcionar",
+   "det": "Segurança informou que o Metabase está no ar novamente.",
+   "tag": "Info",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "As consultas e painéis que dependem do Metabase voltaram a ser atualizados."
   }
  ],
  "riscos": [
