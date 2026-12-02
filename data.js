@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-01T15:35";
-const TODAY = "2026-12-01";
+const SNAPSHOT = "2026-12-02T07:33";
+const TODAY = "2026-12-02";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2026-12-10",
+ "fim": "2026-12-16",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -73,7 +73,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). A Jelou montou perfis de teste: o mais recente já bloqueia criar e editar usuários e filas, mas ainda não deixa alterar o horário das filas.",
-   "next": "reenviar o vídeo e a definição para o endereço correto do suporte da Jelou e aguardar o ajuste do perfil de teste",
+   "next": "responder à Jelou qual parâmetro de tempo precisa ser editável (tempos de resposta, mensagens automáticas ou outro) para liberar o perfil",
    "updates": [
     {
      "d": "2026-11-30",
@@ -657,7 +657,7 @@ const DATA = {
    "board": "BI",
    "frente": "dash",
    "titulo": "Dashboard Faturamento Consolidado (SFS + EDSP) no Claude",
-   "status": "doing",
+   "status": "blocked",
    "prio": "Medium",
    "created": "2026-10-27",
    "since": "2026-12-01",
@@ -667,8 +667,13 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Painel único de faturamento (SFS, EDSP e Consolidado) pronto e publicado, lendo as planilhas do Financeiro em tempo real, com filtros, indicadores de faturado, recebido, em aberto e vencido e lista de notas em atraso. Regras de negócio confirmadas com a Yara. Faturado de dez/25 a out/26 para conferência: R$ 158,6 milhões no consolidado.",
-   "next": "receber a validação do Financeiro no link publicado, ajustar o filtro para permitir várias opções e corrigir na origem as semanas de dez/25 lançadas como 2026",
+   "next": "aguardar o Financeiro validar o novo filtro de período e responder os pontos em aberto (perdas/extravio no EDSP, prints de referência e planilha do Middle Mile)",
    "updates": [
+    {
+     "d": "2026-12-01",
+     "h": "15:41",
+     "t": "1ª rodada de ajustes do Financeiro entregue: filtro de período com seleção de vários meses (atalhos últimos 12 meses, tudo e limpar). Outros 7 pedidos viraram lista de próximas rodadas; card bloqueado à espera da validação e de respostas do Financeiro."
+    },
     {
      "d": "2026-12-01",
      "h": "11:55",
@@ -2489,18 +2494,6 @@ const DATA = {
   },
   {
    "d": "2026-12-01",
-   "s": "14:00",
-   "e": "14:45",
-   "t": "Weekly BI Meeting",
-   "fr": "dash",
-   "com": "Márcio",
-   "marcio": true,
-   "destaque": false,
-   "info": "Reunião semanal com o Márcio, fixa às terças às 14h, para revisar entregas, prioridades e bloqueios de BI.",
-   "rel": []
-  },
-  {
-   "d": "2026-12-01",
    "s": "14:45",
    "e": "15:45",
    "t": "Triagem de Dados",
@@ -2515,6 +2508,18 @@ const DATA = {
   },
   {
    "d": "2026-12-02",
+   "s": "11:00",
+   "e": "11:30",
+   "t": "Alinhamento - Jelou",
+   "fr": "jelou",
+   "com": "Fernanda",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhamento com a área de RH/galpões sobre o uso do Jelou no dia a dia; remarcado de 01/12 17h para 02/12 11h.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-02",
    "s": "15:00",
    "e": "15:45",
    "t": "Automação Webcontinental",
@@ -2526,18 +2531,6 @@ const DATA = {
    "rel": [
     "PROD-298"
    ]
-  },
-  {
-   "d": "2026-12-01",
-   "s": "17:00",
-   "e": "17:30",
-   "t": "Alinhamento - Jelou",
-   "fr": "jelou",
-   "com": "Time interno",
-   "marcio": false,
-   "destaque": false,
-   "info": "Alinhamento com uma área usuária sobre o uso do Jelou no dia a dia.",
-   "rel": []
   },
   {
    "d": "2026-12-02",
@@ -2623,6 +2616,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-16",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Weekly Product Meeting",
+   "fr": "ops",
+   "com": "Márcio + produto",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
    "rel": []
   }
  ],
@@ -5902,6 +5907,78 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Segurar o volume diário desde o início do mês evita repetir em dezembro o estouro de custo do Jelou de novembro."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "15:38",
+   "src": "email",
+   "t": "Envio individual de mensagens no Jelou voltou a funcionar para os assistentes de SFS",
+   "det": "A Jelou explicou que os modelos do canal Operações SFS não estavam liberados para a caixa de entrada; após o ajuste, o usuário de teste conseguiu enviar e o chamado foi encerrado.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23293ac9b6488c",
+   "info": "Os assistentes voltam a falar com entregadores um a um, sem precisar do envio em massa, que continua bloqueado."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "16:16",
+   "src": "email",
+   "t": "Chamado de etiquetas de atendimento (tabulação) no Jelou finalizado",
+   "det": "Ticket TEC-2752 encerrado pelo suporte interno após o ajuste das etiquetas usadas para classificar os atendimentos.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2140e42fc3f592",
+   "info": "O time passa a registrar o motivo de cada atendimento de forma padronizada, o que permite medir os assuntos mais frequentes."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "16:17",
+   "src": "slack",
+   "t": "Pergunta à Jelou: usar IA nos fluxos exige contratar o plano novo?",
+   "det": "Consulta enviada ao contato comercial da Jelou; ainda sem resposta.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A resposta define se a IA no atendimento entra no custo atual ou precisa de um plano mais caro."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "17:15",
+   "src": "slack",
+   "t": "Contato duplicado de motorista no Jelou explicado",
+   "det": "O motorista entrou por dois números oficiais (Atendimento e Operações SFS) e caiu na mesma fila, o que é esperado. Chamado registrado no board BI (BI-76).",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Não é erro da plataforma: o mesmo motorista pode abrir conversa por mais de um número da Shippify."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "17:22",
+   "src": "slack",
+   "t": "Migração das contas de WhatsApp: Jelou pede janela de horário",
+   "det": "Os modelos de mensagem não precisam ser recriados (a Jelou ressincroniza). Haverá cerca de 10 minutos fora do ar; a sugestão é fazer fora do horário de atendimento. A Jelou já tem acesso à conta da Meta e só precisa da data e do horário.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Falta a Shippify escolher quando o WhatsApp pode ficar 10 minutos parado para a troca da forma de pagamento das contas."
+  },
+  {
+   "d": "2026-12-01",
+   "h": "17:36",
+   "src": "email",
+   "t": "Perfil só para horários das filas: Jelou pede confirmar qual tempo será editável",
+   "det": "Após cobrança às 16:54, a Jelou informou que está montando o perfil e pediu para indicar se o ajuste é nos tempos de resposta, nas mensagens automáticas de inatividade ou em outro parâmetro, com um exemplo ou vídeo.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22c5a845a80766",
+   "info": "Com essa resposta a Jelou libera o perfil que permite à operação mudar horários sem risco de apagar filas."
   }
  ],
  "riscos": [
