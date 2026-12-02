@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-02T07:33";
+const SNAPSHOT = "2026-12-02T15:33";
 const TODAY = "2026-12-02";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-76",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · contato duplicado de motorista",
+   "status": "done",
+   "prio": "Medium",
+   "created": "2026-12-01",
+   "since": "2026-12-02",
+   "updated": "2026-12-02",
+   "horas": 0.25,
+   "done": "2026-12-02",
+   "proxy": true,
+   "due": null,
+   "ctx": "O atendimento viu a mesma motorista abrir duas conversas com o mesmo número. A análise mostrou que ela entrou pelos números de Atendimento e de Operações SFS, que levam à mesma fila.",
+   "next": "nenhum; retorno dado e confirmado pelo atendimento",
+   "updates": [
+    {
+     "d": "2026-12-02",
+     "h": "09:27",
+     "t": "Explicação registrada: comportamento esperado quando o motorista usa mais de um número oficial. Card concluído."
+    }
+   ],
+   "info": "Não é falha da plataforma: o mesmo motorista pode abrir conversa por mais de um número da Shippify."
+  },
   {
    "key": "PROD-298",
    "board": "PROD",
@@ -67,13 +92,13 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-30",
    "since": "2026-12-01",
-   "updated": "2026-12-01",
-   "horas": 2,
+   "updated": "2026-12-02",
+   "horas": 3,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). A Jelou montou perfis de teste: o mais recente já bloqueia criar e editar usuários e filas, mas ainda não deixa alterar o horário das filas.",
-   "next": "responder à Jelou qual parâmetro de tempo precisa ser editável (tempos de resposta, mensagens automáticas ou outro) para liberar o perfil",
+   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). O perfil de teste já bloqueia criar e editar usuários e filas; falta só liberar a alteração do horário das filas.",
+   "next": "aguardar a Jelou ajustar o perfil de teste para liberar a edição do horário das filas que o usuário supervisiona; depois validar e liberar aos usuários",
    "updates": [
     {
      "d": "2026-11-30",
@@ -89,6 +114,16 @@ const DATA = {
      "d": "2026-12-01",
      "h": "09:05",
      "t": "Enviado à Jelou um vídeo mostrando o ajuste de horário que o usuário precisa fazer; o tempo de espera da fila pode ficar no padrão de 1 hora. Card bloqueado à espera da Jelou. Atenção: os últimos e-mails foram para um endereço que devolve erro e precisam ser reenviados."
+    },
+    {
+     "d": "2026-12-01",
+     "h": "16:54",
+     "t": "Cobrança reenviada ao endereço correto da Jelou; ela voltou a perguntar qual parâmetro de tempo precisa ser editável."
+    },
+    {
+     "d": "2026-12-02",
+     "h": "09:38",
+     "t": "Esclarecido à Jelou (com cópia ao Márcio) que não se trata de tempos de resposta nem de mensagens automáticas: é editar o horário das filas que o usuário supervisiona. Vídeo do fluxo reenviado; segue bloqueado aguardando a Jelou."
     }
    ],
    "info": "Dá autonomia à operação para mudar horários de atendimento sem correr o risco de quebrar o robô de atendimento."
@@ -462,14 +497,19 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-16",
    "since": "2026-11-23",
-   "updated": "2026-11-25",
+   "updated": "2026-12-02",
    "horas": 1.75,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou.",
-   "next": "reunião com a Jelou remarcada para 27/11 às 11h para tirar as dúvidas de custo, limites e gravações; depois levar a decisão ao Márcio",
+   "next": "receber a documentação da Jelou por e-mail; a tendência é não seguir com o desenvolvimento das ligações",
    "updates": [
+    {
+     "d": "2026-12-02",
+     "h": "11:45",
+     "t": "Informado à Jelou que aguardamos a documentação por e-mail e que provavelmente não seguiremos com as ligações. A Jelou confirmou que o pedido de autorização da ligação pode ir como mensagem de serviço (mais barata); a Shippify respondeu que o maior impacto é no fluxo de atendimento, não só no custo."
+    },
     {
      "d": "2026-11-24",
      "h": "13:20",
@@ -951,18 +991,23 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-10-28",
    "since": "2026-11-04",
-   "updated": "2026-11-13",
-   "horas": 2,
+   "updated": "2026-12-02",
+   "horas": 3,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Fluxos do RH finalizados; status passou a bloqueado em 04/11, após a conversa com a Fernanda sobre as dúvidas dos fluxos.",
-   "next": "receber os fluxos restantes do RH, montar no Jelou e seguir para testes internos",
+   "ctx": "O RH enviou os fluxos e a estrutura do atendimento está sendo montada no Jelou; os menus de Férias e de Benefícios já estão prontos.",
+   "next": "gravar os vídeos de tutorial e incluí-los no fluxo; depois testar todos os caminhos do menu (reunião com o RH em 03/12 às 16h)",
    "updates": [
     {
      "d": "2026-11-05",
      "h": "10:22",
      "t": "Reunião de alinhamento com o RH feita; aguardando o RH terminar os fluxos restantes (motivos de contato, opções de menu e textos padrão)."
+    },
+    {
+     "d": "2026-12-02",
+     "h": "13:40",
+     "t": "Mais uma parte do fluxo do RH montada no Jelou: menus de Férias (agendar, alterar, pagamento) e de Benefícios (alimentação e transporte, convênios, bem-estar, educação, bônus). Faltam os vídeos de tutorial antes dos testes."
     }
    ],
    "info": "Fluxo de atendimento do RH no Jelou: colaboradores falam com o RH pelo WhatsApp oficial, com filas e respostas organizadas."
@@ -1085,14 +1130,19 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-11-16",
-   "updated": "2026-11-27",
+   "updated": "2026-12-02",
    "horas": 7.75,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. A Jelou orçou US$ 960 e aceitou US$ 400 (valor único), com pagamento da implantação nos primeiros 10 dias de janeiro. Em 26/11 o Márcio aprovou, por e-mail à Jelou, o desenvolvimento e as condições de pagamento.",
-   "next": "combinar com a Jelou o início do desenvolvimento e a data dos testes com os 6 operadores",
+   "next": "receber da Jelou o cronograma do desenvolvimento e combinar a data dos testes com os 6 operadores",
    "updates": [
+    {
+     "d": "2026-12-02",
+     "h": "09:43",
+     "t": "Pedido à Jelou o prazo de desenvolvimento do CSAT aprovado; a Jelou vai cobrar o cronograma do time técnico."
+    },
     {
      "d": "2026-11-27",
      "h": "09:23",
@@ -2520,40 +2570,54 @@ const DATA = {
   },
   {
    "d": "2026-12-02",
-   "s": "15:00",
-   "e": "15:45",
-   "t": "Automação Webcontinental",
-   "fr": "jelou",
-   "com": "Operações / conta Webcontinental",
+   "s": "14:00",
+   "e": "16:00",
+   "t": "Gustavo / Vinicius",
+   "fr": "dash",
+   "com": "Dados (SRG)",
    "marcio": false,
    "destaque": false,
-   "info": "Alinhar o envio automático do link de rastreio por WhatsApp para os clientes da Webcontinental (remarcada de 01/12 para 02/12).",
+   "info": "Sessão de trabalho para preparar a apresentação do novo programa de dados ao time de Produto.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-03",
+   "s": "11:00",
+   "e": "11:45",
+   "t": "Automação Webcontinental",
+   "fr": "jelou",
+   "com": "Marketplace / operações",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhar o envio automático do link de rastreio por WhatsApp para os clientes da Webcontinental (remarcada de 02/12 15h para 03/12 11h).",
    "rel": [
     "PROD-298"
    ]
   },
   {
-   "d": "2026-12-02",
+   "d": "2026-12-03",
    "s": "16:00",
    "e": "17:00",
+   "t": "Jelou · fluxo de atendimento do RH",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Revisar com o RH o fluxo de atendimento montado no Jelou antes dos testes.",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "s": "14:00",
+   "e": "15:00",
    "t": "Weekly Product Meeting",
    "fr": "ops",
    "com": "Márcio + produto",
    "marcio": true,
    "destaque": false,
-   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
-   "rel": []
-  },
-  {
-   "d": "2026-12-04",
-   "s": "16:00",
-   "e": "18:00",
-   "t": "Monthly Tech Meeting",
-   "fr": "ops",
-   "com": "Tech",
-   "marcio": false,
-   "destaque": false,
-   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos.",
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização (remarcada de 02/12 para sexta 04/12 às 14h).",
    "rel": []
   },
   {
@@ -2616,6 +2680,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-11",
+   "s": "16:00",
+   "e": "18:00",
+   "t": "Monthly Tech Meeting",
+   "fr": "ops",
+   "com": "Tech",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos (remarcada de 04/12 para 11/12).",
    "rel": []
   },
   {
@@ -5979,6 +6055,90 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a22c5a845a80766",
    "info": "Com essa resposta a Jelou libera o perfil que permite à operação mudar horários sem risco de apagar filas."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "09:24",
+   "src": "slack",
+   "t": "Migração das contas de WhatsApp: sugerido fazer às 20h",
+   "det": "Respondido à Jelou que a data ainda será definida e proposto o horário das 20h, fora do atendimento.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "A troca leva cerca de 10 minutos sem WhatsApp; fazer à noite evita parar o atendimento aos entregadores."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "09:38",
+   "src": "email",
+   "t": "Perfil só para horários das filas: escopo esclarecido à Jelou",
+   "det": "Explicado que não é tempo de resposta nem mensagem automática: o usuário precisa editar o horário das filas que supervisiona, sem criar equipes nem mexer em usuários. Vídeo do fluxo reenviado.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a22c5a845a80766",
+   "info": "Com a dúvida da Jelou respondida, o perfil pode ser finalizado e a operação ganha autonomia sobre os horários."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "09:43",
+   "src": "slack",
+   "t": "Cobrado à Jelou o prazo de desenvolvimento do CSAT",
+   "det": "Perguntado o prazo do desenvolvimento do CSAT já aprovado; a Jelou vai pedir o cronograma ao time técnico.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Sem o cronograma da Jelou não dá para marcar os testes da pesquisa de satisfação com os 6 times."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "10:05",
+   "src": "slack",
+   "t": "Aviso aos times: instabilidade na Meta",
+   "det": "Times de atendimento avisados de que a Meta está com instabilidade e que falhas em modelos ou campanhas podem vir daí.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Evita que os times abram chamados por falhas de envio que são da Meta, e não do Jelou."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "11:02",
+   "src": "slack",
+   "t": "Relatórios de faturamento do Jelou: acesso escalado pela Jelou",
+   "det": "O perfil do Vinicius já deveria ver os relatórios de faturamento; a Jelou escalou o problema ao time técnico dela.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Com esse acesso, a conferência da fatura do Jelou passa a ser feita direto na plataforma."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "11:45",
+   "src": "slack",
+   "t": "Ligações via Jelou: tendência é não seguir",
+   "det": "Informado à Jelou que aguardamos a documentação por e-mail e que provavelmente não seguiremos com o desenvolvimento. A Jelou confirmou que o pedido de autorização da ligação pode sair como mensagem de serviço, mais barata.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Evita o custo de implantação das ligações; o ganho esperado no atendimento não compensaria."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "15:17",
+   "src": "slack",
+   "t": "Apresentação do novo programa de dados proposta para 09/12 às 14h",
+   "det": "Convite ao time de Produto para a apresentação, com o Gustavo, de uma nova área de dados que vai apoiar a criação de DCPs e demandas.",
+   "tag": "Info",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "O time de Produto passa a ter apoio de dados para justificar e priorizar novas demandas."
   }
  ],
  "riscos": [
