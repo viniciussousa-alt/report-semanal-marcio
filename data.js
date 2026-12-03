@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-02T15:33";
-const TODAY = "2026-12-02";
+const SNAPSHOT = "2026-12-03T07:33";
+const TODAY = "2026-12-03";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2026-12-16",
+ "fim": "2026-12-17",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -88,32 +88,32 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · perfil só para alterar horários das filas (Ticket #23137)",
-   "status": "blocked",
+   "status": "done",
    "prio": "Medium",
    "created": "2026-11-30",
-   "since": "2026-12-01",
+   "since": "2026-12-02",
    "updated": "2026-12-02",
-   "horas": 3,
-   "done": null,
-   "proxy": false,
+   "horas": 5,
+   "done": "2026-12-02",
+   "proxy": true,
    "due": null,
-   "ctx": "A operação quer ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). O perfil de teste já bloqueia criar e editar usuários e filas; falta só liberar a alteração do horário das filas.",
-   "next": "aguardar a Jelou ajustar o perfil de teste para liberar a edição do horário das filas que o usuário supervisiona; depois validar e liberar aos usuários",
+   "ctx": "A operação queria ajustar sozinha os horários das filas de atendimento sem poder desativar ou excluir filas, porque elas estão ligadas ao Brain (o robô de atendimento). Com a Jelou foi criado um perfil específico que só permite editar o horário das filas que o usuário supervisiona.",
+   "next": "nenhum; perfil liberado e manual entregue à liderança do atendimento",
    "updates": [
     {
-     "d": "2026-11-30",
-     "h": "11:55",
-     "t": "Pedido aberto com a Jelou; ela confirmou que não existe perfil tão específico e que exigiria desenvolvimento. Enviado o escopo: pode editar horários, não pode desativar nem excluir filas."
+     "d": "2026-12-02",
+     "h": "16:30",
+     "t": "Perfil liberado para a liderança do atendimento, com manual passo a passo, para 5 filas (Aprovação de cadastro, Alocações SFS, Suporte em rota, Outros assuntos CX e Suporte financeiro). Card concluído."
     },
     {
-     "d": "2026-11-30",
-     "h": "16:52",
-     "t": "Dois perfis de teste avaliados com a Jelou: os bloqueios funcionaram, mas falta liberar a alteração do horário das filas. A Jelou pediu para indicarmos exatamente qual tempo precisa ser editável; o retorno ficou para 01/12."
+     "d": "2026-12-02",
+     "h": "16:05",
+     "t": "Após os ajustes da Jelou, o perfil de teste foi validado: permite editar o horário das filas sem criar usuários, criar equipes, desativar ou excluir filas."
     },
     {
-     "d": "2026-12-01",
-     "h": "09:05",
-     "t": "Enviado à Jelou um vídeo mostrando o ajuste de horário que o usuário precisa fazer; o tempo de espera da fila pode ficar no padrão de 1 hora. Card bloqueado à espera da Jelou. Atenção: os últimos e-mails foram para um endereço que devolve erro e precisam ser reenviados."
+     "d": "2026-12-02",
+     "h": "09:38",
+     "t": "Esclarecido à Jelou (com cópia ao Márcio) que não se trata de tempos de resposta nem de mensagens automáticas: é editar o horário das filas que o usuário supervisiona. Vídeo do fluxo reenviado; segue bloqueado aguardando a Jelou."
     },
     {
      "d": "2026-12-01",
@@ -121,12 +121,22 @@ const DATA = {
      "t": "Cobrança reenviada ao endereço correto da Jelou; ela voltou a perguntar qual parâmetro de tempo precisa ser editável."
     },
     {
-     "d": "2026-12-02",
-     "h": "09:38",
-     "t": "Esclarecido à Jelou (com cópia ao Márcio) que não se trata de tempos de resposta nem de mensagens automáticas: é editar o horário das filas que o usuário supervisiona. Vídeo do fluxo reenviado; segue bloqueado aguardando a Jelou."
+     "d": "2026-12-01",
+     "h": "09:05",
+     "t": "Enviado à Jelou um vídeo mostrando o ajuste de horário que o usuário precisa fazer; o tempo de espera da fila pode ficar no padrão de 1 hora. Card bloqueado à espera da Jelou. Atenção: os últimos e-mails foram para um endereço que devolve erro e precisam ser reenviados."
+    },
+    {
+     "d": "2026-11-30",
+     "h": "16:52",
+     "t": "Dois perfis de teste avaliados com a Jelou: os bloqueios funcionaram, mas falta liberar a alteração do horário das filas. A Jelou pediu para indicarmos exatamente qual tempo precisa ser editável; o retorno ficou para 01/12."
+    },
+    {
+     "d": "2026-11-30",
+     "h": "11:55",
+     "t": "Pedido aberto com a Jelou; ela confirmou que não existe perfil tão específico e que exigiria desenvolvimento. Enviado o escopo: pode editar horários, não pode desativar nem excluir filas."
     }
    ],
-   "info": "Dá autonomia à operação para mudar horários de atendimento sem correr o risco de quebrar o robô de atendimento."
+   "info": "A liderança do atendimento passou a mudar sozinha os horários das filas, sem risco de quebrar o robô de atendimento."
   },
   {
    "key": "BI-75",
@@ -493,18 +503,23 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · ligações de WhatsApp entre atendente e motorista (análise da proposta)",
-   "status": "doing",
+   "status": "blocked",
    "prio": "Medium",
    "created": "2026-11-16",
-   "since": "2026-11-23",
+   "since": "2026-12-02",
    "updated": "2026-12-02",
    "horas": 1.75,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou.",
-   "next": "receber a documentação da Jelou por e-mail; a tendência é não seguir com o desenvolvimento das ligações",
+   "next": "receber o documento da Jelou e usá-lo para explicar à operação por que as ligações não vão seguir",
    "updates": [
+    {
+     "d": "2026-12-02",
+     "h": "16:50",
+     "t": "A Jelou vai enviar o documento da proposta mesmo sabendo que ele não resolve a necessidade; o documento serve para justificar à operação a complexidade do processo. Card bloqueado aguardando o envio."
+    },
     {
      "d": "2026-12-02",
      "h": "11:45",
@@ -2704,6 +2719,18 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-17",
+   "s": "17:00",
+   "e": "17:45",
+   "t": "Planejamento Estratégico Ops",
+   "fr": "ops",
+   "com": "Líderes de cada área",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
    "rel": []
   }
  ],
@@ -6139,6 +6166,78 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "O time de Produto passa a ter apoio de dados para justificar e priorizar novas demandas."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "16:30",
+   "src": "slack",
+   "t": "Liderança do atendimento já altera sozinha os horários das filas no Jelou",
+   "det": "Perfil de acesso criado com a Jelou e validado; manual enviado no canal de visibilidade de dados da operação. Criar, editar, desativar ou excluir filas continua só com Tecnologia.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "O atendimento ganha autonomia para ajustar horários sem depender de Tecnologia e sem risco de desconfigurar o robô."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "16:50",
+   "src": "slack",
+   "t": "Ligações via Jelou: documento da proposta será enviado para justificar a decisão",
+   "det": "A Jelou vai mandar o documento mesmo sabendo que não resolve a necessidade; ele será usado para explicar à operação a complexidade das ligações.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Dá base formal para comunicar à operação por que as ligações pelo Jelou não vão seguir."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "17:08",
+   "src": "slack",
+   "t": "Jelou: só clientes com plano de workflows podem desenvolver fluxos; IA será cobrada à parte",
+   "det": "A Jelou informou que a Shippify não foi bloqueada pela relação comercial, mas que a regra geral exige o plano de workflows, e que o consumo de IA terá cobrança transparente. Perguntado se o uso de IA no atendimento já estaria liberado; aguardando resposta.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Usar IA nos fluxos do Jelou pode exigir mudança de plano e trazer um custo novo a avaliar."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "17:27",
+   "src": "email",
+   "t": "Atendente bloqueada no Jelou: acesso liberado no mesmo dia",
+   "det": "Chamado aberto com a Jelou e urgência pedida à gerente da conta; a usuária foi desbloqueada às 18h19 e a Jelou escalou a causa do erro para análise.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2386fe20a7c027",
+   "info": "Uma atendente ficou sem acesso à plataforma por algumas horas; o acesso voltou e a causa está sendo investigada."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "17:48",
+   "src": "slack",
+   "t": "Cobrada a previsão de chegada dos aparelhos",
+   "det": "Pergunta enviada a Compras sobre a data de chegada dos celulares pedidos para os times.",
+   "tag": "Pendência",
+   "fr": "ops",
+   "marcio": false,
+   "link": null,
+   "info": "Sem os aparelhos, a entrega dos chips corporativos aos times continua parada (PROD-238)."
+  },
+  {
+   "d": "2026-12-02",
+   "h": "19:14",
+   "src": "slack",
+   "t": "Jelou liberou os relatórios com dados de faturamento",
+   "det": "A gerente da conta confirmou que os relatórios já estão disponíveis.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Permite conferir na plataforma os dados usados na fatura mensal do Jelou."
   }
  ],
  "riscos": [
