@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-03T07:33";
+const SNAPSHOT = "2026-12-03T15:35";
 const TODAY = "2026-12-03";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-77",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · atendente indisponível recebeu transferência de chat",
+   "status": "blocked",
+   "prio": "Medium",
+   "created": "2026-12-03",
+   "since": "2026-12-03",
+   "updated": "2026-12-03",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "Uma atendente estava com status de indisponível no Jelou e mesmo assim recebeu um chat transferido. O caso foi aberto no suporte da Jelou (ticket 23239) com prints, com o Márcio em cópia.",
+   "next": "aguardar a análise da Jelou (prazo de 24 horas úteis)",
+   "updates": [
+    {
+     "d": "2026-12-03",
+     "h": "15:09",
+     "t": "Chamado aberto no suporte da Jelou com evidências; card fica bloqueado aguardando a resposta."
+    }
+   ],
+   "info": "Se o status de indisponível não for respeitado, chats podem cair com quem não está atendendo e o cliente fica sem resposta."
+  },
   {
    "key": "BI-76",
    "board": "BI",
@@ -43,14 +68,20 @@ const DATA = {
    "prio": "High",
    "created": "2026-11-30",
    "since": "2026-11-30",
-   "updated": "2026-11-30",
-   "horas": 0,
+   "updated": "2026-12-03",
+   "horas": 0.5,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "montar e testar a automação; alinhamento remarcado para 02/12 às 15h",
-   "updates": [],
+   "next": "agendar com a responsável pela dash a ativação das configurações e então rodar os testes",
+   "updates": [
+    {
+     "d": "2026-12-03",
+     "h": "11:58",
+     "t": "Testes travados: algumas configurações da dash estão desligadas e não há permissão para ativá-las; será marcada uma conversa para a ativação."
+    }
+   ],
    "info": "O cliente final passa a receber o link de rastreio sozinho, o que reduz contatos perguntando onde está o pedido."
   },
   {
@@ -1145,14 +1176,19 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-11-16",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "horas": 7.75,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. A Jelou orçou US$ 960 e aceitou US$ 400 (valor único), com pagamento da implantação nos primeiros 10 dias de janeiro. Em 26/11 o Márcio aprovou, por e-mail à Jelou, o desenvolvimento e as condições de pagamento.",
-   "next": "receber da Jelou o cronograma do desenvolvimento e combinar a data dos testes com os 6 operadores",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor acertado de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 03/12 a Jelou entregou a implantação no projeto Comunidade, pronta para testes.",
+   "next": "receber da Jelou o roteiro de testes e o acesso, testar internamente e marcar a sessão conjunta de validação",
    "updates": [
+    {
+     "d": "2026-12-03",
+     "h": "15:24",
+     "t": "Jelou concluiu o CSAT no Comunidade e propôs uma sessão de testes; pedido o roteiro de testes e o acesso para uma rodada interna antes, e perguntado se basta testar com um usuário só."
+    },
     {
      "d": "2026-12-02",
      "h": "09:43",
@@ -2648,15 +2684,15 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-08",
-   "s": "09:10",
-   "e": "09:50",
+   "d": "2026-12-10",
+   "s": "10:00",
+   "e": "10:40",
    "t": "Jelou · fluxo de atendimento de T&D com o RH",
    "fr": "jelou",
    "com": "RH",
    "marcio": false,
    "destaque": false,
-   "info": "Alinhar com o RH o fluxo de atendimento de Treinamento e Desenvolvimento no Jelou.",
+   "info": "Alinhar com o RH o fluxo de atendimento de Treinamento e Desenvolvimento no Jelou (remarcada de 08/12 para 10/12).",
    "rel": [
     "PROD-288"
    ]
@@ -2731,6 +2767,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-09",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Apresentação · programa de Data Analytics",
+   "fr": "dash",
+   "com": "time de dados",
+   "marcio": false,
+   "destaque": true,
+   "info": "Apresentação do novo programa de dados para o time, marcada pelo Vinicius.",
    "rel": []
   }
  ],
@@ -6238,6 +6286,90 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Permite conferir na plataforma os dados usados na fatura mensal do Jelou."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "10:49",
+   "src": "slack",
+   "t": "Jelou pergunta quando sai a aprovação do plano de workflows",
+   "det": "A Jelou quer saber quando a Shippify aprova o plano de workflows para liberar o uso dos agentes de IA.",
+   "tag": "Aprovação",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Decisão de custo pendente: sem aprovar o plano, não dá para criar fluxos novos com IA no Jelou."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "11:33",
+   "src": "slack",
+   "t": "Automação Webcontinental travada por configuração da dash",
+   "det": "Comercial e Operações avisados de que algumas configurações da dash estão desligadas e sem permissão para alterar; será marcado um horário para ativá-las.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "O teste do link de rastreio automático pelo WhatsApp só avança depois dessa ativação (PROD-298)."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "13:51",
+   "src": "slack",
+   "t": "Acesso à dash recuperado após problema de senha",
+   "det": "O login na dash voltou a falhar na senha; com apoio de Tecnologia o acesso foi restabelecido.",
+   "tag": "Bloqueio",
+   "fr": "seg",
+   "marcio": false,
+   "link": null,
+   "info": "Sem acesso à dash, os testes e consultas que dependem dela ficam parados."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "14:04",
+   "src": "slack",
+   "t": "Planilha compartilhada excluída numa limpeza de Drive",
+   "det": "Uma planilha usada pelos times sumiu após a limpeza do Drive de quem era dono; pedido para restaurar e transferir a propriedade.",
+   "tag": "Pendência",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "Arquivos de trabalho ficam presos à conta de quem criou; transferir a propriedade evita perder dados."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "14:43",
+   "src": "email",
+   "t": "Jelou entregou o CSAT no Comunidade e pediu data para testes",
+   "det": "Resposta enviada pedindo o roteiro de testes e o acesso para uma rodada interna antes da sessão conjunta.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "A pesquisa de satisfação está pronta no primeiro time; falta validar antes de levar aos outros cinco (PROD-261)."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "15:09",
+   "src": "email",
+   "t": "Chamado na Jelou: chat transferido para atendente indisponível",
+   "det": "Aberto o ticket 23239 no suporte da Jelou com prints do caso.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
+   "info": "A Jelou precisa explicar por que o status de indisponível não bloqueou a transferência (BI-77)."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "15:14",
+   "src": "slack",
+   "t": "Levantamento de volume da Black Friday entregue",
+   "det": "Ainda não existe número oficial de entregas de 27 a 30/11; foram reunidos os dados públicos de pedidos e faturamento do e-commerce e as projeções das transportadoras.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "Pedido não é igual a entrega; os balanços de entregas do setor devem sair na primeira quinzena de dezembro."
   }
  ],
  "riscos": [
