@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-03T15:35";
-const TODAY = "2026-12-03";
+const SNAPSHOT = "2026-12-04T07:32";
+const TODAY = "2026-12-04";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-17",
@@ -2780,6 +2780,20 @@ const DATA = {
    "destaque": true,
    "info": "Apresentação do novo programa de dados para o time, marcada pelo Vinicius.",
    "rel": []
+  },
+  {
+   "d": "2026-12-04",
+   "s": "11:00",
+   "e": "12:00",
+   "t": "Jelou · alinhamento com o RH",
+   "fr": "jelou",
+   "com": "RH e T&D",
+   "marcio": false,
+   "destaque": false,
+   "info": "Conversa com o RH sobre o uso do Jelou no atendimento deles, antes do alinhamento do fluxo de T&D na próxima semana.",
+   "rel": [
+    "PROD-288"
+   ]
   }
  ],
  "comms": [
@@ -6370,6 +6384,54 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Pedido não é igual a entrega; os balanços de entregas do setor devem sair na primeira quinzena de dezembro."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "16:37",
+   "src": "email",
+   "t": "Jelou volta a cobrar a fatura de outubro em aberto",
+   "det": "O setor de cobrança da Jelou pediu novamente retorno sobre o pagamento da fatura de outubro, que segue pendente após o prazo de 30/11. Financeiro e Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A fatura passou do prazo combinado; se não for paga, ela se soma à cobrança de dezembro e aumenta o valor em aberto com a Jelou."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "16:55",
+   "src": "slack",
+   "t": "Meta reclassifica modelo de mensagem de serviço como marketing",
+   "det": "Modelos de mensagem criados como 'serviço' (utility) foram reclassificados pela Meta como marketing, mesmo após várias tentativas e ajustes no texto.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Mensagem classificada como marketing custa mais caro por envio, então o modelo precisa ser reescrito para ser aceito como serviço."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "17:18",
+   "src": "slack",
+   "t": "Atualização programada do Jelou na sexta (04/12) às 21h",
+   "det": "Horário combinado com a Jelou depois de validar com a operação. Durante cerca de 15 minutos não será possível acessar a plataforma nem enviar ou receber mensagens; os times de operação foram avisados.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "A parada foi marcada fora do horário de pico para não interromper atendimentos aos entregadores."
+  },
+  {
+   "d": "2026-12-03",
+   "h": "20:47",
+   "src": "email",
+   "t": "Jelou vai investigar chat transferido para atendente indisponível",
+   "det": "O suporte da Jelou respondeu ao chamado e informou que o time de plataforma fará uma análise adicional do caso antes de dar uma resposta.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
+   "info": "Ainda não há causa nem correção; até lá, atendentes marcados como indisponíveis podem continuar recebendo chats."
   }
  ],
  "riscos": [
