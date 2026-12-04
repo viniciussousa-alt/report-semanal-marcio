@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-04T15:33";
+const SNAPSHOT = "2026-12-04T16:17";
 const TODAY = "2026-12-04";
 const DATA = {
  "inicio": "2026-09-28",
@@ -1176,14 +1176,19 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-11-16",
-   "updated": "2026-12-03",
-   "horas": 7.75,
+   "updated": "2026-12-04",
+   "horas": 8.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor acertado de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 03/12 a Jelou entregou a implantação no projeto Comunidade, pronta para testes.",
-   "next": "receber da Jelou o roteiro de testes e o acesso, testar internamente e marcar a sessão conjunta de validação",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados.",
+   "next": "aguardar a Jelou replicar o CSAT nos outros 5 números e testar cada um assim que for liberado",
    "updates": [
+    {
+     "d": "2026-12-04",
+     "h": "16:16",
+     "t": "Teste interno do CSAT no Comunidade aprovado: o atendimento foi encerrado com avaliação e a resposta foi gravada corretamente no banco de dados. Informado à Jelou o nome do projeto de WhatsApp do time de Atendimento e pedido que siga para os próximos números."
+    },
     {
      "d": "2026-12-03",
      "h": "15:24",
@@ -2819,6 +2824,18 @@ const DATA = {
    "marcio": true,
    "destaque": true,
    "info": "Dia inteiro de trabalho presencial com a AWS sobre agentes de IA; ocupa a agenda toda e coincide com a Weekly BI das 14h.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-07",
+   "s": "17:45",
+   "e": "19:05",
+   "t": "Fechamento do Roadmap 2027",
+   "fr": "ops",
+   "com": "Márcio + time de produto",
+   "marcio": true,
+   "destaque": true,
+   "info": "Reunião para fechar as prioridades e entregas de produto e dados para 2027.",
    "rel": []
   }
  ],
@@ -6518,6 +6535,18 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "É o mesmo problema já aberto com a Jelou (BI-77); a operação sabe que está em análise e aguarda a correção."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "16:02",
+   "src": "email",
+   "t": "Teste do CSAT no Comunidade aprovado",
+   "det": "O Vinicius testou a pesquisa de satisfação no número do Comunidade: o atendimento foi encerrado com avaliação e a resposta foi gravada corretamente no banco de dados. A Jelou foi avisada e deve seguir para os próximos números.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "A pesquisa de satisfação já funciona de ponta a ponta no primeiro time; falta a Jelou levar para os outros cinco (PROD-261)."
   }
  ],
  "riscos": [
