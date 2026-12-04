@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-04T07:32";
+const SNAPSHOT = "2026-12-04T15:33";
 const TODAY = "2026-12-04";
 const DATA = {
  "inicio": "2026-09-28",
@@ -2661,14 +2661,14 @@ const DATA = {
   },
   {
    "d": "2026-12-04",
-   "s": "14:00",
-   "e": "15:00",
+   "s": "15:30",
+   "e": "16:30",
    "t": "Weekly Product Meeting",
    "fr": "ops",
    "com": "Márcio + produto",
    "marcio": true,
    "destaque": false,
-   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização (remarcada de 02/12 para sexta 04/12 às 14h).",
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização (remarcada para sexta 04/12 às 15h30).",
    "rel": []
   },
   {
@@ -2775,10 +2775,10 @@ const DATA = {
    "e": "15:00",
    "t": "Apresentação · programa de Data Analytics",
    "fr": "dash",
-   "com": "time de dados",
-   "marcio": false,
+   "com": "Márcio + time de dados",
+   "marcio": true,
    "destaque": true,
-   "info": "Apresentação do novo programa de dados para o time, marcada pelo Vinicius.",
+   "info": "Apresentação do novo programa de dados para o time, marcada pelo Vinicius; o Márcio e a maior parte do time já confirmaram presença.",
    "rel": []
   },
   {
@@ -2794,6 +2794,32 @@ const DATA = {
    "rel": [
     "PROD-288"
    ]
+  },
+  {
+   "d": "2026-12-07",
+   "s": "10:00",
+   "e": "11:00",
+   "t": "Jelou · atendimento do RH",
+   "fr": "jelou",
+   "com": "RH e T&D",
+   "marcio": false,
+   "destaque": false,
+   "info": "Continuação da conversa com o RH sobre como eles vão usar o Jelou no atendimento, antes do alinhamento do fluxo de T&D no dia 10/12.",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "s": "09:00",
+   "e": "18:00",
+   "t": "AWS Agent Storm · agentes de IA com a AWS",
+   "fr": "ops",
+   "com": "Márcio + time de produto e dados",
+   "marcio": true,
+   "destaque": true,
+   "info": "Dia inteiro de trabalho presencial com a AWS sobre agentes de IA; ocupa a agenda toda e coincide com a Weekly BI das 14h.",
+   "rel": []
   }
  ],
  "comms": [
@@ -6432,6 +6458,66 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
    "info": "Ainda não há causa nem correção; até lá, atendentes marcados como indisponíveis podem continuar recebendo chats."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "09:30",
+   "src": "email",
+   "t": "Jelou envia proposta revisada das chamadas por WhatsApp",
+   "det": "A Jelou mandou a versão atualizada do documento de chamadas de voz via WhatsApp, com o fluxo da demo e os custos revisados. Reforçou que o motorista precisa tocar em \"Permitir chamadas\" antes de o agente poder ligar (regra da Meta).",
+   "tag": "Aprovação",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1b1507bad29342",
+   "info": "Com a proposta em mãos, falta a Shippify decidir se aprova; a ligação só acontece se o motorista autorizar antes, senão o contato segue por chat."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "10:17",
+   "src": "email",
+   "t": "Financeiro aguarda a diretoria para programar o pagamento da Jelou",
+   "det": "O Financeiro respondeu à cobrança da Jelou dizendo que espera a confirmação da diretoria para definir a data de pagamento da fatura em aberto.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "O pagamento ainda não tem data; enquanto isso a fatura segue em aberto e a Jelou continua cobrando."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "11:04",
+   "src": "email",
+   "t": "Chamado do Jelou sobre eventos de tabulação resolvido, aguardando encerramento",
+   "det": "Lembrete automático: o chamado interno TEC-2752 (eventos de tabulação do Jelou) está marcado como resolvido há vários dias e precisa ser confirmado e fechado.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2415e967eef336",
+   "info": "O problema foi dado como resolvido pelo time técnico; falta só validar e encerrar o chamado."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "11:51",
+   "src": "email",
+   "t": "Jelou explica como testar o CSAT no Comunidade",
+   "det": "Não há roteiro formal: o teste segue o próprio atendimento. Basta combinar com a operação, mandar mensagem para o número do Comunidade, o atendente encerrar com \"Finalizar com avaliação\" e responder a pesquisa; os dados aparecem no Datum. Pode ser feito só com o usuário do Vinicius, e a sessão conjunta fica na data que a Shippify escolher.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "O teste da pesquisa de satisfação já pode ser feito sem depender da Jelou; falta combinar com a operação e marcar a sessão conjunta (PROD-261)."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "12:15",
+   "src": "slack",
+   "t": "Chat transferido a atendente indisponível vira chamado interno",
+   "det": "O caso relatado pela operação foi registrado como chamado TEC-2774 e escalado para o time responsável do Jelou; o Vinicius avisou que trará o retorno.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "É o mesmo problema já aberto com a Jelou (BI-77); a operação sabe que está em análise e aguarda a correção."
   }
  ],
  "riscos": [
