@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-04T16:17";
-const TODAY = "2026-12-04";
+const SNAPSHOT = "2026-12-07T07:32";
+const TODAY = "2026-12-07";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-17",
@@ -2674,18 +2674,6 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização (remarcada para sexta 04/12 às 15h30).",
-   "rel": []
-  },
-  {
-   "d": "2026-12-07",
-   "s": "14:00",
-   "e": "15:00",
-   "t": "Weekly Data <> SRG",
-   "fr": "dash",
-   "com": "Time SRG e dados",
-   "marcio": false,
-   "destaque": false,
-   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
    "rel": []
   },
   {
@@ -6547,6 +6535,54 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
    "info": "A pesquisa de satisfação já funciona de ponta a ponta no primeiro time; falta a Jelou levar para os outros cinco (PROD-261)."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "16:27",
+   "src": "email",
+   "t": "Jelou envia a fatura de novembro",
+   "det": "O faturamento da Jelou mandou a fatura do consumo de novembro para registro e agendamento do pagamento, com o Financeiro em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2428799c874076",
+   "info": "Mais uma fatura da Jelou entra na fila de pagamento, enquanto a de outubro ainda aguarda a diretoria."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "16:43",
+   "src": "email",
+   "t": "Jelou pede liberar verificação de segurança na rede até 14/12",
+   "det": "A Jelou identificou tentativas de login vindas da rede da Shippify que não passam pela verificação de segurança da Cloudflare e pediu que a TI libere esse endereço no firewall antes de 14/12.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a24295396e04e19",
+   "info": "Se a TI não liberar o acesso até 14/12, os atendentes podem ficar sem conseguir entrar no Jelou a partir da rede do escritório."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "17:04",
+   "src": "slack",
+   "t": "Ligações no Jelou: operação pede conversa urgente na segunda",
+   "det": "Foi pedida uma apresentação à operação para entender o que as ligações pelo Jelou podem melhorar na alocação de rotas do Ship from Store e nas captações da comunidade; a operação respondeu que precisa disso com urgência e sugeriu segunda (07/12), horário a definir.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A operação reforça a necessidade das ligações, o que pesa na decisão sobre a proposta da Jelou."
+  },
+  {
+   "d": "2026-12-04",
+   "h": "17:05",
+   "src": "slack",
+   "t": "Automação Webcontinental: teste fica para quarta (09/12)",
+   "det": "O Comercial cobrou a ativação porque o cliente tem pressa. Do lado do Jelou está pronto; falta a automação na dash, e a responsável está de feriado segunda e terça, então o teste foi marcado para quarta.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O envio automático do link de rastreio para os clientes da Webcontinental só começa depois do teste de quarta."
   }
  ],
  "riscos": [
