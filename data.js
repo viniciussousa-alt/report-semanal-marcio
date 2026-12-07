@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-07T07:32";
+const SNAPSHOT = "2026-12-07T15:35";
 const TODAY = "2026-12-07";
 const DATA = {
  "inicio": "2026-09-28",
@@ -24,7 +24,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Uma atendente estava com status de indisponível no Jelou e mesmo assim recebeu um chat transferido. O caso foi aberto no suporte da Jelou (ticket 23239) com prints, com o Márcio em cópia.",
-   "next": "aguardar a análise da Jelou (prazo de 24 horas úteis)",
+   "next": "Jelou diz ter corrigido em 07/12; validar com o atendimento se o problema ainda acontece",
    "updates": [
     {
      "d": "2026-12-03",
@@ -1172,18 +1172,23 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Estruturar CSAT no atendimento do Jelou",
-   "status": "blocked",
+   "status": "todo",
    "prio": "Low",
    "created": "2026-09-14",
-   "since": "2026-11-16",
-   "updated": "2026-12-04",
-   "horas": 8.25,
+   "since": "2026-12-07",
+   "updated": "2026-12-07",
+   "horas": 9.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados.",
-   "next": "aguardar a Jelou replicar o CSAT nos outros 5 números e testar cada um assim que for liberado",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado.",
+   "next": "fechar com a Jelou se Instagram e Web do Atendimento também recebem a pesquisa e iniciar o dashboard de CSAT com os dados",
    "updates": [
+    {
+     "d": "2026-12-07",
+     "h": "09:44",
+     "t": "CSAT testado e em produção em 5 canais de WhatsApp (Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento). Pendente: canal do aplicativo em teste e definição sobre Instagram e Web; sessão de alinhamento com a Jelou marcada para hoje às 15h."
+    },
     {
      "d": "2026-12-04",
      "h": "16:16",
@@ -2789,20 +2794,6 @@ const DATA = {
    ]
   },
   {
-   "d": "2026-12-07",
-   "s": "10:00",
-   "e": "11:00",
-   "t": "Jelou · atendimento do RH",
-   "fr": "jelou",
-   "com": "RH e T&D",
-   "marcio": false,
-   "destaque": false,
-   "info": "Continuação da conversa com o RH sobre como eles vão usar o Jelou no atendimento, antes do alinhamento do fluxo de T&D no dia 10/12.",
-   "rel": [
-    "PROD-288"
-   ]
-  },
-  {
    "d": "2026-12-08",
    "s": "09:00",
    "e": "18:00",
@@ -2825,6 +2816,72 @@ const DATA = {
    "destaque": true,
    "info": "Reunião para fechar as prioridades e entregas de produto e dados para 2027.",
    "rel": []
+  },
+  {
+   "d": "2026-12-07",
+   "s": "12:00",
+   "e": "13:00",
+   "t": "Jelou · permissões e limites de envio com a operação",
+   "fr": "jelou",
+   "com": "Operação SFS e Food",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião de emergência para definir quem pode enviar campanhas no Jelou e como funcionam os limites diários de cada time, depois que o Food ficou sem acesso.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-07",
+   "s": "15:00",
+   "e": "15:45",
+   "t": "Jelou · sessão de testes do CSAT",
+   "fr": "jelou",
+   "com": "Jelou",
+   "marcio": false,
+   "destaque": true,
+   "info": "Sessão com a Jelou para revisar os testes da pesquisa de satisfação e combinar os próximos canais.",
+   "rel": [
+    "PROD-261"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Jelou · atendimento do RH",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Remarcada das 10h para as 16h; a parte de T&D não pôde participar e o assunto segue no alinhamento de quinta (10/12).",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "s": "17:00",
+   "e": "17:30",
+   "t": "Alinhamento 1:1 com produto",
+   "fr": "ops",
+   "com": "Produto",
+   "marcio": false,
+   "destaque": false,
+   "info": "Conversa rápida com o time de produto antes do fechamento do Roadmap 2027.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-10",
+   "s": "15:00",
+   "e": "16:00",
+   "t": "Jelou · mensagens do atendimento do RH",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Definir os textos das mensagens que o RH vai usar no atendimento pelo Jelou.",
+   "rel": [
+    "PROD-288"
+   ]
   }
  ],
  "comms": [
@@ -6583,6 +6640,138 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "O envio automático do link de rastreio para os clientes da Webcontinental só começa depois do teste de quarta."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "10:33",
+   "src": "slack",
+   "t": "Lista de quem pode enviar campanhas no Ship From Store revisada",
+   "det": "Conferidos um a um os usuários com permissão de envio de campanhas no time de Ship From Store; permissões retiradas de quem não estava na lista aprovada.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Só as pessoas autorizadas pela liderança conseguem disparar campanhas, o que controla custo e evita envios indevidos."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "10:54",
+   "src": "slack",
+   "t": "Limite diário do Ship From Store reduzido para 750 hoje",
+   "det": "Como o time passou do limite na sexta (04/12), o excesso foi descontado do limite de hoje, comunicado no grupo dos times.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Quem estoura o limite de envios num dia tem menos envios no dia seguinte, para manter o custo do mês sob controle."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "11:26",
+   "src": "email",
+   "t": "Jelou explica envios de campanha por operadoras sem permissão",
+   "det": "Chamado aberto na Jelou (23280). Resposta: os envios saíram pelo envio em massa da caixa de entrada, não pela central de campanhas; para bloquear, é preciso desligar a opção de usar o modelo pela caixa de entrada em cada modelo.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a250b7253ff951b",
+   "info": "Tirar a permissão de campanha não basta: cada modelo de mensagem também precisa ser travado para não ser usado em envio em massa."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "11:43",
+   "src": "slack",
+   "t": "Novo CSAT substitui os controles manuais de satisfação",
+   "det": "Comunicado à área de atendimento que a pesquisa de satisfação passa a ser medida pelo novo CSAT do Jelou e pelo dashboard; os controles manuais feitos até aqui foram descontinuados.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A nota de satisfação passa a vir automática do Jelou, sem baixar planilhas e montar à mão."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "12:25",
+   "src": "email",
+   "t": "Jelou corrige chat transferido a atendente indisponível",
+   "det": "A Jelou identificou o comportamento, fez ajustes internos e pediu para validarmos se os chats ainda caem com atendentes indisponíveis.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
+   "info": "O problema deve estar resolvido, mas falta confirmar com o atendimento antes de fechar o card BI-77."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "12:50",
+   "src": "slack",
+   "t": "Operação define regras de acesso a campanhas no Jelou",
+   "det": "Food ficou sem acesso a monitoramento, modelos e campanhas e houve reunião com a operação. Monitoramento foi reabilitado; para SFS vale o pedido da liderança; no Food uma pessoa cria os modelos e revisa campanhas grandes; acessos de três pessoas serão revistos.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Cada time passa a ter responsáveis definidos para criar modelos e disparar campanhas, o que reduz envios fora do controle."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "14:08",
+   "src": "email",
+   "t": "Chamado TEC-2774 (chat do Jelou) segue escalado",
+   "det": "Lembrete automático: o chamado TEC-2774 está há muito tempo como escalado, aguardando retorno da Jelou.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a250d5fac2ce996",
+   "info": "Há um chamado do Tech parado esperando a Jelou e que precisa ser cobrado."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "14:23",
+   "src": "slack",
+   "t": "Jelou atualizou a conta da Shippify com a Meta",
+   "det": "Pedido aos times que confirmem se os modelos de mensagem seguem aprovados; os primeiros retornos dizem que está tudo certo.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Uma mudança na conta do WhatsApp poderia derrubar modelos de mensagem; a checagem garante que os envios continuam funcionando."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "14:54",
+   "src": "email",
+   "t": "Custos do Jelou de 01 a 06/12 e prévia da fatura de dezembro",
+   "det": "Mensagens: US$ 542,89 (R$ 3.229,71), média diária 38,7% menor que a semana anterior. Projeção de dezembro perto de US$ 2.805 em mensagens (novembro: US$ 8.245). Prévia da fatura: US$ 1.773,93. Ship From Store (04/12) e Food (01/12) passaram do limite diário.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a251a1c227ef13f",
+   "info": "O custo de dezembro está bem abaixo de novembro, mas dois times ainda estouraram o limite de envios."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "15:23",
+   "src": "slack",
+   "t": "Reunião com o RH sobre o Jelou fica para quinta (10/12)",
+   "det": "A parte de T&D não conseguiu participar da reunião da tarde; o assunto segue no alinhamento de quinta.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O fluxo do RH no Jelou anda na quinta, sem impacto no prazo combinado."
+  },
+  {
+   "d": "2026-12-07",
+   "h": "15:26",
+   "src": "slack",
+   "t": "Dashboard de CSAT publicado",
+   "det": "Link do novo dashboard de satisfação do atendimento compartilhado com a área de produto.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "link": "",
+   "info": "Já existe um painel para acompanhar a nota de satisfação dos atendimentos do Jelou."
   }
  ],
  "riscos": [
