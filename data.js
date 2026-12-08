@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-08T07:32";
+const SNAPSHOT = "2026-12-08T15:32";
 const TODAY = "2026-12-08";
 const DATA = {
  "inicio": "2026-09-28",
@@ -2707,18 +2707,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-08",
-   "s": "14:00",
-   "e": "14:45",
-   "t": "Weekly BI Meeting",
-   "fr": "dash",
-   "com": "Márcio",
-   "marcio": true,
-   "destaque": false,
-   "info": "Reunião semanal com o Márcio para revisar entregas, prioridades e bloqueios de BI.",
-   "rel": []
-  },
-  {
    "d": "2026-12-09",
    "s": "16:00",
    "e": "17:00",
@@ -2907,6 +2895,30 @@ const DATA = {
    "rel": [
     "PROD-288"
    ]
+  },
+  {
+   "d": "2026-12-09",
+   "s": "11:00",
+   "e": "12:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG sobre dados e ferramentas; nesta semana saiu da segunda à tarde para quarta de manhã.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-16",
+   "s": "11:30",
+   "e": "12:30",
+   "t": "Canais de contato com entregadores no EDSP",
+   "fr": "jelou",
+   "com": "Operação EDSP, SRG, Márcio",
+   "marcio": true,
+   "destaque": true,
+   "info": "Decidir se entra uma solução provisória para falar com entregadores e líderes no EDSP ou se o cenário atual segue até a solução definitiva no app, com etapas e responsáveis.",
+   "rel": []
   }
  ],
  "comms": [
@@ -6869,6 +6881,78 @@ const DATA = {
    "fr": "jelou",
    "marcio": false,
    "info": "A decisão de contratar as ligações vai considerar a opinião de quem usaria no dia a dia."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "09:23",
+   "src": "slack",
+   "t": "Novo motorista incluído na fila de pilotos do Jelou",
+   "det": "Pedido da operação às 09:03 e atendido às 09:23.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Mais uma pessoa passa a receber os atendimentos da fila de pilotos no Jelou."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "09:38",
+   "src": "slack",
+   "t": "Ligações pelo WhatsApp só depois de comparar custos e rodar piloto",
+   "det": "A operação perguntou o custo de implantação e das ligações; lembrou que o Nvoip foi desligado porque muitas ligações tentadas não eram atendidas, e pediu comparar ligações x mensagens com um piloto antes de ativar.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "As ligações pelo Jelou não serão ligadas direto: primeiro é preciso levantar o custo e testar se as pessoas atendem mais que as mensagens."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "10:48",
+   "src": "slack",
+   "t": "Envios em massa do Jelou só pelo botão de Campanhas",
+   "det": "Um envio saiu sem nome de campanha porque foi feito pela caixa de entrada; o atendimento foi orientado a usar apenas o botão de Campanhas.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Com todos os envios pela tela de Campanhas, cada disparo fica com nome e motivo, o que permite acompanhar custo e resultado."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "11:29",
+   "src": "slack",
+   "t": "Ship From Store prefere piloto antes de contratar ligações",
+   "det": "No SFS as ligações serviriam mais para orientar os lojistas na coleta e na rota do que para alocar entregadores; a área quer avaliar custos ou fazer um piloto para definir limites de uso.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "O SFS vê utilidade nas ligações, mas quer testar em pequena escala antes de assumir o custo."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "13:34",
+   "src": "email",
+   "t": "Jelou pede proteger as chaves de acesso usadas nos fluxos",
+   "det": "A Jelou encontrou chaves de acesso escritas direto em 9 etapas de integração (Marketplace, Driver Brasil, Tracking e Shippify Brasil Web). Pede guardá-las como segredo da empresa, republicar, conferir os logs e gerar chaves novas.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2568205115a660",
+   "info": "Ajuste de segurança: as chaves ficaram visíveis dentro dos fluxos e precisam ser trocadas e escondidas para evitar uso indevido."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "15:13",
+   "src": "slack",
+   "t": "Número da loja do entregador ganha fluxo básico no Jelou",
+   "det": "Ficou definido montar o fluxo básico do número da loja no Jelou; esse número será indicado à Venddor para o site e o botão de ajuda do app. O fluxo ideal virá da operação e precisa gerar o mínimo de chats, pois só uma pessoa vai atender. O fluxo com IA ou com a Venddor segue em avaliação.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "A loja do entregador terá um WhatsApp de atendimento no Jelou já agora, com fluxo enxuto para não sobrecarregar a única atendente."
   }
  ],
  "riscos": [
