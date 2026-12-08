@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-07T15:35";
-const TODAY = "2026-12-07";
+const SNAPSHOT = "2026-12-08T07:32";
+const TODAY = "2026-12-08";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-17",
@@ -14,25 +14,30 @@ const DATA = {
    "board": "BI",
    "frente": "jelou",
    "titulo": "Jelou · atendente indisponível recebeu transferência de chat",
-   "status": "blocked",
+   "status": "done",
    "prio": "Medium",
    "created": "2026-12-03",
-   "since": "2026-12-03",
-   "updated": "2026-12-03",
+   "since": "2026-12-07",
+   "updated": "2026-12-07",
    "horas": 0,
-   "done": null,
-   "proxy": false,
+   "done": "2026-12-07",
+   "proxy": true,
    "due": null,
-   "ctx": "Uma atendente estava com status de indisponível no Jelou e mesmo assim recebeu um chat transferido. O caso foi aberto no suporte da Jelou (ticket 23239) com prints, com o Márcio em cópia.",
-   "next": "Jelou diz ter corrigido em 07/12; validar com o atendimento se o problema ainda acontece",
+   "ctx": "Uma atendente estava com status de indisponível no Jelou e mesmo assim recebeu um chat transferido. O caso foi aberto no suporte da Jelou (ticket 23239) com prints, com o Márcio em cópia. Em 07/12 a Jelou informou que identificou a falha e aplicou um ajuste interno; o atendimento foi avisado de que o operador ausente não recebe mais chats.",
+   "next": "nenhum: card concluído; reabrir com a Jelou se o problema voltar",
    "updates": [
+    {
+     "d": "2026-12-07",
+     "h": "17:05",
+     "t": "A Jelou corrigiu a falha; atendimento avisado no #tech-support de que o operador ausente não recebe mais chats. Card concluído."
+    },
     {
      "d": "2026-12-03",
      "h": "15:09",
      "t": "Chamado aberto no suporte da Jelou com evidências; card fica bloqueado aguardando a resposta."
     }
    ],
-   "info": "Se o status de indisponível não for respeitado, chats podem cair com quem não está atendendo e o cliente fica sem resposta."
+   "info": "O status de indisponível voltou a ser respeitado, evitando chats parados com quem não está atendendo."
   },
   {
    "key": "BI-76",
@@ -344,18 +349,23 @@ const DATA = {
    "board": "BI",
    "frente": "jelou",
    "titulo": "Jelou · pedido do atendimento para ligar aos entregadores pela plataforma",
-   "status": "doing",
+   "status": "done",
    "prio": "Medium",
    "created": "2026-11-23",
-   "since": "2026-11-23",
-   "updated": "2026-11-23",
+   "since": "2026-12-07",
+   "updated": "2026-12-07",
    "horas": 0,
-   "done": null,
+   "done": "2026-12-07",
    "proxy": false,
    "due": null,
-   "ctx": "O atendimento operacional pediu no #tech-support uma função de ligação no Jelou para falar direto com os entregadores. O tema já é avaliado no PROD-293 (ligações de WhatsApp via Jelou).",
-   "next": "acompanhar pelo PROD-293; dar o retorno ao atendimento depois da reunião com a Jelou em 25/11",
+   "ctx": "O atendimento operacional pediu no #tech-support uma função de ligação no Jelou para falar direto com os entregadores. O tema já é avaliado no PROD-293 (ligações de WhatsApp via Jelou). Em 07/12 o atendimento foi informado de que a proposta e o fluxo das ligações chegaram da Jelou e que os custos estão em avaliação.",
+   "next": "nenhum: card concluído; a decisão segue no PROD-293",
    "updates": [
+    {
+     "d": "2026-12-07",
+     "h": "17:25",
+     "t": "Retorno dado ao atendimento: proposta e fluxo das ligações recebidos da Jelou, custos em avaliação; se aprovado, será marcada uma apresentação ao time. Card concluído."
+    },
     {
      "d": "2026-11-23",
      "h": "14:38",
@@ -538,14 +548,19 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-16",
    "since": "2026-12-02",
-   "updated": "2026-12-02",
+   "updated": "2026-12-07",
    "horas": 1.75,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou.",
-   "next": "receber o documento da Jelou e usá-lo para explicar à operação por que as ligações não vão seguir",
+   "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou. Em 07/12 a proposta voltou a ser avaliada: a liderança de Operações abriu uma consulta com os líderes para saber se as ligações resolvem problemas reais de alocação e captação antes de decidir.",
+   "next": "reunir a opinião dos líderes de Operações e, com os custos, decidir se a implantação segue",
    "updates": [
+    {
+     "d": "2026-12-07",
+     "h": "19:20",
+     "t": "Vídeo da demonstração enviado ao Márcio e à liderança de Operações; a operação abriu um grupo com os líderes para avaliar onde as ligações ajudam (alocação e captação), riscos e volume de mensagens por rota."
+    },
     {
      "d": "2026-12-02",
      "h": "16:50",
@@ -1172,18 +1187,28 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Estruturar CSAT no atendimento do Jelou",
-   "status": "todo",
+   "status": "doing",
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-12-07",
    "updated": "2026-12-07",
-   "horas": 9.25,
+   "horas": 11.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado.",
-   "next": "fechar com a Jelou se Instagram e Web do Atendimento também recebem a pesquisa e iniciar o dashboard de CSAT com os dados",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Na reunião com a Jelou ficou combinado verificar o CSAT no canal do aplicativo e no Instagram e Facebook do Atendimento; a Jelou vai informar o prazo.",
+   "next": "aguardar a Jelou habilitar o CSAT no canal do aplicativo e no Instagram/Facebook do Atendimento, com prazo; automatizar a atualização da planilha do dashboard",
    "updates": [
+    {
+     "d": "2026-12-07",
+     "h": "16:11",
+     "t": "Reunião com a Jelou: teste pelo aplicativo chegou ao atendimento e as respostas estão indo para o banco. A Jelou vai verificar o CSAT no canal do aplicativo e no Instagram e Facebook do Atendimento e informar o prazo. Card passou para Teste."
+    },
+    {
+     "d": "2026-12-07",
+     "h": "16:11",
+     "t": "Dashboard de CSAT publicado: nota média, % de satisfeitos e insatisfeitos, CSAT por área, equipe e canal, ranking de atendentes e mural de comentários. Dados vêm de uma planilha atualizada a partir do Jelou, sem o telefone dos motoristas. Primeiras 3 avaliações reais registradas (notas 5, 4 e 4)."
+    },
     {
      "d": "2026-12-07",
      "h": "09:44",
@@ -2682,20 +2707,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-10",
-   "s": "10:00",
-   "e": "10:40",
-   "t": "Jelou · fluxo de atendimento de T&D com o RH",
-   "fr": "jelou",
-   "com": "RH",
-   "marcio": false,
-   "destaque": false,
-   "info": "Alinhar com o RH o fluxo de atendimento de Treinamento e Desenvolvimento no Jelou (remarcada de 08/12 para 10/12).",
-   "rel": [
-    "PROD-288"
-   ]
-  },
-  {
    "d": "2026-12-08",
    "s": "14:00",
    "e": "14:45",
@@ -2879,6 +2890,20 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Definir os textos das mensagens que o RH vai usar no atendimento pelo Jelou.",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "s": "10:30",
+   "e": "11:30",
+   "t": "Jelou · atendimento do RH",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Continuação do alinhamento do fluxo de atendimento do RH no Jelou, incluindo a parte de Treinamento e Desenvolvimento (remarcada de 07/12).",
    "rel": [
     "PROD-288"
    ]
@@ -6772,6 +6797,78 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Já existe um painel para acompanhar a nota de satisfação dos atendimentos do Jelou."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "15:46",
+   "src": "slack",
+   "t": "Vídeo das ligações pelo Jelou enviado ao Márcio",
+   "det": "Demonstração de como o atendente liga para o motorista pelo WhatsApp de dentro da conversa no Jelou.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "info": "Material para apoiar a decisão sobre contratar ou não as ligações da Jelou."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "16:45",
+   "src": "slack",
+   "t": "Dashboard de CSAT enviado às lideranças da operação",
+   "det": "Link do painel de satisfação compartilhado com as lideranças de Operações e Atendimento, com acesso restrito à liderança.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "info": "As lideranças já conseguem acompanhar a nota que os motoristas dão ao atendimento de cada time."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "17:05",
+   "src": "slack",
+   "t": "Atendimento avisado da correção do chat transferido a atendente ausente",
+   "det": "Retorno no #tech-support: a Jelou ajustou o sistema e o operador ausente não recebe mais chats (BI-77 concluído).",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "info": "Fecha o problema de chats caindo com quem não estava atendendo."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "17:25",
+   "src": "slack",
+   "t": "Retorno ao atendimento sobre ligações pelo Jelou",
+   "det": "Informado no #tech-support que a proposta e o fluxo chegaram e os custos estão em avaliação; se aprovado, haverá apresentação ao time (BI-72 concluído).",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "info": "O pedido da operação foi respondido; a decisão depende do custo."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "17:48",
+   "src": "slack",
+   "t": "Campanhas do Jelou precisam ter nome com o motivo do envio",
+   "det": "Pedido aos times de Food que sempre preencham o nome da campanha ao disparar, para registrar o motivo do envio.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "info": "Com o nome preenchido dá para mostrar à diretoria por que cada campanha foi enviada e quanto custou."
+  },
+  {
+   "link": "",
+   "d": "2026-12-07",
+   "h": "19:20",
+   "src": "slack",
+   "t": "Operação consulta os líderes sobre as ligações pelo Jelou",
+   "det": "A liderança de Operações criou o grupo \"Ligações Jelou\" com os líderes para avaliar onde as ligações ajudariam (alocação e captação), riscos e quantas mensagens são enviadas até fechar uma rota.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "info": "A decisão de contratar as ligações vai considerar a opinião de quem usaria no dia a dia."
   }
  ],
  "riscos": [
