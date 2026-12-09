@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-09T07:32";
+const SNAPSHOT = "2026-12-09T15:31";
 const TODAY = "2026-12-09";
 const DATA = {
  "inicio": "2026-09-28",
@@ -2707,27 +2707,15 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-09",
-   "s": "16:00",
-   "e": "17:00",
+   "d": "2026-12-10",
+   "s": "09:00",
+   "e": "10:00",
    "t": "Weekly Product Meeting",
    "fr": "ops",
    "com": "Márcio + produto",
    "marcio": true,
    "destaque": false,
-   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
-   "rel": []
-  },
-  {
-   "d": "2026-12-10",
-   "s": "17:00",
-   "e": "17:45",
-   "t": "Planejamento Estratégico Ops",
-   "fr": "ops",
-   "com": "Líderes de cada área",
-   "marcio": false,
-   "destaque": false,
-   "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização. Nesta semana foi remarcada de quarta 16h para quinta 9h.",
    "rel": []
   },
   {
@@ -2930,6 +2918,18 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-10",
+   "s": "14:30",
+   "e": "15:00",
+   "t": "Jelou · respostas de campanha de Food caindo no Comunidade",
+   "fr": "jelou",
+   "com": "Vinicius + atendimento Food",
+   "marcio": false,
+   "destaque": false,
+   "info": "Sessão para descobrir por que respostas de motoristas a campanhas enviadas pelo número de Food estão indo para a fila de Comunidade.",
    "rel": []
   }
  ],
@@ -7001,6 +7001,54 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "O time tem agora um material de referência para repetir internamente a dinâmica de criação de agentes de IA feita com a AWS."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "08:42",
+   "src": "slack",
+   "t": "Respostas de campanha de Food voltaram a cair na fila de Comunidade",
+   "det": "A atendente de Food relatou de novo que respostas às campanhas enviadas pelo número de Food estão indo para a fila de Comunidade. A suspeita é que o retorno esteja ligado ao número de Comunidade; foi orientado abrir chamado em Tech e marcada uma conversa para 10/12 às 14h30 para investigar juntos.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Enquanto não for corrigido, respostas de motoristas de Food chegam ao time errado e podem demorar a ser atendidas."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "10:04",
+   "src": "slack",
+   "t": "Coluna nova no relatório KAM pronta para validação",
+   "det": "O time de desenvolvimento adicionou a coluna pedida no relatório \"Claude KAM\" da plataforma. Falta o Vinicius atualizar a base e confirmar se funcionou; a tarefa fica como pendente de validação (QA), prevista para o fim do dia ou amanhã cedo.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "link": null,
+   "info": "Com a coluna validada, o dashboard KAM de Cobasi e PetLove (BI-63) ganha o dado que faltava."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "10:39",
+   "src": "slack",
+   "t": "Esclarecido o fluxo de aprovação de PIX de entregadores Amazon",
+   "det": "Confirmado com Comunidade e Operações: o cadastro e a chave PIX são aprovados na própria Fleet a partir de pedido aberto pelo time de operação; o formulário no Monday cobre só os dados bancários. O entregador pode fazer a rota pelo aplicativo da Amazon antes da aprovação, e usa o app da Shippify só para receber.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": false,
+   "link": null,
+   "info": "Fica claro quem aprova o pagamento desses entregadores e que a aprovação não impede a rota, só o recebimento."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "15:20",
+   "src": "email",
+   "t": "Jelou liberou o CSAT no canal web do aplicativo para novo teste",
+   "det": "A Jelou informou que a pesquisa de satisfação já está implementada no canal Shippify Drivers Brasil Web. O teste segue o mesmo roteiro: combinar com a operação, abrir um atendimento por esse canal, o atendente encerrar com \"Finalizar com avaliação\", responder a pesquisa e conferir os dados no Datum.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "Falta só o teste da Shippify para o CSAT (PROD-261) também valer no atendimento pelo aplicativo, que estava pendente."
   }
  ],
  "riscos": [
