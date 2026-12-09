@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-08T15:32";
-const TODAY = "2026-12-08";
+const SNAPSHOT = "2026-12-09T07:32";
+const TODAY = "2026-12-09";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2026-12-17",
+ "fim": "2026-12-23",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -2918,6 +2918,18 @@ const DATA = {
    "marcio": true,
    "destaque": true,
    "info": "Decidir se entra uma solução provisória para falar com entregadores e líderes no EDSP ou se o cenário atual segue até a solução definitiva no app, com etapas e responsáveis.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-23",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Weekly Product Meeting",
+   "fr": "ops",
+   "com": "Márcio + produto",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
    "rel": []
   }
  ],
@@ -6953,6 +6965,42 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "A loja do entregador terá um WhatsApp de atendimento no Jelou já agora, com fluxo enxuto para não sobrecarregar a única atendente."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "15:43",
+   "src": "email",
+   "t": "Jelou explica como medir casos que ficam sem resposta após campanhas",
+   "det": "Pedido ao suporte da Jelou (ticket 23305) para saber quantos casos se encerram sozinhos sem resposta do atendente depois de uma campanha. Resposta: as métricas do Inbox mostram casos não atendidos (total e por atendente) e a gestão de casos indica quais foram encerrados automaticamente; para ligar à campanha é preciso informar número e horário do envio. O ticket foi encerrado pela Jelou.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a256f6ad255de8f",
+   "info": "Já dá para medir quantos motoristas responderam a uma campanha e ficaram sem retorno, usando relatórios que a própria plataforma oferece."
+  },
+  {
+   "d": "2026-12-08",
+   "h": "16:31",
+   "src": "slack",
+   "t": "Respostas de campanha caindo na fila de Comunidade",
+   "det": "Atendente relatou que respostas de campanhas do número de Food voltam para ela, mas vão para a fila de Comunidade quando ela fica indisponível. A orientação foi revisar a fila padrão de retorno da campanha e, se o problema seguir, abrir chamado em Tech para análise.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Se a fila de retorno não for ajustada, respostas de motoristas podem cair no time errado e demorar a ser atendidas."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "06:58",
+   "src": "slack",
+   "t": "Materiais do workshop de agentes de IA com a AWS compartilhados",
+   "det": "Foram compartilhados no canal de Produto a apresentação do framework usado no workshop AgentStorm, como replicar a iniciativa internamente e um resumo gerencial.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": false,
+   "link": null,
+   "info": "O time tem agora um material de referência para repetir internamente a dinâmica de criação de agentes de IA feita com a AWS."
   }
  ],
  "riscos": [
