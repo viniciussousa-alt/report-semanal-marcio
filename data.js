@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-09T15:31";
-const TODAY = "2026-12-09";
+const SNAPSHOT = "2026-12-10T07:32";
+const TODAY = "2026-12-10";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-23",
@@ -813,18 +813,23 @@ const DATA = {
    "board": "BI",
    "frente": "dash",
    "titulo": "Dashboard KAM OTD/SLA · Cobasi e PetLove (artefato)",
-   "status": "blocked",
+   "status": "doing",
    "prio": "Medium",
    "created": "2026-10-27",
-   "since": "2026-11-24",
-   "updated": "2026-11-25",
+   "since": "2026-12-09",
+   "updated": "2026-12-09",
    "horas": 6,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Dashboard novo com base automática: relatório \"Claude KAM\" atualiza todo dia uma planilha única de Cobasi e PetLove. OTD de 01 a 10/11: Cobasi 92,6% e PetLove 96,3%.",
-   "next": "alinhar com o time técnico os detalhes da coluna Source e acompanhar quando ela entra em sprint",
+   "next": "validar com o KAM a coluna nova do relatório e conferir a base da PetLove sem os pedidos duplicados",
    "updates": [
+    {
+     "d": "2026-12-09",
+     "h": "15:36",
+     "t": "Card saiu de bloqueado e voltou para em andamento: a coluna nova do relatório KAM ficou pronta para validação."
+    },
     {
      "d": "2026-11-25",
      "h": "08:43",
@@ -2743,18 +2748,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-17",
-   "s": "17:00",
-   "e": "17:45",
-   "t": "Planejamento Estratégico Ops",
-   "fr": "ops",
-   "com": "Líderes de cada área",
-   "marcio": false,
-   "destaque": false,
-   "info": "Encontro semanal com um representante de cada área para planejar a operação em datas especiais e fins de semana.",
-   "rel": []
-  },
-  {
    "d": "2026-12-09",
    "s": "14:00",
    "e": "15:00",
@@ -2930,6 +2923,42 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Sessão para descobrir por que respostas de motoristas a campanhas enviadas pelo número de Food estão indo para a fila de Comunidade.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-14",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG sobre dados e ferramentas; volta para segunda às 14h.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-21",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-15",
+   "s": "14:00",
+   "e": "14:45",
+   "t": "Weekly BI Meeting",
+   "fr": "dash",
+   "com": "Márcio",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal com o Márcio, às terças às 14h, para revisar entregas, prioridades e bloqueios de BI.",
    "rel": []
   }
  ],
@@ -7049,6 +7078,30 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
    "info": "Falta só o teste da Shippify para o CSAT (PROD-261) também valer no atendimento pelo aplicativo, que estava pendente."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "16:02",
+   "src": "email",
+   "t": "Liberação da verificação de segurança da Jelou levada à TI",
+   "det": "O pedido de liberação foi encaminhado à TI e a Jelou recebeu perguntas sobre quem trabalha de casa, qual endereço liberar e como será o suporte após 14/12.",
+   "tag": "Pendência",
+   "fr": "seg",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a24295396e04e19",
+   "info": "O acesso ao Jelou depois de 14/12 depende da TI e de cada usuário remoto não bloquear esse endereço."
+  },
+  {
+   "d": "2026-12-09",
+   "h": "17:33",
+   "src": "email",
+   "t": "Jelou orienta como testar o acesso antes de 14/12",
+   "det": "Basta liberar https://challenges.cloudflare.com (só https), sem configurar o computador; a Jelou mandou um teste passo a passo (extensões, VPN, antivírus e rede) e quem não conseguir entrar após 14/12 deve acionar o suporte da Jelou por e-mail.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a24295396e04e19",
+   "info": "Com o passo a passo, cada atendente consegue checar sozinho se vai continuar entrando no Jelou depois de 14/12."
   }
  ],
  "riscos": [
