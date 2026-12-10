@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-10T07:32";
+const SNAPSHOT = "2026-12-10T15:33";
 const TODAY = "2026-12-10";
 const DATA = {
  "inicio": "2026-09-28",
@@ -79,7 +79,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "agendar com a responsável pela dash a ativação das configurações e então rodar os testes",
+   "next": "configurar com a Sairys a automação da dash ligada ao Jelou (proposto para 11/12) e então rodar os testes; o cliente está cobrando retorno",
    "updates": [
     {
      "d": "2026-12-03",
@@ -822,8 +822,8 @@ const DATA = {
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Dashboard novo com base automática: relatório \"Claude KAM\" atualiza todo dia uma planilha única de Cobasi e PetLove. OTD de 01 a 10/11: Cobasi 92,6% e PetLove 96,3%.",
-   "next": "validar com o KAM a coluna nova do relatório e conferir a base da PetLove sem os pedidos duplicados",
+   "ctx": "Dashboard novo com base automática: relatório \"Claude KAM\" atualiza todo dia uma planilha única de Cobasi e PetLove. OTD de 01 a 10/11: Cobasi 92,6% e PetLove 96,3%. Em 10/12 a coluna Source foi validada no relatório e o chamado com Tecnologia (TEC-2695) foi encerrado.",
+   "next": "conferir a base da PetLove sem os pedidos duplicados e confirmar com o KAM as regras pendentes",
    "updates": [
     {
      "d": "2026-12-09",
@@ -1196,14 +1196,19 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-12-07",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "horas": 11.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Na reunião com a Jelou ficou combinado verificar o CSAT no canal do aplicativo e no Instagram e Facebook do Atendimento; a Jelou vai informar o prazo.",
-   "next": "aguardar a Jelou habilitar o CSAT no canal do aplicativo e no Instagram/Facebook do Atendimento, com prazo; automatizar a atualização da planilha do dashboard",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Falta apenas a Jelou habilitar a pesquisa no Facebook e no Instagram do Atendimento e informar o prazo.",
+   "next": "aguardar a Jelou habilitar o CSAT no Facebook e no Instagram do Atendimento e testar os dois canais; automatizar a atualização da planilha do dashboard",
    "updates": [
+    {
+     "d": "2026-12-10",
+     "h": "10:29",
+     "t": "CSAT testado no canal web do aplicativo e funcionando: a pesquisa foi enviada ao fim do atendimento e a resposta gravada no banco. Falta só a Jelou liberar o Facebook e o Instagram do Atendimento."
+    },
     {
      "d": "2026-12-07",
      "h": "16:11",
@@ -2960,6 +2965,20 @@ const DATA = {
    "destaque": false,
    "info": "Reunião semanal com o Márcio, às terças às 14h, para revisar entregas, prioridades e bloqueios de BI.",
    "rel": []
+  },
+  {
+   "d": "2026-12-15",
+   "s": "10:00",
+   "e": "11:00",
+   "t": "Jelou · atendimento do RH (acompanhamento)",
+   "fr": "jelou",
+   "com": "RH",
+   "marcio": false,
+   "destaque": false,
+   "info": "Nova conversa com o RH para seguir com o atendimento deles no Jelou, depois dos alinhamentos de fluxo e mensagens desta semana.",
+   "rel": [
+    "PROD-288"
+   ]
   }
  ],
  "comms": [
@@ -7102,6 +7121,78 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a24295396e04e19",
    "info": "Com o passo a passo, cada atendente consegue checar sozinho se vai continuar entrando no Jelou depois de 14/12."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "10:28",
+   "src": "email",
+   "t": "CSAT validado no canal web do aplicativo",
+   "det": "Testes feitos no canal web do aplicativo: o atendimento foi encerrado com avaliação e a resposta da pesquisa foi gravada corretamente. Informado à Jelou que só falta habilitar o Facebook e o Instagram do Atendimento.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "A pesquisa de satisfação (PROD-261) agora vale também para quem é atendido pelo aplicativo; só faltam as redes sociais."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "10:43",
+   "src": "slack",
+   "t": "Webcontinental: cliente cobra o link de rastreio automático",
+   "det": "O Comercial informou que o cliente cobra retorno todos os dias. Os testes dependem de configurar uma automação da dash ligada ao Jelou; foi pedido apoio à Sairys, que está com outras prioridades, e proposta a configuração para 11/12. O Comercial será avisado com um prazo.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "O envio automático do link de rastreio (PROD-298) ainda não começou e há pressão do cliente por uma data."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "13:48",
+   "src": "slack",
+   "t": "TI pediu a fatura mais recente do Jelou",
+   "det": "Tecnologia pediu a fatura oficial mais recente do Jelou para testar a triagem automática de notas fiscais no service desk; a fatura foi enviada.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "A fatura do Jelou vai servir de teste para automatizar o recebimento de notas fiscais pela TI."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "13:54",
+   "src": "email",
+   "t": "AWS abre canal para os próximos passos dos agentes de IA",
+   "det": "Depois dos dois dias de workshop, a AWS e a parceira Nuvme abriram uma conversa por e-mail para dúvidas e para avançar na construção dos agentes.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a260e053251cf3f",
+   "info": "A construção dos agentes de IA iniciada no workshop com a AWS tem agora um canal direto de apoio."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "14:49",
+   "src": "email",
+   "t": "Coluna Source validada e chamado TEC-2695 encerrado",
+   "det": "A coluna nova do relatório da dash foi testada pela manhã, saiu como a operação pediu, e o suporte encerrou o chamado com Tecnologia.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1c68d147e32e11",
+   "info": "O relatório que alimenta o dashboard do KAM (BI-63) já traz a informação de origem dos pedidos."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "15:08",
+   "src": "email",
+   "t": "Suporte interno encerrou chamados antigos do Jelou",
+   "det": "Foram finalizados os chamados TEC-2667 (dúvidas sobre campanhas), TEC-2747 (ligações pelo Jelou), TEC-2761 (erro na tela de campanhas) e TEC-2762 (envios de campanha), todos já atendidos.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2097d93a5ab6ce",
+   "info": "A fila de pedidos do Jelou com Tecnologia ficou limpa; o tema das ligações segue só na análise de custo (PROD-293)."
   }
  ],
  "riscos": [
