@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-11T07:32";
+const SNAPSHOT = "2026-12-11T09:24";
 const TODAY = "2026-12-11";
 const DATA = {
  "inicio": "2026-09-28",
@@ -1053,17 +1053,17 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · atendimento do RH: construir, testar e publicar o fluxo",
-   "status": "blocked",
+   "status": "doing",
    "prio": "Medium",
    "created": "2026-10-28",
-   "since": "2026-11-04",
-   "updated": "2026-12-02",
-   "horas": 3,
+   "since": "2026-12-11",
+   "updated": "2026-12-11",
+   "horas": 5,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "O RH enviou os fluxos e a estrutura do atendimento está sendo montada no Jelou; os menus de Férias e de Benefícios já estão prontos.",
-   "next": "gravar os vídeos de tutorial e incluí-los no fluxo; depois testar todos os caminhos do menu (reunião com o RH em 03/12 às 16h)",
+   "ctx": "O RH enviou os fluxos e a estrutura do atendimento está montada no Jelou (menus de Férias e de Benefícios prontos). O desenho do fluxo foi reorganizado para ficar legível: 125 etapas em sequência, sem sobreposição.",
+   "next": "publicar a nova organização do fluxo (está salva como rascunho), gravar os vídeos de tutorial e então testar todos os caminhos do menu",
    "updates": [
     {
      "d": "2026-11-05",
@@ -1074,6 +1074,11 @@ const DATA = {
      "d": "2026-12-02",
      "h": "13:40",
      "t": "Mais uma parte do fluxo do RH montada no Jelou: menus de Férias (agendar, alterar, pagamento) e de Benefícios (alimentação e transporte, convênios, bem-estar, educação, bônus). Faltam os vídeos de tutorial antes dos testes."
+    },
+    {
+     "d": "2026-12-11",
+     "h": "09:18",
+     "t": "Fluxo do RH no Jelou reorganizado: as 125 etapas estavam empilhadas e agora seguem da esquerda para a direita, sem sobreposição. Nada do conteúdo mudou; falta publicar o rascunho e gravar os vídeos. Card voltou para em andamento."
     }
    ],
    "info": "Fluxo de atendimento do RH no Jelou: colaboradores falam com o RH pelo WhatsApp oficial, com filas e respostas organizadas."
@@ -2981,6 +2986,18 @@ const DATA = {
    "rel": [
     "PROD-298"
    ]
+  },
+  {
+   "d": "2026-12-11",
+   "s": "16:30",
+   "e": "18:00",
+   "t": "Roadmap 2027",
+   "fr": "ops",
+   "com": "Márcio + Produto e Tecnologia",
+   "marcio": true,
+   "destaque": true,
+   "info": "Reunião convocada pelo Márcio para definir as prioridades de Produto para 2027; é onde as frentes de BI e Jelou entram (ou não) no plano do ano que vem.",
+   "rel": []
   }
  ],
  "comms": [
