@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-10T15:33";
-const TODAY = "2026-12-10";
+const SNAPSHOT = "2026-12-11T07:32";
+const TODAY = "2026-12-11";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-23",
@@ -79,7 +79,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "configurar com a Sairys a automação da dash ligada ao Jelou (proposto para 11/12) e então rodar os testes; o cliente está cobrando retorno",
+   "next": "revisar com a Sairys, em 14/12 às 15h30, a automação da dash ligada ao Jelou e então rodar os testes; o cliente está cobrando retorno",
    "updates": [
     {
      "d": "2026-12-03",
@@ -2729,18 +2729,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-11",
-   "s": "16:00",
-   "e": "18:00",
-   "t": "Monthly Tech Meeting",
-   "fr": "ops",
-   "com": "Tech",
-   "marcio": false,
-   "destaque": false,
-   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos (remarcada de 04/12 para 11/12).",
-   "rel": []
-  },
-  {
    "d": "2026-12-16",
    "s": "16:00",
    "e": "17:00",
@@ -2978,6 +2966,20 @@ const DATA = {
    "info": "Nova conversa com o RH para seguir com o atendimento deles no Jelou, depois dos alinhamentos de fluxo e mensagens desta semana.",
    "rel": [
     "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "s": "15:30",
+   "e": "16:00",
+   "t": "Jelou · revisão da automação da dash (Webcontinental)",
+   "fr": "jelou",
+   "com": "Vinicius + Produto (dash)",
+   "marcio": false,
+   "destaque": true,
+   "info": "Conversa para configurar a automação da dash que dispara mensagens pelo Jelou; é o passo que destrava os testes do link de rastreio automático da Webcontinental.",
+   "rel": [
+    "PROD-298"
    ]
   }
  ],
@@ -7193,6 +7195,54 @@ const DATA = {
    "marcio": false,
    "link": "https://mail.google.com/mail/u/0/#all/1a2097d93a5ab6ce",
    "info": "A fila de pedidos do Jelou com Tecnologia ficou limpa; o tema das ligações segue só na análise de custo (PROD-293)."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "16:17",
+   "src": "slack",
+   "t": "Automação dash-Jelou da Webcontinental marcada para 14/12",
+   "det": "A configuração, que estava proposta para 11/12, ficou para segunda 14/12 às 15h30 por agenda da pessoa de Produto que cuida da dash. O Comercial foi avisado da nova data.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Os testes do link de rastreio automático (PROD-298) só começam depois de 14/12; o cliente já sabe a data do próximo passo."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "16:20",
+   "src": "slack",
+   "t": "Food: 16 entregadores aguardando resposta no atendimento",
+   "det": "A atendente de Food relatou 16 entregadores sem resposta na fila de Food, no mesmo dia da investigação das respostas de campanha que caem na fila de Comunidade. Foi orientada a acionar o responsável e confirmar se houve transferência dos chats.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Há motoristas de Food esperando atendimento; enquanto o roteamento das respostas não for resolvido, a fila de Food tende a acumular."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "19:08",
+   "src": "email",
+   "t": "Monthly Tech Meeting remarcada para 18/12",
+   "det": "A reunião mensal de Tecnologia saiu de 11/12 e foi para sexta 18/12, das 16h às 18h. O novo convite ainda não foi respondido.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a261cec754c99d7",
+   "info": "A sexta 11/12 fica livre à tarde; o encontro mensal com o time de Tecnologia passa para a semana que vem."
+  },
+  {
+   "d": "2026-12-10",
+   "h": "23:38",
+   "src": "email",
+   "t": "Jelou encerrou o chamado do chat transferido a atendente indisponível",
+   "det": "O suporte da Jelou fechou formalmente o ticket 23239, depois de corrigir a falha em 07/12.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
+   "info": "O caso do BI-77 está encerrado também do lado da Jelou; se voltar a acontecer, é preciso abrir um chamado novo."
   }
  ],
  "riscos": [
