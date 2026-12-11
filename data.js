@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-11T09:24";
+const SNAPSHOT = "2026-12-11T15:32";
 const TODAY = "2026-12-11";
 const DATA = {
  "inicio": "2026-09-28",
@@ -2997,6 +2997,54 @@ const DATA = {
    "marcio": true,
    "destaque": true,
    "info": "Reunião convocada pelo Márcio para definir as prioridades de Produto para 2027; é onde as frentes de BI e Jelou entram (ou não) no plano do ano que vem.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-11",
+   "s": "15:30",
+   "e": "16:15",
+   "t": "Salesforce · cadastro de shippers",
+   "fr": "ops",
+   "com": "Salesforce, Márcio, Produto",
+   "marcio": true,
+   "destaque": true,
+   "info": "Conversa com a Salesforce sobre como cadastrar os clientes (shippers) na ferramenta; o Márcio incluiu o Vinicius no mesmo dia e o horário foi ajustado para 15h30.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-14",
+   "s": "16:30",
+   "e": "17:30",
+   "t": "SRG · planejamento futuro de dados",
+   "fr": "seg",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião para planejar os próximos passos de dados do time SRG; estava marcada para hoje (11/12) e passou para segunda por conflito com a reunião da Salesforce.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-17",
+   "s": "16:00",
+   "e": "18:00",
+   "t": "SRG · preparação do mensal (bloqueio de foco)",
+   "fr": "seg",
+   "com": "Time SRG",
+   "marcio": false,
+   "destaque": false,
+   "info": "Horário reservado pelo time SRG para preparar a apresentação mensal; não é reunião o tempo todo, mas fica bloqueado na agenda.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-18",
+   "s": "16:00",
+   "e": "18:00",
+   "t": "Monthly Tech Meeting",
+   "fr": "ops",
+   "com": "Tech",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos; nesta edição foi remarcada de 11/12 para 18/12.",
    "rel": []
   }
  ],
@@ -7260,6 +7308,30 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d15c7871fdfd",
    "info": "O caso do BI-77 está encerrado também do lado da Jelou; se voltar a acontecer, é preciso abrir um chamado novo."
+  },
+  {
+   "d": "2026-12-11",
+   "h": "14:15",
+   "src": "slack",
+   "t": "Planejamento de dados do SRG remarcado para 14/12",
+   "det": "A reunião pedida pelo time SRG para hoje bateu com a reunião da Salesforce e ficou para segunda 14/12, das 16h30 às 17h30. O time também compartilhou um diagrama para o Vinicius revisar.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": false,
+   "link": "",
+   "info": "A conversa sobre os próximos passos de dados do SRG fica para segunda; até lá o Vinicius pode revisar o diagrama compartilhado."
+  },
+  {
+   "d": "2026-12-11",
+   "h": "14:09",
+   "src": "slack",
+   "t": "Atendimento pede ajuda para achar mensagem fora do histórico do Jelou",
+   "det": "Um entregador recebeu uma mensagem, mas ela não aparece no histórico da conversa no Jelou; o atendimento precisa localizar o registro. O Vinicius combinou de olhar na segunda.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Há uma possível falha no histórico de conversas do Jelou que precisa ser verificada na segunda; se confirmada, vira chamado com a Jelou."
   }
  ],
  "riscos": [
