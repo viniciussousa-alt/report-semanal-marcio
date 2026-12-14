@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-14T07:35";
+const SNAPSHOT = "2026-12-14T15:32";
 const TODAY = "2026-12-14";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-78",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · modelos de mensagem indisponíveis para envio individual",
+   "status": "done",
+   "prio": "High",
+   "created": "2026-12-14",
+   "since": "2026-12-14",
+   "updated": "2026-12-14",
+   "horas": 0,
+   "done": "2026-12-14",
+   "proxy": true,
+   "due": null,
+   "ctx": "Um atendente via os modelos de mensagem do Jelou como indisponíveis porque o usuário dele estava sem permissão de campanhas. Só o envio em massa deveria ficar bloqueado; a permissão foi ajustada em 01/12 para liberar o envio individual, e o atendente confirmou que voltou a funcionar. O card foi criado em 14/12 só para registrar o atendimento já feito pelo suporte.",
+   "next": "nenhum: card concluído",
+   "updates": [
+    {
+     "d": "2026-12-14",
+     "h": "14:45",
+     "t": "Card registrado e concluído: permissão ajustada para liberar o envio individual, mantendo o envio em massa bloqueado; atendente confirmou que voltou a enviar."
+    }
+   ],
+   "info": "O atendimento voltou a conseguir mandar mensagem individual para os entregadores pelo Jelou, sem liberar disparos em massa para quem não deve."
+  },
   {
    "key": "BI-77",
    "board": "BI",
@@ -79,7 +104,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "revisar com a Sairys, em 14/12 às 15h30, a automação da dash ligada ao Jelou e então rodar os testes; o cliente está cobrando retorno",
+   "next": "revisar com a Sairys, em 15/12 às 15h30 (adiado de 14/12), a automação da dash ligada ao Jelou e então rodar os testes; o cliente está cobrando retorno",
    "updates": [
     {
      "d": "2026-12-03",
@@ -761,15 +786,25 @@ const DATA = {
    "status": "blocked",
    "prio": "Medium",
    "created": "2026-10-27",
-   "since": "2026-12-01",
-   "updated": "2026-12-01",
-   "horas": 1.25,
+   "since": "2026-12-14",
+   "updated": "2026-12-14",
+   "horas": 1.75,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Painel único de faturamento (SFS, EDSP e Consolidado) pronto e publicado, lendo as planilhas do Financeiro em tempo real, com filtros, indicadores de faturado, recebido, em aberto e vencido e lista de notas em atraso. Regras de negócio confirmadas com a Yara. Faturado de dez/25 a out/26 para conferência: R$ 158,6 milhões no consolidado.",
-   "next": "aguardar o Financeiro validar o novo filtro de período e responder os pontos em aberto (perdas/extravio no EDSP, prints de referência e planilha do Middle Mile)",
+   "ctx": "Painel único de faturamento (SFS, EDSP e Consolidado) publicado, lendo as planilhas do Financeiro em tempo real. Já entregues: filtro de período com vários meses (01/12) e o indicador de Extravio, que soma as perdas e descontos do SFS (14/12; o EDSP não tem essa informação na planilha). Seguem na fila: valor recebido pela coluna correta, código da estação no EDSP, operação Middle Mile e itens que precisam de prints do Financeiro.",
+   "next": "aguardar o Financeiro validar o indicador de Extravio e dizer se precisa de outros ajustes; Middle Mile depende do link da planilha",
    "updates": [
+    {
+     "d": "2026-12-14",
+     "h": "14:13",
+     "t": "Card voltou para bloqueado: Financeiro confirmou que o indicador já aparece e vai avaliar com a gestão se precisa de mais ajustes."
+    },
+    {
+     "d": "2026-12-14",
+     "h": "10:58",
+     "t": "Novo indicador de Extravio publicado no painel (soma das perdas e descontos do SFS, com variação contra o período anterior). Enviado ao Financeiro para validar."
+    },
     {
      "d": "2026-12-01",
      "h": "15:41",
@@ -813,18 +848,33 @@ const DATA = {
    "board": "BI",
    "frente": "dash",
    "titulo": "Dashboard KAM OTD/SLA · Cobasi e PetLove (artefato)",
-   "status": "doing",
+   "status": "blocked",
    "prio": "Medium",
    "created": "2026-10-27",
-   "since": "2026-12-09",
-   "updated": "2026-12-09",
-   "horas": 6,
+   "since": "2026-12-14",
+   "updated": "2026-12-14",
+   "horas": 7,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Dashboard novo com base automática: relatório \"Claude KAM\" atualiza todo dia uma planilha única de Cobasi e PetLove. OTD de 01 a 10/11: Cobasi 92,6% e PetLove 96,3%. Em 10/12 a coluna Source foi validada no relatório e o chamado com Tecnologia (TEC-2695) foi encerrado.",
-   "next": "conferir a base da PetLove sem os pedidos duplicados e confirmar com o KAM as regras pendentes",
+   "ctx": "Dashboard com base automática: o relatório \"Claude KAM\" atualiza todo dia uma planilha única de Cobasi e PetLove. Em 14/12 o time de engenharia entregou a coluna Source (origem do pedido) e o Lucas confirmou as regras: na PetLove só entram pedidos integrados por API, saindo os clonados e criados manualmente; Não coletado - Pagável passa a ser neutro. Dashboard e rotina diária ajustados; base de 14/11 a 13/12 com 27.268 pedidos. Regras de OTD enviadas ao Lucas para conferência.",
+   "next": "aguardar o Lucas conferir as regras de OTD e validar os números; confirmar se INTELIPOST conta como API e se Não coletado - Pagável neutro vale também para a Cobasi",
    "updates": [
+    {
+     "d": "2026-12-14",
+     "h": "14:58",
+     "t": "Card voltou para bloqueado: regras de OTD enviadas ao Lucas, aguardando a conferência e validação dos números."
+    },
+    {
+     "d": "2026-12-14",
+     "h": "14:39",
+     "t": "Lucas respondeu as dúvidas: PetLove só com pedidos de API (saem 158 clonados e 9 criados manualmente) e Não coletado - Pagável passa a neutro. Dashboard, rotina diária e base de 14/11 a 13/12 atualizados."
+    },
+    {
+     "d": "2026-12-14",
+     "h": "11:22",
+     "t": "Coluna Source validada no relatório: funciona na Cobasi, mas veio vazia na PetLove. Seis dúvidas enviadas ao KAM; card bloqueado até a resposta."
+    },
     {
      "d": "2026-12-09",
      "h": "15:36",
@@ -2974,7 +3024,7 @@ const DATA = {
    ]
   },
   {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "s": "15:30",
    "e": "16:00",
    "t": "Jelou · revisão da automação da dash (Webcontinental)",
@@ -2982,7 +3032,7 @@ const DATA = {
    "com": "Vinicius + Produto (dash)",
    "marcio": false,
    "destaque": true,
-   "info": "Conversa para configurar a automação da dash que dispara mensagens pelo Jelou; é o passo que destrava os testes do link de rastreio automático da Webcontinental.",
+   "info": "Conversa para configurar a automação da dash que dispara mensagens pelo Jelou, passo que destrava os testes do link de rastreio da Webcontinental; adiada de 14/12 para 15/12 no mesmo horário porque a responsável estava em validação dos pagamentos adiantados do EDSP.",
    "rel": [
     "PROD-298"
    ]
@@ -3012,15 +3062,15 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-14",
-   "s": "16:30",
-   "e": "17:30",
+   "d": "2026-12-15",
+   "s": "17:00",
+   "e": "18:00",
    "t": "SRG · planejamento futuro de dados",
    "fr": "seg",
    "com": "Time SRG e dados",
    "marcio": false,
    "destaque": false,
-   "info": "Reunião para planejar os próximos passos de dados do time SRG; estava marcada para hoje (11/12) e passou para segunda por conflito com a reunião da Salesforce.",
+   "info": "Reunião para planejar os próximos passos de dados do time SRG; saiu de segunda 14/12 porque o Roadmap 2027 foi marcado no mesmo horário e ficou para terça às 17h.",
    "rel": []
   },
   {
@@ -3049,14 +3099,14 @@ const DATA = {
   },
   {
    "d": "2026-12-14",
-   "s": "09:00",
-   "e": "10:00",
+   "s": "16:30",
+   "e": "18:00",
    "t": "Roadmap 2027",
    "fr": "ops",
    "com": "Márcio + Produto e Tecnologia",
    "marcio": true,
    "destaque": true,
-   "info": "Continuação da reunião de sexta para fechar as prioridades de Produto de 2027, incluindo onde entram as frentes de BI e Jelou.",
+   "info": "Continuação da reunião de sexta para fechar as prioridades de Produto de 2027, incluindo onde entram as frentes de BI e Jelou; o Márcio passou o horário das 9h para 16h30 e estendeu até 18h.",
    "rel": []
   },
   {
@@ -7356,6 +7406,78 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Há uma possível falha no histórico de conversas do Jelou que precisa ser verificada na segunda; se confirmada, vira chamado com a Jelou."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "10:40",
+   "src": "email",
+   "t": "Custos do Jelou de 07 a 13/12 e prévia da fatura de dezembro",
+   "det": "Custo de mensagens na semana: US$ 764,23 (R$ 4.546,48), alta de 20,7% na média diária, puxada pela volta das campanhas de Marketing/Comunicação e Marketplace. Prévia parcial de dezembro (01 a 13/12): US$ 2.606,62. Projeção do mês perto de US$ 3,1 mil em mensagens, contra US$ 8,2 mil em novembro. Nenhum time passou do limite diário de envios.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a274ccf52242fa7",
+   "info": "Dezembro segue bem mais barato que novembro em mensagens, mesmo com a retomada de algumas campanhas."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "10:44",
+   "src": "slack",
+   "t": "Fluxo de atendimento da Loja do Entregador no Jelou pronto para revisão",
+   "det": "O fluxo foi reorganizado (categorias, mensagens e encaminhamento para atendente humano) e passou para o Vinicius atualizar no Jelou e revisar; a Pamela pediu para aguardar alguns ajustes dela antes.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Assim que os ajustes da Pamela terminarem, o novo atendimento da Loja do Entregador pode ser configurado e testado no Jelou."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "11:01",
+   "src": "email",
+   "t": "Salesforce enviou a proposta do MuleSoft IDP",
+   "det": "Depois da conversa com o Márcio, a Salesforce mandou o resumo e a proposta do MuleSoft IDP, que lê automaticamente documentos como CNH e CRLV no cadastro de motoristas. Vinicius em cópia.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a274dc0d88f8ef4",
+   "info": "A proposta pode automatizar a conferência de documentos no cadastro de entregadores; a decisão está com o Márcio."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "12:58",
+   "src": "email",
+   "t": "Jelou volta a cobrar a fatura de outubro, já vencida",
+   "det": "A cobrança da Jelou pediu de novo a data de pagamento da fatura de outubro, que consta como vencida; a gerente de conta também perguntou no Slack. O Vinicius respondeu que os Financeiros das duas empresas já estão conversando.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A fatura de outubro segue sem pagamento e a Jelou está cobrando; o assunto está com o Financeiro."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "12:50",
+   "src": "email",
+   "t": "Suporte interno encerrou três chamados do Jelou",
+   "det": "Foram finalizados os chamados de envio de campanhas, de contato duplicado e de chat do Jelou, abertos no início de dezembro.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2328c51e3fbce9",
+   "info": "A fila de chamados do Jelou no suporte foi limpa; novos problemas precisam de chamado novo."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "15:26",
+   "src": "slack",
+   "t": "Revisão da automação Webcontinental adiada para 15/12",
+   "det": "A responsável pela dash pediu para passar a conversa para amanhã no mesmo horário, por estar em validação dos pagamentos adiantados do EDSP. O time de KAM foi avisado.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Os testes do link de rastreio automático da Webcontinental atrasam mais um dia; o KAM já sabe."
   }
  ],
  "riscos": [
