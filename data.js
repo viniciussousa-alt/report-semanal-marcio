@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-14T15:32";
-const TODAY = "2026-12-14";
+const SNAPSHOT = "2026-12-15T07:35";
+const TODAY = "2026-12-15";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-28",
@@ -3098,18 +3098,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-14",
-   "s": "16:30",
-   "e": "18:00",
-   "t": "Roadmap 2027",
-   "fr": "ops",
-   "com": "Márcio + Produto e Tecnologia",
-   "marcio": true,
-   "destaque": true,
-   "info": "Continuação da reunião de sexta para fechar as prioridades de Produto de 2027, incluindo onde entram as frentes de BI e Jelou; o Márcio passou o horário das 9h para 16h30 e estendeu até 18h.",
-   "rel": []
-  },
-  {
    "d": "2026-12-28",
    "s": "14:00",
    "e": "15:00",
@@ -3119,6 +3107,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-15",
+   "s": "09:00",
+   "e": "10:30",
+   "t": "Roadmap 2027",
+   "fr": "ops",
+   "com": "Márcio + Produto e Tecnologia",
+   "marcio": true,
+   "destaque": true,
+   "info": "Continuação da definição das prioridades de Produto para 2027, incluindo BI e Jelou; o Márcio tirou a sessão de segunda (14/12) e remarcou para terça às 9h, encostando no acompanhamento do RH no Jelou das 10h.",
    "rel": []
   }
  ],
@@ -7478,6 +7478,30 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Os testes do link de rastreio automático da Webcontinental atrasam mais um dia; o KAM já sabe."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "17:01",
+   "src": "slack",
+   "t": "Financeiro vai sugerir pagar ao menos uma fatura vencida do Jelou",
+   "det": "Depois da nova cobrança da Jelou, o Financeiro avisou que vai conversar presencialmente em 15/12 e propor quitar pelo menos uma das faturas em aberto.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": null,
+   "info": "Há um encaminhamento para reduzir a pendência com a Jelou e evitar risco ao serviço; a decisão sai do Financeiro em 15/12."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "17:31",
+   "src": "slack",
+   "t": "Pedido para remover o botão da Rappi do número da Comunidade",
+   "det": "A área de Comunidade pediu para tirar a opção Rappi do menu de atendimento do número oficial da Comunidade no Jelou.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Ajuste no WhatsApp da Comunidade: a opção da Rappi sai do menu que os entregadores veem ao chamar o atendimento."
   }
  ],
  "riscos": [
