@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-15T07:35";
+const SNAPSHOT = "2026-12-15T09:50";
 const TODAY = "2026-12-15";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "SRGDT-4",
+   "board": "SRGDT",
+   "frente": "seg",
+   "titulo": "BRK · quem paga os perfis e as checagens na operação Amazon",
+   "status": "doing",
+   "prio": "Medium",
+   "created": "2026-12-15",
+   "since": "2026-12-15",
+   "updated": "2026-12-15",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "A BRK é a gerenciadora de risco usada nas operações Amazon. Achava-se que a Shippify pagava a BRK por perfil checado, mas a primeira apuração indica que a Amazon paga tanto os perfis quanto as checagens. O card investiga quem é o titular da conta, quem tem acesso, o modelo de cobrança e se há pagamento em duplicidade.",
+   "next": "levantar titular, acessos e faturas da conta BRK e validar o modelo de cobrança com as áreas envolvidas",
+   "updates": [
+    {
+     "d": "2026-12-15",
+     "h": "09:04",
+     "t": "Card criado e iniciado; a liderança que implantou a BRK confirmou que os perfis e as checagens sempre foram pagos pela Amazon."
+    }
+   ],
+   "info": "Serve para garantir que a Shippify não está pagando por checagens de perfil que já são custeadas pela Amazon."
+  },
   {
    "key": "BI-78",
    "board": "BI",
@@ -2784,15 +2809,15 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-16",
-   "s": "16:00",
-   "e": "17:00",
+   "d": "2026-12-17",
+   "s": "09:30",
+   "e": "10:30",
    "t": "Weekly Product Meeting",
    "fr": "ops",
    "com": "Márcio + produto",
    "marcio": true,
    "destaque": false,
-   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização; nesta semana passou de quarta 16h para quinta 9h30.",
    "rel": []
   },
   {
@@ -7502,6 +7527,54 @@ const DATA = {
    "marcio": false,
    "link": null,
    "info": "Ajuste no WhatsApp da Comunidade: a opção da Rappi sai do menu que os entregadores veem ao chamar o atendimento."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "08:42",
+   "src": "slack",
+   "t": "Limite de envios da Comunidade não será aumentado hoje",
+   "det": "A Comunidade passou do limite diário em 87 envios em 14/12 e hoje tem 164 envios livres (limite de 413, com 249 já agendados). Em vez de aumentar o limite, o Vinicius propôs que Ship From Store ou Food cedam parte do limite deles, com autorização das lideranças.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "O teto de envios continua valendo para segurar o custo do Jelou; times com folga podem emprestar envios para quem precisa."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "09:06",
+   "src": "slack",
+   "t": "BRK: perfis e checagens sempre foram pagos pela Amazon",
+   "det": "A apuração com a liderança que implantou a BRK indica que a Shippify não paga os perfis nem as checagens da operação Amazon. O assunto virou o card SRGDT-4 para confirmar acessos e cobrança.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": false,
+   "link": null,
+   "info": "Se confirmado, não há custo de BRK para a Shippify nessa operação; falta checar se existe cobrança em duplicidade."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "09:45",
+   "src": "slack",
+   "t": "Remoção do botão Rappi do número da Comunidade virou chamado (BI-79)",
+   "det": "O suporte abriu o card BI-79 para tirar o botão Rappi do menu da Comunidade no Jelou, já que a operação foi encerrada e quem clica cai num atendimento que não existe mais.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Evita que entregadores escolham uma opção da Rappi e fiquem sem resposta."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "09:43",
+   "src": "email",
+   "t": "Previsão de entrega dos celulares da operação",
+   "det": "A Logística vai enviar até quinta (17/12) 6 smartphones já comprados, com entrega entre sexta e segunda. O restante deve ser pago na sexta e chegar ao galpão da Mooca na semana que vem. Márcio em cópia.",
+   "tag": "Info",
+   "fr": "ops",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a279a27b8c72b37",
+   "info": "A entrega dos chips corporativos ao time, parada à espera dos aparelhos, deve começar entre 18 e 21/12."
   }
  ],
  "riscos": [
