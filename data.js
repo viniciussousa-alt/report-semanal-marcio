@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-15T09:55";
+const SNAPSHOT = "2026-12-15T14:10";
 const TODAY = "2026-12-15";
 const DATA = {
  "inicio": "2026-09-28",
@@ -1157,13 +1157,13 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-10-28",
    "since": "2026-12-11",
-   "updated": "2026-12-11",
-   "horas": 5,
+   "updated": "2026-12-15",
+   "horas": 6,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "O RH enviou os fluxos e a estrutura do atendimento está montada no Jelou (menus de Férias e de Benefícios prontos). O desenho do fluxo foi reorganizado para ficar legível: 125 etapas em sequência, sem sobreposição.",
-   "next": "publicar a nova organização do fluxo (está salva como rascunho), gravar os vídeos de tutorial e então testar todos os caminhos do menu",
+   "next": "gravar os vídeos de tutorial, publicar as mudanças do fluxo e testar todos os caminhos do menu, incluindo as opções novas",
    "updates": [
     {
      "d": "2026-11-05",
@@ -1179,6 +1179,11 @@ const DATA = {
      "d": "2026-12-11",
      "h": "09:18",
      "t": "Fluxo do RH no Jelou reorganizado: as 125 etapas estavam empilhadas e agora seguem da esquerda para a direita, sem sobreposição. Nada do conteúdo mudou; falta publicar o rascunho e gravar os vídeos. Card voltou para em andamento."
+    },
+    {
+     "d": "2026-12-15",
+     "h": "11:30",
+     "t": "Quatro opções novas no menu do RH no Jelou: Atestados e afastamentos, Atualização cadastral, Portal Vibe e Desligamento. Faltam os vídeos de tutorial e publicar as mudanças antes dos testes."
     }
    ],
    "info": "Fluxo de atendimento do RH no Jelou: colaboradores falam com o RH pelo WhatsApp oficial, com filas e respostas organizadas."
@@ -1297,17 +1302,17 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Estruturar CSAT no atendimento do Jelou",
-   "status": "doing",
+   "status": "blocked",
    "prio": "Low",
    "created": "2026-09-14",
-   "since": "2026-12-07",
-   "updated": "2026-12-10",
-   "horas": 11.25,
+   "since": "2026-12-15",
+   "updated": "2026-12-15",
+   "horas": 11.75,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Falta apenas a Jelou habilitar a pesquisa no Facebook e no Instagram do Atendimento e informar o prazo.",
-   "next": "aguardar a Jelou habilitar o CSAT no Facebook e no Instagram do Atendimento e testar os dois canais; automatizar a atualização da planilha do dashboard",
+   "next": "aguardar a Jelou concluir a configuração do Facebook e do Instagram do Atendimento (sem prazo informado) e testar os dois canais",
    "updates": [
     {
      "d": "2026-12-10",
@@ -1413,6 +1418,11 @@ const DATA = {
      "d": "2026-10-30",
      "h": "10:10",
      "t": "Sessão com o Denny será agendada para fechar o campo Comentário e os campos canal/agente do CSAT."
+    },
+    {
+     "d": "2026-12-15",
+     "h": "13:54",
+     "t": "A Jelou informou que está configurando o CSAT no Facebook e no Instagram do Atendimento e que esses canais precisam de um ajuste extra para chegar aos fluxos; avisará por e-mail quando terminar, sem prazo. Card marcado como bloqueado."
     }
    ],
    "info": "Pesquisa de satisfação (CSAT) enviada ao final dos atendimentos do Jelou, para medir a qualidade do atendimento."
@@ -3162,13 +3172,39 @@ const DATA = {
   {
    "d": "2026-12-15",
    "s": "09:00",
-   "e": "10:30",
+   "e": "12:00",
    "t": "Roadmap 2027",
    "fr": "ops",
    "com": "Márcio + Produto e Tecnologia",
    "marcio": true,
    "destaque": true,
-   "info": "Continuação da definição das prioridades de Produto para 2027, incluindo BI e Jelou; o Márcio tirou a sessão de segunda (14/12) e remarcou para terça às 9h, encostando no acompanhamento do RH no Jelou das 10h.",
+   "info": "Continuação da definição das prioridades de Produto para 2027, incluindo BI e Jelou; remarcada de segunda (14/12) para terça às 9h e estendida até 12h.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-16",
+   "s": "14:30",
+   "e": "15:30",
+   "t": "Jelou · atendimento do Departamento Pessoal",
+   "fr": "jelou",
+   "com": "RH e Departamento Pessoal",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião nova chamada pelo RH para tratar do atendimento do Departamento Pessoal no Jelou, na sequência do fluxo do RH.",
+   "rel": [
+    "PROD-288"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "s": "14:00",
+   "e": "14:45",
+   "t": "Weekly BI Meeting",
+   "fr": "dash",
+   "com": "Márcio",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal com o Márcio, às terças às 14h, para revisar entregas, prioridades e bloqueios de BI.",
    "rel": []
   }
  ],
@@ -7600,6 +7636,18 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a279a27b8c72b37",
    "info": "A entrega dos chips corporativos ao time, parada à espera dos aparelhos, deve começar entre 18 e 21/12."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "13:54",
+   "src": "email",
+   "t": "Jelou configurando o CSAT no Facebook e Instagram, sem prazo",
+   "det": "Após cobrança do Vinicius às 10h08, a Jelou respondeu que já trabalha na configuração dos canais Facebook e Instagram do Atendimento, que exigem um ajuste adicional para levar os atendimentos aos fluxos. Vai avisar quando concluir, mas não deu prazo. Márcio em cópia.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "A pesquisa de satisfação já roda no WhatsApp e no app; só falta Facebook e Instagram, que dependem da Jelou."
   }
  ],
  "riscos": [
