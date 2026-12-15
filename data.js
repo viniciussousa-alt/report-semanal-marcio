@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-15T14:10";
+const SNAPSHOT = "2026-12-15T15:32";
 const TODAY = "2026-12-15";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "PROD-303",
+   "board": "PROD",
+   "frente": "jelou",
+   "titulo": "Jelou · trava de envio de campanhas por número/time (limite de disparos)",
+   "status": "blocked",
+   "prio": "High",
+   "created": "2026-12-15",
+   "since": "2026-12-15",
+   "updated": "2026-12-15",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "O limite de envios por número é da Meta, mas hoje o Jelou não tem nenhuma trava que impeça um time de disparar campanhas acima do volume que a Shippify definir, o que deixa o custo de mensagens (principalmente Marketing) sem controle. O pedido vinha pendente desde o PROD-294; em 15/12 foi enviado à Jelou o pedido de um limite configurável por número e/ou time, com bloqueio do disparo, aviso ao usuário e, se possível, relatório de consumo. A Shippify aceita avaliar um custo adicional.",
+   "next": "receber a resposta da Jelou (viabilidade, prazo e custo) e levar a proposta ao Márcio",
+   "updates": [
+    {
+     "d": "2026-12-15",
+     "h": "15:24",
+     "t": "Card criado e pedido enviado por e-mail à Jelou (Márcio em cópia): limite de envios de campanhas por número/time configurável pela Shippify, com bloqueio e aviso ao atingir o limite. Aguardando resposta."
+    }
+   ],
+   "info": "Serve para impedir que um time dispare mais campanhas do que o combinado e estoure o custo de mensagens do Jelou."
+  },
   {
    "key": "BI-79",
    "board": "BI",
@@ -623,14 +648,19 @@ const DATA = {
    "prio": "Medium",
    "created": "2026-11-16",
    "since": "2026-12-02",
-   "updated": "2026-12-07",
+   "updated": "2026-12-15",
    "horas": 1.75,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou. Em 07/12 a proposta voltou a ser avaliada: a liderança de Operações abriu uma consulta com os líderes para saber se as ligações resolvem problemas reais de alocação e captação antes de decidir.",
-   "next": "reunir a opinião dos líderes de Operações e, com os custos, decidir se a implantação segue",
+   "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou. Em 07/12 a proposta voltou a ser avaliada: a liderança de Operações abriu uma consulta com os líderes para saber se as ligações resolvem problemas reais de alocação e captação antes de decidir. Em 15/12 a Jelou enviou o documento atualizado (a ligação só acontece depois que o motorista toca em «Permitir chamadas», regra da Meta) e a Shippify propôs um piloto de 30 dias, sem a taxa de implantação, com o time de Comunidade, que pediu a funcionalidade.",
+   "next": "aguardar a Jelou aceitar o piloto de 30 dias sem a taxa de implantação; se não aceitar, a funcionalidade não segue",
    "updates": [
+    {
+     "d": "2026-12-15",
+     "h": "15:13",
+     "t": "Jelou enviou o documento atualizado com custos revisados. Proposto um piloto de 30 dias sem a taxa de US$ 1.600, com a Comunidade, medindo quantos motoristas autorizam ligações, ligações atendidas x tentadas e custo por atendimento (ligação x mensagem). Se o piloto sem custo não for aceito, não seguimos."
+    },
     {
      "d": "2026-12-07",
      "h": "19:20",
@@ -7648,6 +7678,42 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
    "info": "A pesquisa de satisfação já roda no WhatsApp e no app; só falta Facebook e Instagram, que dependem da Jelou."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "15:12",
+   "src": "email",
+   "t": "Proposto à Jelou piloto de 30 dias das ligações sem taxa de implantação",
+   "det": "Em resposta ao documento atualizado das ligações por WhatsApp, a Shippify pediu um piloto de 30 dias sem a taxa de implantação de US$ 1.600, para validar se os times reduzem custo sem impactar a operação. Márcio em cópia.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1b1507bad29342",
+   "info": "A Shippify só testa as ligações com o motorista se a Jelou não cobrar a implantação no piloto (PROD-293)."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "15:18",
+   "src": "slack",
+   "t": "Ligações pelo WhatsApp: só seguem com piloto sem custo na Comunidade",
+   "det": "Comunicado aos times envolvidos que o piloto de 30 dias será pedido para o time de Comunidade, que solicitou a funcionalidade. Se a Jelou não aprovar o piloto sem custo, o desenvolvimento não segue. Custos: US$ 1.600 de implantação, US$ 0,028/min e US$ 0,055 por pedido de permissão ao motorista.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Nenhum custo de implantação será assumido antes de provar, no piloto, que a ligação sai mais barata que a mensagem."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "15:24",
+   "src": "email",
+   "t": "Pedido à Jelou de trava de envio de campanhas por número",
+   "det": "Solicitado à Jelou um limite de envios de campanhas por número de WhatsApp e/ou time, configurável pela Shippify, com bloqueio e aviso ao atingir o limite; a Shippify aceita avaliar custo adicional. Márcio em cópia.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27af2f75738d56",
+   "info": "Se a Jelou entregar, nenhum time conseguirá passar do limite de disparos combinado, controlando o custo de mensagens (PROD-303)."
   }
  ],
  "riscos": [
