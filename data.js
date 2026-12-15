@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-15T09:50";
+const SNAPSHOT = "2026-12-15T09:55";
 const TODAY = "2026-12-15";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-79",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · remover o botão Rappi do número da Comunidade",
+   "status": "done",
+   "prio": "Medium",
+   "created": "2026-12-15",
+   "since": "2026-12-15",
+   "updated": "2026-12-15",
+   "horas": 0,
+   "done": "2026-12-15",
+   "proxy": true,
+   "due": null,
+   "ctx": "Com o fim da operação Rappi, a Comunidade pediu (chamado TEC-2802) para tirar o botão Rappi do menu do número da Comunidade no Jelou, porque o entregador que escolhia essa opção caía num atendimento que não existe mais. O botão foi removido e a Comunidade testou e aprovou.",
+   "next": "nenhum: card concluído",
+   "updates": [
+    {
+     "d": "2026-12-15",
+     "h": "09:52",
+     "t": "Botão Rappi removido do número da Comunidade; a solicitante testou e confirmou que está tudo certo. Card concluído."
+    }
+   ],
+   "info": "Os entregadores não veem mais a opção da Rappi no WhatsApp da Comunidade, evitando contatos sem resposta."
+  },
   {
    "key": "SRGDT-4",
    "board": "SRGDT",
@@ -7556,13 +7581,13 @@ const DATA = {
    "d": "2026-12-15",
    "h": "09:45",
    "src": "slack",
-   "t": "Remoção do botão Rappi do número da Comunidade virou chamado (BI-79)",
-   "det": "O suporte abriu o card BI-79 para tirar o botão Rappi do menu da Comunidade no Jelou, já que a operação foi encerrada e quem clica cai num atendimento que não existe mais.",
-   "tag": "Pedido",
+   "t": "Botão Rappi removido do número da Comunidade (BI-79)",
+   "det": "O pedido virou o chamado TEC-2802 / card BI-79. O botão foi retirado do menu da Comunidade no Jelou e a Comunidade testou e confirmou que funcionou.",
+   "tag": "Entrega",
    "fr": "jelou",
    "marcio": false,
    "link": null,
-   "info": "Evita que entregadores escolham uma opção da Rappi e fiquem sem resposta."
+   "info": "Entregadores deixam de cair numa opção da Rappi, operação já encerrada."
   },
   {
    "d": "2026-12-15",
