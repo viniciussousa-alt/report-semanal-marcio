@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-16T07:32";
+const SNAPSHOT = "2026-12-16T15:32";
 const TODAY = "2026-12-16";
 const DATA = {
  "inicio": "2026-09-28",
@@ -1346,13 +1346,13 @@ const DATA = {
    "prio": "Low",
    "created": "2026-09-14",
    "since": "2026-12-15",
-   "updated": "2026-12-15",
-   "horas": 11.75,
+   "updated": "2026-12-16",
+   "horas": 12.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste.",
-   "next": "testar o CSAT no Facebook e no Instagram do Atendimento e, se aprovado, tirar o card de bloqueado",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste. Em 16/12 o Vinicius testou os dois canais: a pesquisa funciona, mas as respostas não ficam gravadas no banco de dados, e a correção foi pedida à Jelou.",
+   "next": "aguardar a Jelou corrigir a gravação das respostas do Facebook e do Instagram e testar de novo os dois canais",
    "updates": [
     {
      "d": "2026-12-10",
@@ -1468,6 +1468,11 @@ const DATA = {
      "d": "2026-12-15",
      "h": "17:10",
      "t": "A Jelou concluiu a configuração do CSAT no Facebook e no Instagram do Atendimento; os dois canais estão prontos para teste (retorno por e-mail)."
+    },
+    {
+     "d": "2026-12-16",
+     "h": "09:07",
+     "t": "CSAT testado no Facebook e no Instagram do Atendimento: a pesquisa chega e é respondida, mas as respostas não foram gravadas no banco de dados da Jelou (Datum v2). Pedido à Jelou para verificar; card segue bloqueado."
     }
    ],
    "info": "Pesquisa de satisfação (CSAT) enviada ao final dos atendimentos do Jelou, para medir a qualidade do atendimento."
@@ -3043,18 +3048,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-16",
-   "s": "11:30",
-   "e": "12:30",
-   "t": "Canais de contato com entregadores no EDSP",
-   "fr": "jelou",
-   "com": "Operação EDSP, SRG, Márcio",
-   "marcio": true,
-   "destaque": true,
-   "info": "Decidir se entra uma solução provisória para falar com entregadores e líderes no EDSP ou se o cenário atual segue até a solução definitiva no app, com etapas e responsáveis.",
-   "rel": []
-  },
-  {
    "d": "2026-12-23",
    "s": "16:00",
    "e": "17:00",
@@ -3227,15 +3220,15 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-16",
-   "s": "14:30",
-   "e": "15:30",
+   "d": "2026-12-17",
+   "s": "11:00",
+   "e": "12:00",
    "t": "Jelou · atendimento do Departamento Pessoal",
    "fr": "jelou",
    "com": "RH e Departamento Pessoal",
    "marcio": false,
    "destaque": false,
-   "info": "Reunião nova chamada pelo RH para tratar do atendimento do Departamento Pessoal no Jelou, na sequência do fluxo do RH.",
+   "info": "Reunião chamada pelo RH para tratar do atendimento do Departamento Pessoal no Jelou, na sequência do fluxo do RH; remarcada de quarta (16/12, 14h30) para quinta às 11h.",
    "rel": [
     "PROD-288"
    ]
@@ -3262,6 +3255,18 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-16",
+   "s": "11:00",
+   "e": "12:30",
+   "t": "Roadmap 2027",
+   "fr": "ops",
+   "com": "Márcio + Produto e Tecnologia",
+   "marcio": true,
+   "destaque": true,
+   "info": "Nova sessão para fechar as prioridades de Produto para 2027, incluindo as frentes de BI e Jelou.",
    "rel": []
   }
  ],
@@ -7801,6 +7806,78 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
    "info": "A fatura segue sem data de pagamento; o atraso pode levar a Jelou a restringir o serviço."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "09:07",
+   "src": "email",
+   "t": "CSAT no Facebook e Instagram: pesquisa funciona, mas respostas não são gravadas",
+   "det": "Testados os dois canais do Atendimento seguindo o procedimento da Jelou: a pesquisa chegou e foi respondida com estrelas e comentário, porém os dados não apareceram no banco de dados da Jelou (Datum v2). Pedido à Jelou que verifique. Márcio em cópia.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "Sem a gravação, as avaliações desses dois canais não aparecem no dashboard de CSAT (PROD-261)."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "09:50",
+   "src": "email",
+   "t": "Reunião sobre canais de contato do EDSP remarcada para 06/01",
+   "det": "A reunião que decidiria a solução provisória de comunicação com entregadores e líderes no EDSP, marcada para hoje às 11h30, foi remarcada para 06/01/2027, das 11h30 às 12h30. Márcio participa.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27ee727a557fc5",
+   "info": "A decisão sobre como falar com os entregadores do EDSP fica para depois das festas."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "10:03",
+   "src": "email",
+   "t": "Shippify propõe à Jelou parcelar a fatura de outubro em 5 vezes",
+   "det": "O Financeiro respondeu à cobrança da Jelou: como o valor da fatura de outubro (US$ 14.912,85) ficou acima do orçamento, a proposta é pagar em 5 parcelas de US$ 2.982,57, somadas às faturas mensais de novembro a março. Aguarda resposta da Jelou. Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "Se a Jelou aceitar, a fatura vencida deixa de ser um risco ao serviço e o custo extra é diluído até março."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "10:32",
+   "src": "slack",
+   "t": "Regras de OTD do dashboard KAM: validação prometida até sexta",
+   "det": "O responsável pela conta Cobasi/PetLove informou que até sexta (18/12) confirma se as regras de cálculo do OTD do dashboard estão corretas.",
+   "tag": "Pendência",
+   "fr": "dash",
+   "marcio": false,
+   "link": "",
+   "info": "O dashboard de pontualidade da Cobasi e PetLove só sai do bloqueio depois desse ok (BI-63)."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "11:06",
+   "src": "slack",
+   "t": "Nomes das opções de benefícios definidos para o menu do RH no Jelou",
+   "det": "Alinhados com o RH os nomes das opções do menu de atendimento: Vale-refeição vira \"Cartão Flash ou App\", Vale-transporte vira \"Atualizar o VT\" e Convênio médico vira \"Cadastro\".",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O colaborador encontra mais rápido a opção certa no WhatsApp do RH (PROD-288)."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "12:33",
+   "src": "slack",
+   "t": "Pedido para renomear o número de Food para \"Shippify Captações\"",
+   "det": "A operação perguntou se é possível trocar o nome de exibição do número de WhatsApp de Food para \"Shippify Captações\".",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Muda o nome que o entregador vê ao receber mensagens desse número; depende de aprovação da Meta."
   }
  ],
  "riscos": [
