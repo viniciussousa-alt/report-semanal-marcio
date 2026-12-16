@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-15T15:32";
-const TODAY = "2026-12-15";
+const SNAPSHOT = "2026-12-16T07:32";
+const TODAY = "2026-12-16";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2026-12-28",
+ "fim": "2026-12-30",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -173,18 +173,28 @@ const DATA = {
    "prio": "High",
    "created": "2026-11-30",
    "since": "2026-11-30",
-   "updated": "2026-12-03",
-   "horas": 0.5,
+   "updated": "2026-12-15",
+   "horas": 1.25,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota.",
-   "next": "revisar com a Sairys, em 15/12 às 15h30 (adiado de 14/12), a automação da dash ligada ao Jelou e então rodar os testes; o cliente está cobrando retorno",
+   "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota. Em 15/12, na revisão com a Sairys, a configuração de WhatsApp da conta foi reativada (estava desligada havia mais de um ano), o modelo de mensagem com nome do cliente e link de rastreio foi enviado à Meta para aprovação e foi reservado um número dedicado só para essa automação. O bloqueio agora está na Jelou: a conexão entre a Shippify e a Jelou está desatualizada e depende de novas credenciais de acesso, pedidas por e-mail com resposta esperada até 17/12.",
+   "next": "receber as credenciais da Jelou, aguardar a aprovação do modelo pela Meta, testar o envio e dar novo status ao time da Webcontinental até 18/12; antes de ativar, trocar o modelo de marketing para utilidade (custa cerca de 9 vezes menos)",
    "updates": [
     {
      "d": "2026-12-03",
      "h": "11:58",
      "t": "Testes travados: algumas configurações da dash estão desligadas e não há permissão para ativá-las; será marcada uma conversa para a ativação."
+    },
+    {
+     "d": "2026-12-15",
+     "h": "16:07",
+     "t": "Revisão com a Sairys: configuração de WhatsApp reativada, modelo de mensagem enviado à Meta e número dedicado reservado. Sem data de go-live; bloqueio do lado da Jelou (credenciais de integração). Pontos de atenção: o modelo foi enviado como marketing e precisa virar utilidade, e é preciso confirmar quais dados do entregador aparecem na página de rastreio."
+    },
+    {
+     "d": "2026-12-15",
+     "h": "16:18",
+     "t": "Enviado e-mail à Jelou pedindo as credenciais da integração do número de automações e a confirmação de que a integração continua ativa, com resposta até 17/12."
     }
    ],
    "info": "O cliente final passa a receber o link de rastreio sozinho, o que reduz contatos perguntando onde está o pedido."
@@ -1341,8 +1351,8 @@ const DATA = {
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Falta apenas a Jelou habilitar a pesquisa no Facebook e no Instagram do Atendimento e informar o prazo.",
-   "next": "aguardar a Jelou concluir a configuração do Facebook e do Instagram do Atendimento (sem prazo informado) e testar os dois canais",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste.",
+   "next": "testar o CSAT no Facebook e no Instagram do Atendimento e, se aprovado, tirar o card de bloqueado",
    "updates": [
     {
      "d": "2026-12-10",
@@ -1453,6 +1463,11 @@ const DATA = {
      "d": "2026-12-15",
      "h": "13:54",
      "t": "A Jelou informou que está configurando o CSAT no Facebook e no Instagram do Atendimento e que esses canais precisam de um ajuste extra para chegar aos fluxos; avisará por e-mail quando terminar, sem prazo. Card marcado como bloqueado."
+    },
+    {
+     "d": "2026-12-15",
+     "h": "17:10",
+     "t": "A Jelou concluiu a configuração do CSAT no Facebook e no Instagram do Atendimento; os dois canais estão prontos para teste (retorno por e-mail)."
     }
    ],
    "info": "Pesquisa de satisfação (CSAT) enviada ao final dos atendimentos do Jelou, para medir a qualidade do atendimento."
@@ -3235,6 +3250,18 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal com o Márcio, às terças às 14h, para revisar entregas, prioridades e bloqueios de BI.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-30",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Weekly Product Meeting",
+   "fr": "ops",
+   "com": "Márcio + produto",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
    "rel": []
   }
  ],
@@ -7714,6 +7741,66 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a27af2f75738d56",
    "info": "Se a Jelou entregar, nenhum time conseguirá passar do limite de disparos combinado, controlando o custo de mensagens (PROD-303)."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "16:07",
+   "src": "slack",
+   "t": "Status da automação de rastreio da Webcontinental enviado à conta",
+   "det": "Enviado ao time responsável pelo cliente o status após a revisão com a Sairys: configuração reativada, modelo de mensagem aguardando aprovação da Meta e número dedicado reservado; ainda sem data de go-live porque depende de credenciais da Jelou. O time vai orientar o cliente.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O cliente Webcontinental fica sabendo que a automação avançou, mas ainda não tem data para começar (PROD-298)."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "16:18",
+   "src": "email",
+   "t": "Pedido à Jelou das credenciais da integração de WhatsApp",
+   "det": "Solicitadas à Jelou as credenciais de acesso da integração do número de automações e a confirmação de que a integração continua ativa, sem envio de senha por e-mail. A Jelou encaminhou o pedido ao suporte. Márcio em cópia.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27b23188b55037",
+   "info": "Sem essas credenciais a automação de rastreio da Webcontinental não pode ser testada (PROD-298)."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "17:09",
+   "src": "slack",
+   "t": "Pedido para incluir o contato do suporte no fluxo da Loja do Entregador",
+   "det": "A operação pediu para colocar o número do suporte no fluxo da Loja do Entregador no Jelou; a proposta é criar uma fila com o time de atendimento em vez de expor o número.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O entregador que usar a Loja passa a conseguir falar com o atendimento sem sair do WhatsApp."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "17:10",
+   "src": "email",
+   "t": "CSAT do Facebook e Instagram pronto para teste",
+   "det": "A Jelou informou que concluiu a configuração da pesquisa de satisfação nos canais Facebook e Instagram do Atendimento e que os dois estão prontos para validação. Márcio em cópia.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "Falta só testar esses dois canais para o CSAT cobrir todo o atendimento (PROD-261)."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "17:40",
+   "src": "email",
+   "t": "Jelou reforça cobrança da fatura de outubro vencida",
+   "det": "Novo lembrete da Jelou sobre a fatura de outubro, ainda em aberto e vencida, no valor de US$ 14.912,85. Márcio e Tesouraria em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A fatura segue sem data de pagamento; o atraso pode levar a Jelou a restringir o serviço."
   }
  ],
  "riscos": [
