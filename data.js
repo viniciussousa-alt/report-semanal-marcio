@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-16T15:32";
-const TODAY = "2026-12-16";
+const SNAPSHOT = "2026-12-17T07:35";
+const TODAY = "2026-12-17";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2026-12-30",
@@ -1351,8 +1351,8 @@ const DATA = {
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste. Em 16/12 o Vinicius testou os dois canais: a pesquisa funciona, mas as respostas não ficam gravadas no banco de dados, e a correção foi pedida à Jelou.",
-   "next": "aguardar a Jelou corrigir a gravação das respostas do Facebook e do Instagram e testar de novo os dois canais",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste. Em 16/12 o Vinicius testou os dois canais: a pesquisa funciona, mas as respostas não ficam gravadas no banco de dados, e a correção foi pedida à Jelou. No fim do dia 16/12 a Jelou informou que corrigiu a gravação das respostas no banco de dados e que os dois canais podem ser testados de novo.",
+   "next": "testar de novo o CSAT no Facebook e no Instagram do Atendimento e, se as respostas forem gravadas, encerrar o card",
    "updates": [
     {
      "d": "2026-12-10",
@@ -1473,6 +1473,11 @@ const DATA = {
      "d": "2026-12-16",
      "h": "09:07",
      "t": "CSAT testado no Facebook e no Instagram do Atendimento: a pesquisa chega e é respondida, mas as respostas não foram gravadas no banco de dados da Jelou (Datum v2). Pedido à Jelou para verificar; card segue bloqueado."
+    },
+    {
+     "d": "2026-12-16",
+     "h": "17:32",
+     "t": "A Jelou corrigiu a gravação das respostas do CSAT no Facebook e no Instagram e liberou os canais para um novo teste (retorno por e-mail, Márcio em cópia)."
     }
    ],
    "info": "Pesquisa de satisfação (CSAT) enviada ao final dos atendimentos do Jelou, para medir a qualidade do atendimento."
@@ -7878,6 +7883,42 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Muda o nome que o entregador vê ao receber mensagens desse número; depende de aprovação da Meta."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "16:52",
+   "src": "email",
+   "t": "Jelou aceita o parcelamento da fatura de outubro",
+   "det": "A Jelou concordou com o esquema de pagamento proposto pelo Financeiro para a fatura de outubro vencida e perguntou quando serão pagas a fatura seguinte e a primeira parcela. Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A dívida com a Jelou passa a ter um plano de pagamento acordado, o que reduz o risco de bloqueio da plataforma."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "17:09",
+   "src": "slack",
+   "t": "Financeiro pede a tabela de custos do Jelou para responder à cobrança",
+   "det": "O Financeiro vai pedir a fatura para pagamento e pediu ao Vinicius a tabela de valores do Jelou para responder à Jelou; ficou combinado o envio na manhã de 17/12.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Sem essa tabela o Financeiro não consegue confirmar à Jelou as datas e valores do pagamento."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "17:32",
+   "src": "email",
+   "t": "Jelou corrige a gravação das respostas do CSAT no Facebook e Instagram",
+   "det": "A Jelou informou que corrigiu o problema que impedia as respostas da pesquisa de serem gravadas no banco de dados e que os dois canais estão prontos para novo teste. Márcio em cópia.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "Falta só um novo teste para a pesquisa de satisfação valer também no Facebook e no Instagram (PROD-261)."
   }
  ],
  "riscos": [
