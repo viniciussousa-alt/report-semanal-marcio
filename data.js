@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-17T07:35";
+const SNAPSHOT = "2026-12-17T15:45";
 const TODAY = "2026-12-17";
 const DATA = {
  "inicio": "2026-09-28",
@@ -7901,7 +7901,7 @@ const DATA = {
    "h": "17:09",
    "src": "slack",
    "t": "Financeiro pede a tabela de custos do Jelou para responder à cobrança",
-   "det": "O Financeiro vai pedir a fatura para pagamento e pediu ao Vinicius a tabela de valores do Jelou para responder à Jelou; ficou combinado o envio na manhã de 17/12.",
+   "det": "O Financeiro vai pedir a fatura para pagamento e pediu ao Vinicius a tabela de valores do Jelou para responder à Jelou; ficou combinado o envio na manhã de 17/12. A tabela foi enviada em 17/12 à tarde.",
    "tag": "Pendência",
    "fr": "jelou",
    "marcio": false,
@@ -7919,6 +7919,54 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
    "info": "Falta só um novo teste para a pesquisa de satisfação valer também no Facebook e no Instagram (PROD-261)."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "10:28",
+   "src": "slack",
+   "t": "Vinicius pergunta o prazo do novo fluxo para implantar no Jelou",
+   "det": "O Vinicius perguntou à operação se já há prazo para o fluxo de atendimento ficar pronto; a operação ainda aguarda uma última revisão interna antes de enviar o material a ele.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A implantação no Jelou só começa quando a operação entregar o fluxo revisado."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "11:51",
+   "src": "slack",
+   "t": "Pedido de troca de nome do número de Food enviado à Meta",
+   "det": "Foi combinado tentar primeiro \"Shippify Sprint\" (com \"Shippify Captações\" como segunda opção se a Meta recusar). O pedido foi enviado à Meta e está em análise; o chamado foi registrado no Jira (BI-80 / TEC-2820).",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O nome que o entregador vê no WhatsApp deve mudar após a aprovação da Meta, e não poderá ser trocado de novo tão cedo."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "14:24",
+   "src": "slack",
+   "t": "Tabela de custos do Jelou enviada ao Financeiro",
+   "det": "O Vinicius enviou a tabela de valores do Jelou pedida na véspera; o Financeiro vai usá-la para responder à Jelou sobre a cobrança.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Destrava a resposta do Financeiro à Jelou sobre datas e valores do pagamento."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "15:30",
+   "src": "slack",
+   "t": "Pauta do Vinicius para o Monthly Tech Meeting de 18/12",
+   "det": "Na preparação com o time de SRG/dados, o Vinicius sugeriu apresentar o dashboard de CSAT e o aumento do fluxo no número do RH no Jelou, deixando a parte de dados para depois; a torre de controle ficou de fora por exigir muito tempo.",
+   "tag": "Decisão",
+   "fr": "dash",
+   "marcio": false,
+   "link": "",
+   "info": "Define o que o Vinicius vai mostrar à área de tecnologia na reunião mensal de amanhã."
   }
  ],
  "riscos": [
