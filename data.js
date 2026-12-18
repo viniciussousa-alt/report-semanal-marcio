@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-18T07:40";
+const SNAPSHOT = "2026-12-18T15:40";
 const TODAY = "2026-12-18";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,66 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-81",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · renomear a fila \"Atendimento Rappi\" para \"Atendimento Sprint\"",
+   "status": "done",
+   "prio": "Medium",
+   "created": "2026-12-18",
+   "since": "2026-12-18",
+   "updated": "2026-12-18",
+   "horas": 0.25,
+   "done": "2026-12-18",
+   "proxy": false,
+   "due": null,
+   "ctx": "A operação pediu (chamado TEC-2826) para trocar o nome da fila de atendimento da antiga operação Rappi para Sprint. A fila foi renomeada no Jelou e a solicitante validou. Atendimentos que já estavam abertos podem continuar aparecendo como Rappi até serem encerrados.",
+   "next": "nenhum: card concluído",
+   "updates": [
+    {
+     "d": "2026-12-18",
+     "h": "10:21",
+     "t": "Fila \"Atendimento Rappi\" renomeada para \"Atendimento Sprint\" no Jelou; pedido de validação à solicitante."
+    },
+    {
+     "d": "2026-12-18",
+     "h": "11:09",
+     "t": "A solicitante confirmou que a alteração funcionou. Card concluído."
+    }
+   ],
+   "info": "A fila de atendimento agora tem o nome da operação atual (Sprint), evitando confusão para quem atende."
+  },
+  {
+   "key": "BI-80",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · trocar o nome do número oficial de \"Shippify Food\" para \"Shippify Sprint\"",
+   "status": "blocked",
+   "prio": "High",
+   "created": "2026-12-17",
+   "since": "2026-12-18",
+   "updated": "2026-12-18",
+   "horas": 0,
+   "done": null,
+   "proxy": false,
+   "due": null,
+   "ctx": "Com o fim da operação Rappi, a operação pediu (chamado TEC-2820) para trocar o nome que aparece no WhatsApp do número de Food para \"Shippify Sprint\", mantendo o mesmo número. O pedido foi feito à Meta em 17/12 e, em 18/12, a Meta aprovou o novo nome. Para o nome aparecer aos entregadores, a Jelou precisa registrar o número de novo na plataforma; o pedido foi aberto com o suporte da Jelou (solicitação 23600, resposta em até 24 horas úteis). A Jelou disse que já fez a alteração e aguarda a validação da Meta.",
+   "next": "confirmar com a Jelou se o nome muda sozinho após a validação da Meta e testar se o WhatsApp já mostra \"Shippify Sprint\"",
+   "updates": [
+    {
+     "d": "2026-12-18",
+     "h": "11:29",
+     "t": "A Meta aprovou o novo nome \"Shippify Sprint\" (a recusa informada mais cedo estava errada: o painel ainda não tinha atualizado)."
+    },
+    {
+     "d": "2026-12-18",
+     "h": "11:33",
+     "t": "Pedido enviado ao suporte da Jelou, com o Márcio em cópia, para registrar o número de novo e aplicar o nome. Card bloqueado aguardando a Jelou."
+    }
+   ],
+   "info": "Os entregadores vão passar a ver \"Shippify Sprint\" no lugar de \"Shippify Food\" no WhatsApp, sem trocar de número."
+  },
   {
    "key": "PROD-303",
    "board": "PROD",
@@ -1193,17 +1253,17 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Jelou · atendimento do RH: construir, testar e publicar o fluxo",
-   "status": "doing",
+   "status": "blocked",
    "prio": "Medium",
    "created": "2026-10-28",
-   "since": "2026-12-11",
-   "updated": "2026-12-15",
+   "since": "2026-12-18",
+   "updated": "2026-12-18",
    "horas": 6,
    "done": null,
    "proxy": false,
    "due": null,
    "ctx": "O RH enviou os fluxos e a estrutura do atendimento está montada no Jelou (menus de Férias e de Benefícios prontos). O desenho do fluxo foi reorganizado para ficar legível: 125 etapas em sequência, sem sobreposição.",
-   "next": "gravar os vídeos de tutorial, publicar as mudanças do fluxo e testar todos os caminhos do menu, incluindo as opções novas",
+   "next": "destravar o card e retomar: gravar os vídeos de tutorial, publicar as mudanças e testar todos os caminhos do menu",
    "updates": [
     {
      "d": "2026-11-05",
@@ -1224,6 +1284,11 @@ const DATA = {
      "d": "2026-12-15",
      "h": "11:30",
      "t": "Quatro opções novas no menu do RH no Jelou: Atestados e afastamentos, Atualização cadastral, Portal Vibe e Desligamento. Faltam os vídeos de tutorial e publicar as mudanças antes dos testes."
+    },
+    {
+     "d": "2026-12-18",
+     "h": "10:00",
+     "t": "Card passou para bloqueado no Jira, sem comentário novo; o fluxo do RH segue aguardando os vídeos de tutorial e a publicação das mudanças antes dos testes."
     }
    ],
    "info": "Fluxo de atendimento do RH no Jelou: colaboradores falam com o RH pelo WhatsApp oficial, com filas e respostas organizadas."
@@ -1342,18 +1407,23 @@ const DATA = {
    "board": "PROD",
    "frente": "jelou",
    "titulo": "Estruturar CSAT no atendimento do Jelou",
-   "status": "blocked",
+   "status": "done",
    "prio": "Low",
    "created": "2026-09-14",
-   "since": "2026-12-15",
-   "updated": "2026-12-16",
+   "since": "2026-12-18",
+   "updated": "2026-12-18",
    "horas": 12.25,
-   "done": null,
-   "proxy": false,
+   "done": "2026-12-18",
+   "proxy": true,
    "due": null,
-   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste. Em 16/12 o Vinicius testou os dois canais: a pesquisa funciona, mas as respostas não ficam gravadas no banco de dados, e a correção foi pedida à Jelou. No fim do dia 16/12 a Jelou informou que corrigiu a gravação das respostas no banco de dados e que os dois canais podem ser testados de novo.",
-   "next": "testar de novo o CSAT no Facebook e no Instagram do Atendimento e, se as respostas forem gravadas, encerrar o card",
+   "ctx": "Escopo do CSAT fechado com a Jelou: pesquisa em 6 times (Comunidade, Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento), gravando área, canal, atendente, nota, resolução e comentário. Valor de US$ 400 (único), aprovado pelo Márcio em 26/11, com pagamento em janeiro. Em 04/12 o teste interno no Comunidade foi aprovado: a resposta da pesquisa foi gravada corretamente no banco de dados. Em 07/12 o CSAT foi testado e já está em produção nos canais de WhatsApp de Food, Ship From Store, Backoffice, Reclame Aqui e Atendimento; o canal do aplicativo ainda está em teste e o Shippify Driver Brasil ficou de fora por não ter número oficial conectado. Em 07/12 também foi publicado o dashboard de CSAT, que lê as avaliações gravadas no Jelou por uma planilha (sem expor o telefone dos motoristas), e o link foi enviado às lideranças da operação. Em 10/12 o CSAT também foi testado e aprovado no canal web do aplicativo. Em 15/12, no fim do dia, a Jelou avisou que já habilitou a pesquisa no Facebook e no Instagram do Atendimento e que os dois canais estão prontos para teste. Em 16/12 o Vinicius testou os dois canais: a pesquisa funciona, mas as respostas não ficam gravadas no banco de dados, e a correção foi pedida à Jelou. No fim do dia 16/12 a Jelou informou que corrigiu a gravação das respostas no banco de dados e que os dois canais podem ser testados de novo. Em 18/12 o novo teste deu certo: as avaliações do Facebook e do Instagram foram gravadas no banco de dados, e o CSAT ficou funcionando em todos os canais previstos. Card concluído.",
+   "next": "nenhum: card concluído; acompanhar as notas pelo dashboard de CSAT",
    "updates": [
+    {
+     "d": "2026-12-18",
+     "h": "09:53",
+     "t": "Novo teste no Facebook e no Instagram do Atendimento deu certo: as avaliações foram gravadas no banco de dados. CSAT funcionando no WhatsApp, no canal web, no Facebook e no Instagram. Card concluído."
+    },
     {
      "d": "2026-12-10",
      "h": "10:29",
@@ -8003,6 +8073,138 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a1b1507bad29342",
    "info": "Ainda não há resposta se o piloto de 30 dias das ligações sai sem custo; sem esse aceite a funcionalidade não segue (PROD-293)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "09:52",
+   "src": "email",
+   "t": "CSAT do Facebook e do Instagram validado com a Jelou",
+   "det": "O Vinicius avisou à Jelou, com o Márcio em cópia, que no novo teste as avaliações do Facebook e do Instagram foram gravadas no banco de dados.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a23d00ea65df474",
+   "info": "Fecha o projeto de CSAT: a pesquisa de satisfação funciona em todos os canais de atendimento previstos (PROD-261)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "10:16",
+   "src": "slack",
+   "t": "Fila \"Atendimento Rappi\" renomeada para \"Atendimento Sprint\"",
+   "det": "Feito no Jelou a pedido da operação e validado pela solicitante (BI-81).",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Quem atende passa a ver o nome da operação atual na fila."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "10:39",
+   "src": "email",
+   "t": "Credenciais da integração de WhatsApp repassadas ao desenvolvimento",
+   "det": "O Vinicius encaminhou ao time de desenvolvimento os dados de acesso enviados pela Jelou para integrar a Dash ao Jelou.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27b23188b55037",
+   "info": "Com o acesso em mãos, o desenvolvimento pode testar o envio automático de mensagens de rastreio (PROD-298)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:03",
+   "src": "slack",
+   "t": "Ligações pelo Jelou ficam de lado por enquanto",
+   "det": "O Vinicius pediu à gerente de conta da Jelou para priorizar a troca do nome do número oficial e deixar o assunto das chamadas de voz para depois.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A proposta das ligações (PROD-293) fica em espera; a prioridade com a Jelou agora é o nome do número."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:11",
+   "src": "email",
+   "t": "Jelou envia orientações para automatizar mensagens de rastreio",
+   "det": "O suporte da Jelou mandou informações de como automatizar o envio, pelo WhatsApp, dos links de rastreamento dos pedidos. Márcio em cópia.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27b23188b55037",
+   "info": "Material de apoio para a automação de rastreio que o desenvolvimento vai montar (PROD-298)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:18",
+   "src": "slack",
+   "t": "Operação pergunta o custo de ativar um número novo para Sprint",
+   "det": "Antes da aprovação da Meta, a operação perguntou quanto custaria ativar outro número com o nome novo. O Vinicius explicou que a troca de nome é possível no mesmo número, via Jelou.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Evita custo de um número novo: o nome será trocado no número que já existe (BI-80)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:31",
+   "src": "email",
+   "t": "Meta aprova o nome \"Shippify Sprint\"; pedido à Jelou para aplicar",
+   "det": "O Vinicius pediu ao suporte da Jelou, com o Márcio em cópia, que aplique o novo nome no número oficial. A Jelou respondeu que fez a alteração e aguarda a validação da Meta; o Vinicius perguntou se a mudança será automática após a aprovação.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2898f47b4adce0",
+   "info": "Falta a Jelou confirmar a aplicação para os entregadores verem o nome novo no WhatsApp (BI-80)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:29",
+   "src": "email",
+   "t": "AWS pergunta o cronograma para começar a construir os agentes",
+   "det": "Depois do workshop de agentes com a AWS, o time da AWS perguntou ao Márcio se já há data para iniciar a construção dos agentes.",
+   "tag": "Pendência",
+   "fr": "ops",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a260e053251cf3f",
+   "info": "A AWS aguarda a Shippify definir quando começam as provas de conceito com agentes de IA."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "12:57",
+   "src": "slack",
+   "t": "Painel de lentidão da Dash repassado ao suporte",
+   "det": "O time de dados criou no Datadog um painel que mostra onde a Dash fica lenta, e o Vinicius o compartilhou com o suporte para responder às reclamações.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": false,
+   "link": "",
+   "info": "O suporte passa a ter dados para explicar e acompanhar a lentidão do sistema."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "15:00",
+   "src": "slack",
+   "t": "Levantamento de acessos à gerenciadora de risco BRK",
+   "det": "A pedido do time de dados, o Vinicius levantou com a operação como é usado o acesso à BRK: um acesso por base (cerca de 30 bases), sem uso simultâneo, só para cadastrar entregadores e acompanhar a liberação.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": false,
+   "link": "",
+   "info": "Base para decidir como controlar os acessos compartilhados à BRK com segurança."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "15:00",
+   "src": "slack",
+   "t": "Atendimentos presos na fila do Jelou",
+   "det": "Uma atendente relatou que atendimentos aparecem como de outro operador e a fila não zera; ela vai gravar a tela e abrir chamado no suporte técnico.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Pode atrasar o atendimento dos entregadores até o problema da fila ser corrigido."
   }
  ],
  "riscos": [
