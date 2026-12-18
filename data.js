@@ -179,7 +179,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota. Em 15/12, na revisão com a Sairys, a configuração de WhatsApp da conta foi reativada (estava desligada havia mais de um ano), o modelo de mensagem com nome do cliente e link de rastreio foi enviado à Meta para aprovação e foi reservado um número dedicado só para essa automação. O bloqueio agora está na Jelou: a conexão entre a Shippify e a Jelou está desatualizada e depende de novas credenciais de acesso, pedidas por e-mail com resposta esperada até 17/12.",
-   "next": "credenciais da integração recebidas da Jelou em 17/12: configurar e testar o envio automático do link de rastreio e definir a data de go-live com a Webcontinental",
+   "next": "credenciais da integração recebidas da Jelou em 17/12: aguardar a aprovação do modelo pela Meta, testar o envio do link de rastreio e dar novo status ao time da Webcontinental; antes de ativar, trocar o modelo de marketing para utilidade (custa cerca de 9 vezes menos)",
    "updates": [
     {
      "d": "2026-12-03",
