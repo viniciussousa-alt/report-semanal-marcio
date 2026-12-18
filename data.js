@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-17T15:45";
-const TODAY = "2026-12-17";
+const SNAPSHOT = "2026-12-18T07:40";
+const TODAY = "2026-12-18";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2026-12-30",
+ "fim": "2027-01-01",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -179,7 +179,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota. Em 15/12, na revisão com a Sairys, a configuração de WhatsApp da conta foi reativada (estava desligada havia mais de um ano), o modelo de mensagem com nome do cliente e link de rastreio foi enviado à Meta para aprovação e foi reservado um número dedicado só para essa automação. O bloqueio agora está na Jelou: a conexão entre a Shippify e a Jelou está desatualizada e depende de novas credenciais de acesso, pedidas por e-mail com resposta esperada até 17/12.",
-   "next": "receber as credenciais da Jelou, aguardar a aprovação do modelo pela Meta, testar o envio e dar novo status ao time da Webcontinental até 18/12; antes de ativar, trocar o modelo de marketing para utilidade (custa cerca de 9 vezes menos)",
+   "next": "credenciais da integração recebidas da Jelou em 17/12: configurar e testar o envio automático do link de rastreio e definir a data de go-live com a Webcontinental",
    "updates": [
     {
      "d": "2026-12-03",
@@ -664,7 +664,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "A Jelou respondeu as dúvidas e enviou a proposta: usa os números atuais, o motorista precisa autorizar as ligações, até 100 ligações atendidas por dia por motorista, funciona só no navegador. Custo: implantação única de US$ 1.600 + US$ 0,028 por minuto; prazo de cerca de 1 mês e meio após o aceite; dá para fazer piloto com um número e um time. Em 17/11 foram enviadas dúvidas sobre custo, limites, ligações recebidas e gravações; o card aguarda a resposta da Jelou. Em 07/12 a proposta voltou a ser avaliada: a liderança de Operações abriu uma consulta com os líderes para saber se as ligações resolvem problemas reais de alocação e captação antes de decidir. Em 15/12 a Jelou enviou o documento atualizado (a ligação só acontece depois que o motorista toca em «Permitir chamadas», regra da Meta) e a Shippify propôs um piloto de 30 dias, sem a taxa de implantação, com o time de Comunidade, que pediu a funcionalidade.",
-   "next": "aguardar a Jelou aceitar o piloto de 30 dias sem a taxa de implantação; se não aceitar, a funcionalidade não segue",
+   "next": "a Jelou levou o pedido de piloto sem taxa ao gerente de produto (17/12); aguardar a resposta. Se não aceitar, a funcionalidade não segue",
    "updates": [
     {
      "d": "2026-12-15",
@@ -3272,6 +3272,18 @@ const DATA = {
    "marcio": true,
    "destaque": true,
    "info": "Nova sessão para fechar as prioridades de Produto para 2027, incluindo as frentes de BI e Jelou.",
+   "rel": []
+  },
+  {
+   "d": "2027-01-01",
+   "s": "16:00",
+   "e": "18:00",
+   "t": "Monthly Tech Meeting",
+   "fr": "ops",
+   "com": "Tech",
+   "marcio": false,
+   "destaque": false,
+   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos; cai no feriado de 1º de janeiro e pode ser remarcada.",
    "rel": []
   }
  ],
@@ -7967,6 +7979,30 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Define o que o Vinicius vai mostrar à área de tecnologia na reunião mensal de amanhã."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "18:30",
+   "src": "email",
+   "t": "Jelou envia as credenciais da integração de WhatsApp",
+   "det": "O suporte da Jelou respondeu ao pedido de 15/12 com os dados de acesso da integração do número de automações. Márcio em cópia.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27b23188b55037",
+   "info": "Destrava o teste da automação de rastreio da Webcontinental, que estava parado esperando esse acesso (PROD-298)."
+  },
+  {
+   "d": "2026-12-17",
+   "h": "18:38",
+   "src": "email",
+   "t": "Jelou leva para análise interna o piloto das ligações sem custo",
+   "det": "A gerente de conta respondeu que um piloto sem taxa de implantação ainda exige recursos da Jelou e que vai aguardar o gerente de produto para confirmar se aceita. Márcio em cópia.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1b1507bad29342",
+   "info": "Ainda não há resposta se o piloto de 30 dias das ligações sai sem custo; sem esse aceite a funcionalidade não segue (PROD-293)."
   }
  ],
  "riscos": [
