@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-21T07:32";
+const SNAPSHOT = "2026-12-21T15:35";
 const TODAY = "2026-12-21";
 const DATA = {
  "inicio": "2026-09-28",
@@ -9,6 +9,31 @@ const DATA = {
   "fim": "2026-10-25"
  },
  "jira": [
+  {
+   "key": "BI-82",
+   "board": "BI",
+   "frente": "jelou",
+   "titulo": "Jelou · incluir nova atendente na fila do Reclame Aqui",
+   "status": "done",
+   "prio": "Medium",
+   "created": "2026-12-21",
+   "since": "2026-12-21",
+   "updated": "2026-12-21",
+   "horas": 0.25,
+   "done": "2026-12-21",
+   "proxy": false,
+   "due": null,
+   "ctx": "Com a responsável pela fila do Reclame Aqui saindo de férias, o atendimento pediu (chamado TEC-2839) para incluir outra atendente na fila. Ela recebeu acesso no Jelou, foi colocada na fila e ganhou a configuração de retorno, para que as respostas dos clientes voltem para ela após o envio das campanhas.",
+   "next": "nenhum: card concluído",
+   "updates": [
+    {
+     "d": "2026-12-21",
+     "h": "12:27",
+     "t": "Atendente incluída na fila do Reclame Aqui com retorno configurado; solicitante avisada no Slack. Card concluído."
+    }
+   ],
+   "info": "As reclamações do Reclame Aqui continuam sendo respondidas durante as férias da responsável, sem fila parada."
+  },
   {
    "key": "BI-81",
    "board": "BI",
@@ -44,17 +69,17 @@ const DATA = {
    "board": "BI",
    "frente": "jelou",
    "titulo": "Jelou · trocar o nome do número oficial de \"Shippify Food\" para \"Shippify Sprint\"",
-   "status": "blocked",
+   "status": "done",
    "prio": "High",
    "created": "2026-12-17",
-   "since": "2026-12-18",
-   "updated": "2026-12-18",
+   "since": "2026-12-21",
+   "updated": "2026-12-21",
    "horas": 0,
-   "done": null,
+   "done": "2026-12-21",
    "proxy": false,
    "due": null,
-   "ctx": "Com o fim da operação Rappi, a operação pediu (chamado TEC-2820) para trocar o nome que aparece no WhatsApp do número de Food para \"Shippify Sprint\", mantendo o mesmo número. O pedido foi feito à Meta em 17/12 e, em 18/12, a Meta aprovou o novo nome. Para o nome aparecer aos entregadores, a Jelou precisa registrar o número de novo na plataforma; o pedido foi aberto com o suporte da Jelou (solicitação 23600, resposta em até 24 horas úteis). A Jelou disse que já fez a alteração e aguarda a validação da Meta.",
-   "next": "conferir num celular sem o número salvo se aparece \"Shippify Sprint\" e concluir o card",
+   "ctx": "Com o fim da operação Rappi, a operação pediu (chamado TEC-2820) para trocar o nome que aparece no WhatsApp do número de Food para \"Shippify Sprint\", mantendo o mesmo número. O pedido foi feito à Meta em 17/12 e, em 18/12, a Meta aprovou o novo nome. Para o nome aparecer aos entregadores, a Jelou precisa registrar o número de novo na plataforma; o pedido foi aberto com o suporte da Jelou (solicitação 23600, resposta em até 24 horas úteis). A Jelou disse que já fez a alteração e aguarda a validação da Meta. Em 21/12 o novo nome passou a aparecer para os entregadores e a operação foi avisada.",
+   "next": "nenhum: card concluído",
    "updates": [
     {
      "d": "2026-12-18",
@@ -75,6 +100,11 @@ const DATA = {
      "d": "2026-12-18",
      "h": "18:54",
      "t": "A Jelou confirmou que o nome foi alterado com sucesso e encerrou a solicitação 23600. A falha para fazer novas trocas de nome pela própria plataforma segue em análise na Jelou."
+    },
+    {
+     "d": "2026-12-21",
+     "h": "08:51",
+     "t": "Nome \"Shippify Sprint\" confirmado no número oficial: os novos entregadores já recebem as mensagens com o nome novo e o selo de verificação. Operação avisada e card concluído."
     }
    ],
    "info": "Os entregadores vão passar a ver \"Shippify Sprint\" no lugar de \"Shippify Food\" no WhatsApp, sem trocar de número."
@@ -8275,6 +8305,42 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a2898f47b4adce0",
    "info": "Os entregadores passam a ver \"Shippify Sprint\" no WhatsApp; falta só o teste final para fechar o BI-80."
+  },
+  {
+   "d": "2026-12-21",
+   "h": "08:40",
+   "src": "slack",
+   "t": "Operação avisada: número oficial já aparece como \"Shippify Sprint\"",
+   "det": "O Vinicius informou à operação que a Meta aplicou o novo nome e que os novos entregadores já recebem as mensagens com o nome novo e o selo de verificação (BI-80).",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Fecha a troca de nome: os entregadores da operação Sprint reconhecem a empresa no WhatsApp sem trocar de número."
+  },
+  {
+   "d": "2026-12-21",
+   "h": "09:56",
+   "src": "slack",
+   "t": "Prévia da fatura do Jelou de dezembro (semana de 14 a 20/12)",
+   "det": "O Vinicius enviou ao Marketing e ao Márcio a prévia parcial da fatura de dezembro com os dados da semana de 14 a 20/12.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "",
+   "info": "Mantém os times acompanhando semana a semana o gasto com mensagens, dentro do teto mensal combinado."
+  },
+  {
+   "d": "2026-12-21",
+   "h": "12:28",
+   "src": "slack",
+   "t": "Nova atendente incluída na fila do Reclame Aqui",
+   "det": "A pedido do atendimento, por causa das férias da responsável, o Vinicius incluiu outra atendente na fila do Reclame Aqui no Jelou e criou o retorno dela (BI-82, chamado TEC-2839).",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O tratamento das reclamações do Reclame Aqui segue sem interrupção durante as férias."
   }
  ],
  "riscos": [
