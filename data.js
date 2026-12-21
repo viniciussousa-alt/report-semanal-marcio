@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-18T15:40";
-const TODAY = "2026-12-18";
+const SNAPSHOT = "2026-12-21T07:32";
+const TODAY = "2026-12-21";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2027-01-01",
+ "fim": "2027-01-04",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -54,7 +54,7 @@ const DATA = {
    "proxy": false,
    "due": null,
    "ctx": "Com o fim da operação Rappi, a operação pediu (chamado TEC-2820) para trocar o nome que aparece no WhatsApp do número de Food para \"Shippify Sprint\", mantendo o mesmo número. O pedido foi feito à Meta em 17/12 e, em 18/12, a Meta aprovou o novo nome. Para o nome aparecer aos entregadores, a Jelou precisa registrar o número de novo na plataforma; o pedido foi aberto com o suporte da Jelou (solicitação 23600, resposta em até 24 horas úteis). A Jelou disse que já fez a alteração e aguarda a validação da Meta.",
-   "next": "confirmar com a Jelou se o nome muda sozinho após a validação da Meta e testar se o WhatsApp já mostra \"Shippify Sprint\"",
+   "next": "conferir num celular sem o número salvo se aparece \"Shippify Sprint\" e concluir o card",
    "updates": [
     {
      "d": "2026-12-18",
@@ -65,6 +65,16 @@ const DATA = {
      "d": "2026-12-18",
      "h": "11:33",
      "t": "Pedido enviado ao suporte da Jelou, com o Márcio em cópia, para registrar o número de novo e aplicar o nome. Card bloqueado aguardando a Jelou."
+    },
+    {
+     "d": "2026-12-18",
+     "h": "16:29",
+     "t": "O nome ainda não aparecia no WhatsApp; a Jelou passou a tratar o caso como incidente."
+    },
+    {
+     "d": "2026-12-18",
+     "h": "18:54",
+     "t": "A Jelou confirmou que o nome foi alterado com sucesso e encerrou a solicitação 23600. A falha para fazer novas trocas de nome pela própria plataforma segue em análise na Jelou."
     }
    ],
    "info": "Os entregadores vão passar a ver \"Shippify Sprint\" no lugar de \"Shippify Food\" no WhatsApp, sem trocar de número."
@@ -3354,6 +3364,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos; cai no feriado de 1º de janeiro e pode ser remarcada.",
+   "rel": []
+  },
+  {
+   "d": "2027-01-04",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
    "rel": []
   }
  ],
@@ -8205,6 +8227,54 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Pode atrasar o atendimento dos entregadores até o problema da fila ser corrigido."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "16:11",
+   "src": "email",
+   "t": "Jelou cobra a fatura seguinte e a 1ª parcela do acordo",
+   "det": "Depois de aceitar o parcelamento da fatura de outubro, a Jelou voltou a pedir ao Financeiro a data de pagamento da fatura seguinte junto com a primeira parcela. Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "O acordo de pagamento com a Jelou só fica em dia quando o Financeiro confirmar essa data."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "16:35",
+   "src": "slack",
+   "t": "Configuração de retorno de uma atendente apagada no Jelou",
+   "det": "Uma atendente avisou que a configuração de retorno dela foi apagada sem querer. O Vinicius pediu a abertura de chamado (TEC-2833), checou com a gestão que a exclusão não era intencional e orientou como recriar a configuração.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Sem essa configuração, as respostas dos entregadores não voltam para a atendente certa."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "17:08",
+   "src": "email",
+   "t": "Jelou avalia a trava de envio de campanhas",
+   "det": "A Jelou respondeu que o pedido de limite de disparos por número/time está com a equipe de implantação, que vai dizer se a função já existe ou se dá para desenvolver. Márcio em cópia.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27af2f75738d56",
+   "info": "Ainda sem resposta de viabilidade, prazo e custo para controlar o gasto com campanhas (PROD-303)."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "18:54",
+   "src": "email",
+   "t": "Jelou confirma o nome \"Shippify Sprint\" aplicado no número oficial",
+   "det": "Depois de o Vinicius avisar que o nome ainda não tinha mudado, a Jelou tratou o caso como incidente e confirmou a troca, encerrando a solicitação 23600. A falha para trocar nomes direto pela plataforma segue em análise. Márcio em cópia.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2898f47b4adce0",
+   "info": "Os entregadores passam a ver \"Shippify Sprint\" no WhatsApp; falta só o teste final para fechar o BI-80."
   }
  ],
  "riscos": [
