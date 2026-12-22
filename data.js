@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-22T07:32";
+const SNAPSHOT = "2026-12-22T15:35";
 const TODAY = "2026-12-22";
 const DATA = {
  "inicio": "2026-09-28",
@@ -73,7 +73,7 @@ const DATA = {
    "prio": "High",
    "created": "2026-12-17",
    "since": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "horas": 0,
    "done": "2026-12-21",
    "proxy": false,
@@ -3407,6 +3407,20 @@ const DATA = {
    "destaque": false,
    "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
    "rel": []
+  },
+  {
+   "d": "2026-12-22",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Reclame Aqui",
+   "fr": "jelou",
+   "com": "Atendimento (Reclame Aqui)",
+   "marcio": false,
+   "destaque": false,
+   "info": "Alinhamento com o time de atendimento sobre a fila do Reclame Aqui no Jelou, que ganhou uma nova atendente durante as férias da responsável.",
+   "rel": [
+    "BI-82"
+   ]
   }
  ],
  "comms": [
@@ -7672,18 +7686,6 @@ const DATA = {
   },
   {
    "d": "2026-12-11",
-   "h": "14:15",
-   "src": "slack",
-   "t": "Planejamento de dados do SRG remarcado para 14/12",
-   "det": "A reunião pedida pelo time SRG para hoje bateu com a reunião da Salesforce e ficou para segunda 14/12, das 16h30 às 17h30. O time também compartilhou um diagrama para o Vinicius revisar.",
-   "tag": "Info",
-   "fr": "seg",
-   "marcio": false,
-   "link": "",
-   "info": "A conversa sobre os próximos passos de dados do SRG fica para segunda; até lá o Vinicius pode revisar o diagrama compartilhado."
-  },
-  {
-   "d": "2026-12-11",
    "h": "14:09",
    "src": "slack",
    "t": "Atendimento pede ajuda para achar mensagem fora do histórico do Jelou",
@@ -7693,6 +7695,18 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Há uma possível falha no histórico de conversas do Jelou que precisa ser verificada na segunda; se confirmada, vira chamado com a Jelou."
+  },
+  {
+   "d": "2026-12-11",
+   "h": "14:15",
+   "src": "slack",
+   "t": "Planejamento de dados do SRG remarcado para 14/12",
+   "det": "A reunião pedida pelo time SRG para hoje bateu com a reunião da Salesforce e ficou para segunda 14/12, das 16h30 às 17h30. O time também compartilhou um diagrama para o Vinicius revisar.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": false,
+   "link": "",
+   "info": "A conversa sobre os próximos passos de dados do SRG fica para segunda; até lá o Vinicius pode revisar o diagrama compartilhado."
   },
   {
    "d": "2026-12-14",
@@ -7732,18 +7746,6 @@ const DATA = {
   },
   {
    "d": "2026-12-14",
-   "h": "12:58",
-   "src": "email",
-   "t": "Jelou volta a cobrar a fatura de outubro, já vencida",
-   "det": "A cobrança da Jelou pediu de novo a data de pagamento da fatura de outubro, que consta como vencida; a gerente de conta também perguntou no Slack. O Vinicius respondeu que os Financeiros das duas empresas já estão conversando.",
-   "tag": "Custo",
-   "fr": "jelou",
-   "marcio": true,
-   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
-   "info": "A fatura de outubro segue sem pagamento e a Jelou está cobrando; o assunto está com o Financeiro."
-  },
-  {
-   "d": "2026-12-14",
    "h": "12:50",
    "src": "email",
    "t": "Suporte interno encerrou três chamados do Jelou",
@@ -7753,6 +7755,18 @@ const DATA = {
    "marcio": false,
    "link": "https://mail.google.com/mail/u/0/#all/1a2328c51e3fbce9",
    "info": "A fila de chamados do Jelou no suporte foi limpa; novos problemas precisam de chamado novo."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "12:58",
+   "src": "email",
+   "t": "Jelou volta a cobrar a fatura de outubro, já vencida",
+   "det": "A cobrança da Jelou pediu de novo a data de pagamento da fatura de outubro, que consta como vencida; a gerente de conta também perguntou no Slack. O Vinicius respondeu que os Financeiros das duas empresas já estão conversando.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A fatura de outubro segue sem pagamento e a Jelou está cobrando; o assunto está com o Financeiro."
   },
   {
    "d": "2026-12-14",
@@ -7816,18 +7830,6 @@ const DATA = {
   },
   {
    "d": "2026-12-15",
-   "h": "09:45",
-   "src": "slack",
-   "t": "Botão Rappi removido do número da Comunidade (BI-79)",
-   "det": "O pedido virou o chamado TEC-2802 / card BI-79. O botão foi retirado do menu da Comunidade no Jelou e a Comunidade testou e confirmou que funcionou.",
-   "tag": "Entrega",
-   "fr": "jelou",
-   "marcio": false,
-   "link": null,
-   "info": "Entregadores deixam de cair numa opção da Rappi, operação já encerrada."
-  },
-  {
-   "d": "2026-12-15",
    "h": "09:43",
    "src": "email",
    "t": "Previsão de entrega dos celulares da operação",
@@ -7837,6 +7839,18 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a279a27b8c72b37",
    "info": "A entrega dos chips corporativos ao time, parada à espera dos aparelhos, deve começar entre 18 e 21/12."
+  },
+  {
+   "d": "2026-12-15",
+   "h": "09:45",
+   "src": "slack",
+   "t": "Botão Rappi removido do número da Comunidade (BI-79)",
+   "det": "O pedido virou o chamado TEC-2802 / card BI-79. O botão foi retirado do menu da Comunidade no Jelou e a Comunidade testou e confirmou que funcionou.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": null,
+   "info": "Entregadores deixam de cair numa opção da Rappi, operação já encerrada."
   },
   {
    "d": "2026-12-15",
@@ -8200,18 +8214,6 @@ const DATA = {
   },
   {
    "d": "2026-12-18",
-   "h": "11:31",
-   "src": "email",
-   "t": "Meta aprova o nome \"Shippify Sprint\"; pedido à Jelou para aplicar",
-   "det": "O Vinicius pediu ao suporte da Jelou, com o Márcio em cópia, que aplique o novo nome no número oficial. A Jelou respondeu que fez a alteração e aguarda a validação da Meta; o Vinicius perguntou se a mudança será automática após a aprovação.",
-   "tag": "Pendência",
-   "fr": "jelou",
-   "marcio": true,
-   "link": "https://mail.google.com/mail/u/0/#all/1a2898f47b4adce0",
-   "info": "Falta a Jelou confirmar a aplicação para os entregadores verem o nome novo no WhatsApp (BI-80)."
-  },
-  {
-   "d": "2026-12-18",
    "h": "11:29",
    "src": "email",
    "t": "AWS pergunta o cronograma para começar a construir os agentes",
@@ -8221,6 +8223,18 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a260e053251cf3f",
    "info": "A AWS aguarda a Shippify definir quando começam as provas de conceito com agentes de IA."
+  },
+  {
+   "d": "2026-12-18",
+   "h": "11:31",
+   "src": "email",
+   "t": "Meta aprova o nome \"Shippify Sprint\"; pedido à Jelou para aplicar",
+   "det": "O Vinicius pediu ao suporte da Jelou, com o Márcio em cópia, que aplique o novo nome no número oficial. A Jelou respondeu que fez a alteração e aguarda a validação da Meta; o Vinicius perguntou se a mudança será automática após a aprovação.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a2898f47b4adce0",
+   "info": "Falta a Jelou confirmar a aplicação para os entregadores verem o nome novo no WhatsApp (BI-80)."
   },
   {
    "d": "2026-12-18",
@@ -8353,6 +8367,42 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "O Jelou também serve de arquivo de conversas: quando surge uma dúvida sobre contatos antigos com motoristas, é ali que se procura primeiro."
+  },
+  {
+   "d": "2026-12-22",
+   "h": "13:59",
+   "src": "email",
+   "t": "Jelou reenvia a fatura 1625 com vencimento em 29/12",
+   "det": "O Financeiro pediu à Jelou a fatura 1625 com vencimento para 29/12 e compartilhou o cronograma de pagamento do acordo; a Jelou enviou a fatura atualizada e perguntou se o pagamento será por transferência. Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "Fica definida a data de pagamento da fatura seguinte junto com a primeira parcela, deixando o acordo com a Jelou em dia."
+  },
+  {
+   "d": "2026-12-22",
+   "h": "14:13",
+   "src": "slack",
+   "t": "Prompt para pesquisa com entregadores que deixaram de rodar às sextas",
+   "det": "A pedido do time de comunidade, o Vinicius montou um prompt de IA para criar a planilha da pesquisa (motivos, roteiro de perguntas e painel de acompanhamento) com os entregadores que pararam de rodar às sextas-feiras.",
+   "tag": "Pedido",
+   "fr": "ops",
+   "marcio": false,
+   "link": "",
+   "info": "Ajuda a comunidade a descobrir por que os entregadores sumiram às sextas e o que faria eles voltarem, com respostas padronizadas e prontas para análise."
+  },
+  {
+   "d": "2026-12-22",
+   "h": "15:10",
+   "src": "slack",
+   "t": "Limite diário de campanhas: envios agendados e falha no disparo do Sprint",
+   "det": "O time de comunidade relatou falha ao enviar mensagens de recuperação pela fila Sprint e dúvida sobre o consumo do limite diário. O Vinicius confirmou no relatório que os envios do dia (em grande parte do time SFS) já passaram de 500 e pediu atenção para não estourar o limite.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Mostra na prática por que a trava de disparos por time (PROD-303) é necessária: hoje um time pode consumir o limite e travar os envios dos outros."
   }
  ],
  "riscos": [
