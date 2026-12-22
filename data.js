@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-21T15:35";
-const TODAY = "2026-12-21";
+const SNAPSHOT = "2026-12-22T07:32";
+const TODAY = "2026-12-22";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2027-01-04",
@@ -8341,6 +8341,18 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "O tratamento das reclamações do Reclame Aqui segue sem interrupção durante as férias."
+  },
+  {
+   "d": "2026-12-21",
+   "h": "17:31",
+   "src": "slack",
+   "t": "Consulta no histórico do Jelou sobre contato antigo com um motorista",
+   "det": "O time de comunidade pediu para identificar quem da Shippify falou com um motorista em setembro do ano passado. O Vinicius pesquisou o histórico de conversas no Jelou e não encontrou registro desse atendimento.",
+   "tag": "Pedido",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O Jelou também serve de arquivo de conversas: quando surge uma dúvida sobre contatos antigos com motoristas, é ali que se procura primeiro."
   }
  ],
  "riscos": [
