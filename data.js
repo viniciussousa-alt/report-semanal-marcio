@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-23T07:32";
+const SNAPSHOT = "2026-12-23T15:35";
 const TODAY = "2026-12-23";
 const DATA = {
  "inicio": "2026-09-28",
@@ -123,8 +123,8 @@ const DATA = {
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "O limite de envios por número é da Meta, mas hoje o Jelou não tem nenhuma trava que impeça um time de disparar campanhas acima do volume que a Shippify definir, o que deixa o custo de mensagens (principalmente Marketing) sem controle. O pedido vinha pendente desde o PROD-294; em 15/12 foi enviado à Jelou o pedido de um limite configurável por número e/ou time, com bloqueio do disparo, aviso ao usuário e, se possível, relatório de consumo. A Shippify aceita avaliar um custo adicional.",
-   "next": "receber a resposta da Jelou (viabilidade, prazo e custo) e levar a proposta ao Márcio",
+   "ctx": "O limite de envios por número é da Meta, mas hoje o Jelou não tem nenhuma trava que impeça um time de disparar campanhas acima do volume que a Shippify definir, o que deixa o custo de mensagens (principalmente Marketing) sem controle. O pedido vinha pendente desde o PROD-294; em 15/12 foi enviado à Jelou o pedido de um limite configurável por número e/ou time, com bloqueio do disparo, aviso ao usuário e, se possível, relatório de consumo. A Shippify aceita avaliar um custo adicional. Em 23/12 a Jelou respondeu com três opções: (1) usar o limite padrão já existente, sem custo, com cota mensal por conta e subcotas por tipo de modelo (marketing, autenticação e utilidade), bloqueio ao atingir o limite e configuração feita pela Jelou; (2) a mesma opção com a Jelou acompanhando o consumo e avisando quando estiver perto do limite, também sem custo; (3) desenvolvimento sob medida, com custo a orçar, com limite diário por número ou time, aviso ao usuário e painel de consumo.",
+   "next": "decidir com o Márcio qual das três opções da Jelou seguir; se for a sob medida, marcar reunião com a Jelou para fechar escopo, prazo e custo",
    "updates": [
     {
      "d": "2026-12-15",
@@ -278,8 +278,8 @@ const DATA = {
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota. Em 15/12, na revisão com a Sairys, a configuração de WhatsApp da conta foi reativada (estava desligada havia mais de um ano), o modelo de mensagem com nome do cliente e link de rastreio foi enviado à Meta para aprovação e foi reservado um número dedicado só para essa automação. O bloqueio agora está na Jelou: a conexão entre a Shippify e a Jelou está desatualizada e depende de novas credenciais de acesso, pedidas por e-mail com resposta esperada até 17/12.",
-   "next": "credenciais da integração recebidas da Jelou em 17/12: aguardar a aprovação do modelo pela Meta, testar o envio do link de rastreio e dar novo status ao time da Webcontinental; antes de ativar, trocar o modelo de marketing para utilidade (custa cerca de 9 vezes menos)",
+   "ctx": "Teste de envio automático, pelo WhatsApp, do link de acompanhamento da entrega para o cliente da Webcontinental no momento em que o entregador sai para a rota. Em 15/12, na revisão com a Sairys, a configuração de WhatsApp da conta foi reativada (estava desligada havia mais de um ano), o modelo de mensagem com nome do cliente e link de rastreio foi enviado à Meta para aprovação e foi reservado um número dedicado só para essa automação. O bloqueio agora está na Jelou: a conexão entre a Shippify e a Jelou está desatualizada e depende de novas credenciais de acesso, pedidas por e-mail com resposta esperada até 17/12. Em 23/12, no teste com a Sairys, a função de envio automático deu erro de autenticação na integração com a Jelou, porque a funcionalidade tinha sido desligada; o time comercial foi avisado e perguntou se o caso precisa ser escalado para a Jelou.",
+   "next": "entender a causa do erro de autenticação com a Jelou (escalar o caso se necessário) e só depois testar o envio do link de rastreio e dar nova data ao time da Webcontinental",
    "updates": [
     {
      "d": "2026-12-03",
@@ -8439,6 +8439,42 @@ const DATA = {
    "marcio": false,
    "link": "https://mail.google.com/mail/u/0/#all/1a29938bdc435945",
    "info": "Os dois ajustes de atendimento no Jelou estão fechados também do lado da TI, sem pendência aberta."
+  },
+  {
+   "d": "2026-12-23",
+   "h": "12:27",
+   "src": "email",
+   "t": "Jelou responde ao pedido de trava de disparos com três opções",
+   "det": "A Jelou apresentou o cenário atual e três caminhos: limite mensal padrão por conta com subcotas por tipo de modelo (sem custo), o mesmo limite com acompanhamento de consumo pela Jelou (sem custo) ou desenvolvimento sob medida com limite diário por número/time, aviso e painel de consumo (com custo a orçar). Pede que a Shippify escolha a opção. Márcio em cópia.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27af2f75738d56",
+   "info": "A trava de custo pode ser ligada já, sem pagar nada, mas só com limite mensal; o controle diário por time exige pagar um desenvolvimento à parte."
+  },
+  {
+   "d": "2026-12-23",
+   "h": "12:28",
+   "src": "slack",
+   "t": "Webcontinental: envio automático do link de rastreio dá erro de autenticação",
+   "det": "No teste de hoje com a Sairys, a integração entre a Shippify e a Jelou deu erro de autenticação porque a funcionalidade estava desligada. O Vinicius avisou o time comercial, que perguntou se o caso precisa ser escalado para a Jelou.",
+   "tag": "Bloqueio",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A automação da Webcontinental continua sem data de ativação até a falha de acesso com a Jelou ser resolvida."
+  },
+  {
+   "d": "2026-12-23",
+   "h": "15:29",
+   "src": "slack",
+   "t": "Número do SFS com 894 envios no dia sem campanha visível",
+   "det": "O time de comunidade estranhou 894 envios no número do Ship From Store sem campanhas aparentes. O Vinicius explicou que o time do SFS agendou os envios dos próximos dias e que isso já tinha sido informado a ele.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "O consumo alto do limite diário veio de envios agendados pelo SFS, não de erro; reforça a necessidade de uma trava de envios por time."
   }
  ],
  "riscos": [
