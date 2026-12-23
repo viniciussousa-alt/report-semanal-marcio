@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-22T15:35";
-const TODAY = "2026-12-22";
+const SNAPSHOT = "2026-12-23T07:32";
+const TODAY = "2026-12-23";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2027-01-04",
+ "fim": "2027-01-06",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -3421,6 +3421,18 @@ const DATA = {
    "rel": [
     "BI-82"
    ]
+  },
+  {
+   "d": "2027-01-06",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Weekly Product Meeting",
+   "fr": "ops",
+   "com": "Márcio + produto",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização, a primeira de 2027.",
+   "rel": []
   }
  ],
  "comms": [
@@ -8373,12 +8385,12 @@ const DATA = {
    "h": "13:59",
    "src": "email",
    "t": "Jelou reenvia a fatura 1625 com vencimento em 29/12",
-   "det": "O Financeiro pediu à Jelou a fatura 1625 com vencimento para 29/12 e compartilhou o cronograma de pagamento do acordo; a Jelou enviou a fatura atualizada e perguntou se o pagamento será por transferência. Márcio em cópia.",
+   "det": "O Financeiro pediu à Jelou a fatura 1625 com vencimento para 29/12 e compartilhou o cronograma do acordo. Depois pediu para a fatura somar também a parcela de outubro do acordo; a Jelou enviou a fatura ajustada com o link de pagamento. Márcio em cópia.",
    "tag": "Custo",
    "fr": "jelou",
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
-   "info": "Fica definida a data de pagamento da fatura seguinte junto com a primeira parcela, deixando o acordo com a Jelou em dia."
+   "info": "O pagamento de 29/12 já sai com a fatura do mês e a parcela do acordo juntas, deixando a dívida com a Jelou em dia."
   },
   {
    "d": "2026-12-22",
@@ -8403,6 +8415,30 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Mostra na prática por que a trava de disparos por time (PROD-303) é necessária: hoje um time pode consumir o limite e travar os envios dos outros."
+  },
+  {
+   "d": "2026-12-22",
+   "h": "16:08",
+   "src": "email",
+   "t": "Jelou: relatório mostra 861 envios que não aparecem em Campanhas",
+   "det": "O time de comunidade estranhou o consumo do limite diário e o Vinicius levou a dúvida ao suporte da Jelou (chamado 23724). A Jelou explicou que o Relatório soma envios de todas as origens (campanhas, API e envios manuais pela caixa do atendente), enquanto o módulo Campanhas só mostra o que foi agendado por ele; o relatório tem os campos Origem e Campanha para identificar de onde veio cada envio.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a29f267c1c6a43b",
+   "info": "Os 861 envios provavelmente foram feitos um a um pela caixa do atendente, fora de campanha; o próximo passo é filtrar o relatório pela origem para saber quem consumiu o limite."
+  },
+  {
+   "d": "2026-12-22",
+   "h": "16:52",
+   "src": "email",
+   "t": "TI encerra os chamados do Jelou de configuração de retorno e fila do Reclame Aqui",
+   "det": "Os chamados TEC-2833 (configuração de retorno apagada por engano) e TEC-2839 (nova atendente na fila do Reclame Aqui) foram finalizados pelo suporte de TI.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a29938bdc435945",
+   "info": "Os dois ajustes de atendimento no Jelou estão fechados também do lado da TI, sem pendência aberta."
   }
  ],
  "riscos": [
