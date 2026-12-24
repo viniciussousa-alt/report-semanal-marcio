@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-23T15:35";
-const TODAY = "2026-12-23";
+const SNAPSHOT = "2026-12-24T07:32";
+const TODAY = "2026-12-24";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2027-01-06",
@@ -8475,6 +8475,30 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "O consumo alto do limite diário veio de envios agendados pelo SFS, não de erro; reforça a necessidade de uma trava de envios por time."
+  },
+  {
+   "d": "2026-12-23",
+   "h": "16:18",
+   "src": "slack",
+   "t": "Limite diário: SFS deve estourar e envios urgentes da PetLove usam outros números",
+   "det": "Com os agendamentos do SFS para os próximos dias, o Vinicius alertou que o número do SFS vai passar do limite. O time de comunidade passou a usar os números da Comunidade e do Sprint para envios urgentes da PetLove; o do Sprint já esgotou e o da Comunidade tinha cerca de 180 envios restantes. O Vinicius recomendou alinhar com o responsável do SFS o cancelamento dos próximos agendamentos.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Sem uma trava por time, os agendamentos de um time acabam com o limite dos outros e envios urgentes de cliente ficam sem número disponível."
+  },
+  {
+   "d": "2026-12-23",
+   "h": "21:15",
+   "src": "email",
+   "t": "Suporte da Jelou aguarda retorno no chamado do limite de envios",
+   "det": "A Jelou avisou que o chamado 23724 (diferença entre os envios do Relatório e do módulo Campanhas) está parado aguardando resposta da Shippify e pode ser encerrado se não houver retorno.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a29f267c1c6a43b",
+   "info": "Se ninguém responder, o chamado fecha sem esclarecer de onde vieram os envios que consumiram o limite diário."
   }
  ],
  "riscos": [
