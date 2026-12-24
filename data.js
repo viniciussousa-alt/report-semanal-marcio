@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-24T07:32";
+const SNAPSHOT = "2026-12-24T15:35";
 const TODAY = "2026-12-24";
 const DATA = {
  "inicio": "2026-09-28",
@@ -8499,6 +8499,18 @@ const DATA = {
    "marcio": false,
    "link": "https://mail.google.com/mail/u/0/#all/1a29f267c1c6a43b",
    "info": "Se ninguém responder, o chamado fecha sem esclarecer de onde vieram os envios que consumiram o limite diário."
+  },
+  {
+   "d": "2026-12-24",
+   "h": "08:40",
+   "src": "email",
+   "t": "Financeiro paga a fatura da Jelou com a parcela do acordo",
+   "det": "O Financeiro enviou à Jelou o comprovante de pagamento da fatura ajustada (fatura do mês mais a parcela de outubro do acordo) e a Jelou confirmou o registro do pagamento. Márcio em cópia.",
+   "tag": "Custo",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
+   "info": "A cobrança da Jelou foi quitada antes do vencimento de 29/12, sem risco de bloqueio da plataforma por atraso."
   }
  ],
  "riscos": [
