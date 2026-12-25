@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-24T15:35";
-const TODAY = "2026-12-24";
+const SNAPSHOT = "2026-12-25T07:31";
+const TODAY = "2026-12-25";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2027-01-06",
