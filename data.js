@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-28T07:35";
+const SNAPSHOT = "2026-12-28T15:33";
 const TODAY = "2026-12-28";
 const DATA = {
  "inicio": "2026-09-28",
@@ -118,18 +118,28 @@ const DATA = {
    "prio": "High",
    "created": "2026-12-15",
    "since": "2026-12-15",
-   "updated": "2026-12-15",
+   "updated": "2026-12-28",
    "horas": 0,
    "done": null,
    "proxy": false,
    "due": null,
-   "ctx": "O limite de envios por número é da Meta, mas hoje o Jelou não tem nenhuma trava que impeça um time de disparar campanhas acima do volume que a Shippify definir, o que deixa o custo de mensagens (principalmente Marketing) sem controle. O pedido vinha pendente desde o PROD-294; em 15/12 foi enviado à Jelou o pedido de um limite configurável por número e/ou time, com bloqueio do disparo, aviso ao usuário e, se possível, relatório de consumo. A Shippify aceita avaliar um custo adicional. Em 23/12 a Jelou respondeu com três opções: (1) usar o limite padrão já existente, sem custo, com cota mensal por conta e subcotas por tipo de modelo (marketing, autenticação e utilidade), bloqueio ao atingir o limite e configuração feita pela Jelou; (2) a mesma opção com a Jelou acompanhando o consumo e avisando quando estiver perto do limite, também sem custo; (3) desenvolvimento sob medida, com custo a orçar, com limite diário por número ou time, aviso ao usuário e painel de consumo.",
-   "next": "decidir com o Márcio qual das três opções da Jelou seguir; se for a sob medida, marcar reunião com a Jelou para fechar escopo, prazo e custo",
+   "ctx": "O limite de envios por número é da Meta, mas hoje o Jelou não tem nenhuma trava que impeça um time de disparar campanhas acima do volume que a Shippify definir, o que deixa o custo de mensagens (principalmente Marketing) sem controle. O pedido vinha pendente desde o PROD-294; em 15/12 foi enviado à Jelou o pedido de um limite configurável por número e/ou time, com bloqueio do disparo, aviso ao usuário e, se possível, relatório de consumo. A Shippify aceita avaliar um custo adicional. Em 23/12 a Jelou respondeu com três opções: (1) usar o limite padrão já existente, sem custo, com cota mensal por conta e subcotas por tipo de modelo (marketing, autenticação e utilidade), bloqueio ao atingir o limite e configuração feita pela Jelou; (2) a mesma opção com a Jelou acompanhando o consumo e avisando quando estiver perto do limite, também sem custo; (3) desenvolvimento sob medida, com custo a orçar, com limite diário por número ou time, aviso ao usuário e painel de consumo. Em 28/12 a Shippify escolheu a opção 3 (sob medida) e enviou o escopo à Jelou: limite diário por número de WhatsApp, ajustável pela própria Shippify nas configurações; contagem de todos os envios do número (campanhas, envios manuais pela caixa do atendente e por API); bloqueio ao atingir o limite; aviso ao usuário; e visualização do consumo por número. A proposta com prazo e custo ainda será levada ao Márcio para aprovação.",
+   "next": "fazer a reunião de escopo com a Jelou (opções propostas: 05/01 às 11h ou 16h30, ou 07/01 às 11h), receber a proposta com prazo e custo e levá-la ao Márcio para aprovação",
    "updates": [
     {
      "d": "2026-12-15",
      "h": "15:24",
      "t": "Card criado e pedido enviado por e-mail à Jelou (Márcio em cópia): limite de envios de campanhas por número/time configurável pela Shippify, com bloqueio e aviso ao atingir o limite. Aguardando resposta."
+    },
+    {
+     "d": "2026-12-28",
+     "h": "10:01",
+     "t": "Opção 3 (desenvolvimento sob medida) escolhida e escopo enviado à Jelou por e-mail, com o Márcio em cópia: limite diário por número editável pela Shippify, contando campanhas, envios manuais e por API, com bloqueio, aviso e painel de consumo."
+    },
+    {
+     "d": "2026-12-28",
+     "h": "14:08",
+     "t": "Jelou pediu reunião para revisar o escopo; o Vinicius sugeriu a semana que vem e a Jelou propôs 05/01 (11h ou 16h30) ou 07/01 (11h)."
     }
    ],
    "info": "Serve para impedir que um time dispare mais campanhas do que o combinado e estoure o custo de mensagens do Jelou."
@@ -3311,18 +3321,6 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2026-12-28",
-   "s": "14:00",
-   "e": "15:00",
-   "t": "Weekly Data <> SRG",
-   "fr": "dash",
-   "com": "Time SRG e dados",
-   "marcio": false,
-   "destaque": false,
-   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
-   "rel": []
-  },
-  {
    "d": "2026-12-15",
    "s": "09:00",
    "e": "12:00",
@@ -3444,6 +3442,18 @@ const DATA = {
    "marcio": false,
    "destaque": false,
    "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
+   "rel": []
+  },
+  {
+   "d": "2026-12-28",
+   "s": "10:15",
+   "e": "10:45",
+   "t": "Ligação sobre pesquisa com entregadores",
+   "fr": "ops",
+   "com": "Vinicius e time de operação",
+   "marcio": false,
+   "destaque": false,
+   "info": "Conversa rápida sobre a pesquisa feita com entregadores para entender a baixa adesão às sextas-feiras e sobre uma possível pesquisa de mercado com apoio do Marketing.",
    "rel": []
   }
  ],
@@ -8523,6 +8533,78 @@ const DATA = {
    "marcio": true,
    "link": "https://mail.google.com/mail/u/0/#all/1a1637ba8599f321",
    "info": "A cobrança da Jelou foi quitada antes do vencimento de 29/12, sem risco de bloqueio da plataforma por atraso."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "09:46",
+   "src": "slack",
+   "t": "Prévia da fatura de dezembro com a semana de 21/12 a 27/12",
+   "det": "O Vinicius enviou à operação e ao Márcio a prévia semanal da fatura de dezembro, agora incluindo os dados da semana de 21/12 a 27/12.",
+   "tag": "Entrega",
+   "fr": "dash",
+   "marcio": true,
+   "link": "",
+   "info": "A liderança acompanha semana a semana quanto a fatura de dezembro já soma, sem surpresa no fechamento do mês."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "10:01",
+   "src": "email",
+   "t": "Trava de disparos: Shippify escolhe a opção sob medida da Jelou",
+   "det": "O Vinicius respondeu à Jelou que a Shippify segue com a opção 3 e detalhou o escopo: limite diário por número de WhatsApp ajustável pela própria Shippify, contando campanhas, envios manuais e por API, com bloqueio, aviso ao usuário e visualização do consumo (PROD-303). Márcio em cópia.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": true,
+   "link": "https://mail.google.com/mail/u/0/#all/1a27af2f75738d56",
+   "info": "A próxima etapa é a Jelou mandar prazo e custo; a proposta volta ao Márcio para aprovação antes de qualquer contratação."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "11:34",
+   "src": "slack",
+   "t": "Atendente de SFS incluída de volta na fila de alocações do Jelou",
+   "det": "A pedido da operação de Ship From Store, o Vinicius colocou a atendente de novo na fila \"alocações sfs\" do Jelou, para ela acompanhar se os entregadores acionados estão sendo atendidos; foi pedido também o chamado formal no Tech.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A operação de SFS volta a ver os atendimentos das alocações em tempo real, sem depender de outra pessoa."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "12:15",
+   "src": "email",
+   "t": "Jelou encerra o chamado sobre envios do Relatório x Campanhas",
+   "det": "O suporte da Jelou encerrou o chamado 23724, aberto para entender por que o Relatório mostra mais envios do que o módulo Campanhas.",
+   "tag": "Info",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "https://mail.google.com/mail/u/0/#all/1a29f267c1c6a43b",
+   "info": "A dúvida sobre o consumo do limite diário passa a ser tratada no escopo da trava de disparos (PROD-303), que vai contar todas as origens de envio."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "13:03",
+   "src": "slack",
+   "t": "Weekly Data <> SRG de hoje cancelada",
+   "det": "Com parte do time em recesso, a reunião semanal com o time SRG de 28/12 foi cancelada; os assuntos ficam para o encontro presencial da próxima semana.",
+   "tag": "Info",
+   "fr": "seg",
+   "marcio": false,
+   "link": "",
+   "info": "Sem impacto em entregas: os temas de dados do SRG seguem na próxima Weekly, em 04/01."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "14:08",
+   "src": "slack",
+   "t": "Jelou pede reunião para fechar o escopo da trava de disparos",
+   "det": "A Jelou pediu uma sessão para revisar o limite de mensagens das campanhas; o Vinicius sugeriu a semana que vem e a Jelou propôs 05/01 às 11h ou 16h30, ou 07/01 às 11h.",
+   "tag": "Pendência",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Falta só escolher a data; sem essa reunião a Jelou não consegue enviar prazo e custo da trava (PROD-303)."
   }
  ],
  "riscos": [
