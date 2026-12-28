@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-25T15:31";
-const TODAY = "2026-12-25";
+const SNAPSHOT = "2026-12-28T07:35";
+const TODAY = "2026-12-28";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2027-01-06",
+ "fim": "2027-01-11",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -3432,6 +3432,18 @@ const DATA = {
    "marcio": true,
    "destaque": false,
    "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização, a primeira de 2027.",
+   "rel": []
+  },
+  {
+   "d": "2027-01-11",
+   "s": "14:00",
+   "e": "15:00",
+   "t": "Weekly Data <> SRG",
+   "fr": "dash",
+   "com": "Time SRG e dados",
+   "marcio": false,
+   "destaque": false,
+   "info": "Encontro semanal com o time SRG para acompanhar dados e ferramentas.",
    "rel": []
   }
  ],
