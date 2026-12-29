@@ -1,5 +1,5 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-29T07:32";
+const SNAPSHOT = "2026-12-29T15:32";
 const TODAY = "2026-12-29";
 const DATA = {
  "inicio": "2026-09-28",
@@ -8631,6 +8631,30 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "A definição de prazo e custo da trava de disparos (PROD-303) depende dessa reunião, que agora tem data."
+  },
+  {
+   "d": "2026-12-29",
+   "h": "10:30",
+   "src": "slack",
+   "t": "SFS passou do limite diário de disparos; cota de hoje reduzida",
+   "det": "Como a operação de Ship From Store ultrapassou o limite diário de mensagens do WhatsApp em 28/12, o Vinicius pediu à liderança de SFS que use no máximo 927 disparos hoje para compensar o excesso.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Compensar o excesso evita bloqueio do número pela Meta; é o tipo de controle que a trava automática de disparos (PROD-303) vai fazer sozinha."
+  },
+  {
+   "d": "2026-12-29",
+   "h": "15:22",
+   "src": "slack",
+   "t": "Acesso ao Jelou liberado para testar o chat da Torre de Controle",
+   "det": "A pedido do time de tecnologia, o Vinicius enviou o convite de acesso ao Jelou (perfil de operador) para que o desenvolvedor teste o chat com o motorista dentro da tela de detalhe da viagem da Torre de Controle.",
+   "tag": "Entrega",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "Sem essa conta o teste da nova comunicação com o motorista pela Torre de Controle ficava parado."
   }
  ],
  "riscos": [
