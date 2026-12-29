@@ -1,6 +1,6 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-28T15:33";
-const TODAY = "2026-12-28";
+const SNAPSHOT = "2026-12-29T07:32";
+const TODAY = "2026-12-29";
 const DATA = {
  "inicio": "2026-09-28",
  "fim": "2027-01-11",
@@ -3383,7 +3383,7 @@ const DATA = {
    "rel": []
   },
   {
-   "d": "2027-01-01",
+   "d": "2027-01-08",
    "s": "16:00",
    "e": "18:00",
    "t": "Monthly Tech Meeting",
@@ -3391,7 +3391,7 @@ const DATA = {
    "com": "Tech",
    "marcio": false,
    "destaque": false,
-   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos; cai no feriado de 1º de janeiro e pode ser remarcada.",
+   "info": "Reunião mensal do time de Tecnologia com resultados e próximos passos; adiada de 01/01 para 08/01 por causa do feriado.",
    "rel": []
   },
   {
@@ -3455,6 +3455,20 @@ const DATA = {
    "destaque": false,
    "info": "Conversa rápida sobre a pesquisa feita com entregadores para entender a baixa adesão às sextas-feiras e sobre uma possível pesquisa de mercado com apoio do Marketing.",
    "rel": []
+  },
+  {
+   "d": "2027-01-07",
+   "s": "11:15",
+   "e": "12:00",
+   "t": "Jelou · limite de mensagens das campanhas",
+   "fr": "jelou",
+   "com": "Jelou (gerente de conta e time de implantação)",
+   "marcio": false,
+   "destaque": true,
+   "info": "Reunião para fechar como vai funcionar a trava de disparos por número de WhatsApp escolhida pela Shippify, para a Jelou mandar prazo e custo.",
+   "rel": [
+    "PROD-303"
+   ]
   }
  ],
  "comms": [
@@ -8605,6 +8619,18 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Falta só escolher a data; sem essa reunião a Jelou não consegue enviar prazo e custo da trava (PROD-303)."
+  },
+  {
+   "d": "2026-12-28",
+   "h": "16:16",
+   "src": "slack",
+   "t": "Reunião com a Jelou sobre a trava de disparos marcada para 07/01",
+   "det": "O Vinicius escolheu quinta, 07/01; a Jelou marcou às 11h15 para não coincidir com a daily do time deles.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A definição de prazo e custo da trava de disparos (PROD-303) depende dessa reunião, que agora tem data."
   }
  ],
  "riscos": [
