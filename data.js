@@ -1,9 +1,9 @@
 // Gerado automaticamente pela atualização agendada. Não editar à mão.
-const SNAPSHOT = "2026-12-29T15:32";
-const TODAY = "2026-12-29";
+const SNAPSHOT = "2026-12-30T07:35";
+const TODAY = "2026-12-30";
 const DATA = {
  "inicio": "2026-09-28",
- "fim": "2027-01-11",
+ "fim": "2027-01-13",
  "ferias": {
   "ini": "2026-10-13",
   "fim": "2026-10-25"
@@ -3469,6 +3469,18 @@ const DATA = {
    "rel": [
     "PROD-303"
    ]
+  },
+  {
+   "d": "2027-01-13",
+   "s": "16:00",
+   "e": "17:00",
+   "t": "Weekly Product Meeting",
+   "fr": "ops",
+   "com": "Márcio + produto",
+   "marcio": true,
+   "destaque": false,
+   "info": "Reunião semanal do time de Produto com o Márcio: status das frentes e priorização.",
+   "rel": []
   }
  ],
  "comms": [
@@ -8655,6 +8667,18 @@ const DATA = {
    "marcio": false,
    "link": "",
    "info": "Sem essa conta o teste da nova comunicação com o motorista pela Torre de Controle ficava parado."
+  },
+  {
+   "d": "2026-12-29",
+   "h": "16:15",
+   "src": "slack",
+   "t": "SFS usou bem menos disparos que a cota do dia; saldo liberado no fim do dia",
+   "det": "Até o fim da tarde a operação de Ship From Store tinha enviado só 57 das 927 mensagens permitidas; o Vinicius orientou enviar cerca de 900 no fim do dia, dentro do limite.",
+   "tag": "Decisão",
+   "fr": "jelou",
+   "marcio": false,
+   "link": "",
+   "info": "A cota reduzida foi respeitada e o saldo foi aproveitado sem estourar o limite diário de WhatsApp."
   }
  ],
  "riscos": [
